@@ -30,3 +30,14 @@ H5: bounded context-conditioned strategy learning reduces mean actual decision c
 - Reuse RRA-004 catalog, independent seeds 500..505. For each seed: 24 calibration tasks with balanced costs and law families, then 48 evaluation tasks with shift toward cheap observations and composed laws. Observation costs are declared context (1 or 2000 units); weighted cost = model-prediction table accesses + observation cost * actual acquired observations (initial, intervention, validation). Cost units are synthetic proxy, not energy/money. Catalog construction once per seed shared and separately reported. Actual evaluation time includes strategy selection.
 - Strategies random, sampled (8 models), full disagreement; same query budget and gate as RRA-004. Static policies run every task. Frozen and adaptive selectors choose from those three based on observed cost context (cheap/expensive); maintain per-context empirical exponentially weighted mean loss (EWMA alpha=.35, failed validation/abstention adds penalty 10000). Explore untried actions first per context, then every 7th context visit round-robin during calibration, and for adaptive during evaluation; frozen locks estimates/greedy choice after calibration. All learn only from actual acquired data and gate, never holdout accuracy, target family or counterfactual outcomes. Selectors receive equal calibration streams but choose one strategy per task, not all. Log actions, loss, actual cost, gate/trajectory outcomes, timing, choice estimates, and shifts. Compare cost and accuracy on evaluation only; also publish calibration and failures. Controls remain in 004; no biological/HITL experimentation.
 - Success criterion joint (accuracy/cost/frozen); publish if unmet. Repeat all non-timing records in a second local run. Independent replication and alternate benchmarks required before external validity.
+
+### Implementation clarification (before RRA-004 run)
+A discovered feature is only identifiable up to the fitted affine transform.
+For this discrete catalog, subtract its predicted value at x=0 and orient its
+first nonzero difference positive (no truth labels). This makes the model
+coordinate convention consistent with positive coefficient hypotheses. An
+alternative algebraically equivalent feature may still fall outside the
+finite coefficient catalog; this is a test failure, not repaired with truth.
+Disagreement uses collision-count minimization (Gini, not Shannon entropy).
+The pre-specified rollout length is six transitions and its controls are
+drawn separately from the fitting queries.
