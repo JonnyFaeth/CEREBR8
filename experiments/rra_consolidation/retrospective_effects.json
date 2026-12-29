@@ -1,0 +1,159 @@
+{
+  "status": "retrospective descriptive only",
+  "draws": 10000,
+  "solver": {
+    "groups": [
+      [
+        "duffing",
+        "0.03"
+      ],
+      [
+        "duffing",
+        "0.12"
+      ],
+      [
+        "fhn",
+        "0.03"
+      ],
+      [
+        "fhn",
+        "0.12"
+      ],
+      [
+        "generator",
+        ""
+      ]
+    ],
+    "point_worst": {
+      "ridge": 1.5546071366124494,
+      "lasso": 1.0780853855127608,
+      "omp": 2.291345010898381,
+      "stlsq": 12.660622936462985,
+      "adaptive": 0.6608104425004863
+    },
+    "relative_reduction": {
+      "point": 0.3870518500849629,
+      "p025": 0.09484822183187827,
+      "p975": 0.46786470927087115
+    },
+    "note": "Measured resampling is conditional on a single recording; not a population CI."
+  },
+  "memory": {
+    "seed_clusters": 16,
+    "related_worlds": 128,
+    "all_eval_worlds": 256,
+    "metrics": {
+      "random": {
+        "related_rmse": 0.8054715298414687,
+        "exact": 0,
+        "mean_online_node_row": 7583.578125,
+        "accepted": 6,
+        "incorrect_admitted": 1
+      },
+      "feedback": {
+        "related_rmse": 0.8239064012700172,
+        "exact": 1,
+        "mean_online_node_row": 8089.265625,
+        "accepted": 4,
+        "incorrect_admitted": 1
+      },
+      "disagreement": {
+        "related_rmse": 0.792361635768061,
+        "exact": 1,
+        "mean_online_node_row": 10419.703125,
+        "accepted": 6,
+        "incorrect_admitted": 3
+      },
+      "memory_random": {
+        "related_rmse": 0.4527931756890778,
+        "exact": 18,
+        "mean_online_node_row": 8141.859375,
+        "accepted": 48,
+        "incorrect_admitted": 11
+      },
+      "memory_disagreement": {
+        "related_rmse": 0.4367799636850411,
+        "exact": 20,
+        "mean_online_node_row": 10545.234375,
+        "accepted": 49,
+        "incorrect_admitted": 10
+      }
+    },
+    "comparisons": {
+      "random": {
+        "relative_rmse_reduction": {
+          "point": 0.457733827325955,
+          "p025": 0.36808031413647657,
+          "p975": 0.5416268939611463
+        },
+        "exact_recovery_difference_pp": {
+          "point": 15.625,
+          "p025": 9.375,
+          "p975": 21.09375
+        }
+      },
+      "feedback": {
+        "relative_rmse_reduction": {
+          "point": 0.4698670103645717,
+          "p025": 0.381435030951116,
+          "p975": 0.5528285543527153
+        },
+        "exact_recovery_difference_pp": {
+          "point": 14.84375,
+          "p025": 9.375,
+          "p975": 20.3125
+        }
+      },
+      "disagreement": {
+        "relative_rmse_reduction": {
+          "point": 0.44876184816588627,
+          "p025": 0.3613550574364306,
+          "p975": 0.5329441158017434
+        },
+        "exact_recovery_difference_pp": {
+          "point": 14.84375,
+          "p025": 9.375,
+          "p975": 20.3125
+        }
+      },
+      "memory_random": {
+        "relative_rmse_reduction": {
+          "point": 0.0353654005046945,
+          "p025": -0.076495953090723,
+          "p975": 0.12415149495033391
+        },
+        "exact_recovery_difference_pp": {
+          "point": 1.5625,
+          "p025": -1.5625,
+          "p975": 4.6875
+        }
+      }
+    },
+    "primary_accepted_risk": {
+      "point": 0.20408163265306123,
+      "p025": 0.12195121951219512,
+      "p975": 0.2857142857142857
+    },
+    "primary_inlibrary_coverage": {
+      "point": 0.2552083333333333,
+      "p025": 0.19791666666666666,
+      "p975": 0.3072916666666667
+    },
+    "amortization": {
+      "128": {
+        "additional_labels_per_task": 63.0,
+        "additional_fits_per_task": 72.0,
+        "additional_node_row_per_task": 16757.625,
+        "total_memory_labels_per_task": 147.0,
+        "total_memory_fits_per_task": 104.0
+      },
+      "256": {
+        "additional_labels_per_task": 31.5,
+        "additional_fits_per_task": 36.0,
+        "additional_node_row_per_task": 8378.8125,
+        "total_memory_labels_per_task": 115.5,
+        "total_memory_fits_per_task": 68.0
+      }
+    }
+  }
+}
