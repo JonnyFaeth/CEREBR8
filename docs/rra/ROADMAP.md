@@ -9,3 +9,13 @@
 RRA fits CORE (hypothesis/protocol, gate), MODEL (synthetic worlds), OPTIMIZE
 (measured comparison), and MAP (provenance/representation catalog). It is
 independent of the brain simulator and PIP/CEREBR8 Learn interface.
+
+## Update after RRA-002
+- v0.2 completed: 64/64 first encounters solved with unlisted program syntax,
+  69.69% fewer counted primitive operations than scratch; archive reuse yields
+  99.00% fewer operations on repeated laws. Frozen archive slightly outperforms
+  adaptive on first encounters. All results are from designed synthetic tasks.
+- Before open-weight activations, add a preregistered held-out-grammar/noisy
+  benchmark and a compute-matched symbolic-regression comparator. Add active
+  experiment selection to disambiguate equivalent hypotheses from observations;
+  then investigate neural representational interventions with a separate protocol.

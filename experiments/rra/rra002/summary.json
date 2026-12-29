@@ -1,0 +1,368 @@
+{
+  "protocol": "RRA-002 v0.2",
+  "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207
+  ],
+  "machine": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "status": "synthetic; not independently validated",
+  "summary": {
+    "phases": {
+      "foundation": {
+        "v0.1_fixed": {
+          "worlds": 64,
+          "accuracy": 1,
+          "accepted": 64,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 3.953125,
+          "mean_primitive_ops": 75.25,
+          "mean_search_ms": 0.020230593747783132,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 64,
+            "abstain": 0
+          }
+        },
+        "scratch": {
+          "worlds": 64,
+          "accuracy": 1,
+          "accepted": 64,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 3.953125,
+          "mean_primitive_ops": 82.6875,
+          "mean_search_ms": 0.03515356248584567,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 64,
+            "fixed": 0,
+            "abstain": 0
+          }
+        },
+        "frozen": {
+          "worlds": 64,
+          "accuracy": 1,
+          "accepted": 64,
+          "outside_v01_syntax": 7,
+          "mean_attempts": 5.171875,
+          "mean_primitive_ops": 138.6875,
+          "mean_search_ms": 0.15287382817774642,
+          "stages": {
+            "archive": 8,
+            "compose": 48,
+            "enumeration": 8,
+            "fixed": 0,
+            "abstain": 0
+          }
+        },
+        "adaptive": {
+          "worlds": 64,
+          "accuracy": 1,
+          "accepted": 64,
+          "outside_v01_syntax": 7,
+          "mean_attempts": 5.171875,
+          "mean_primitive_ops": 138.6875,
+          "mean_search_ms": 0.21576520310873093,
+          "stages": {
+            "archive": 8,
+            "compose": 48,
+            "enumeration": 8,
+            "fixed": 0,
+            "abstain": 0
+          }
+        }
+      },
+      "first_novel": {
+        "v0.1_fixed": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 43,
+          "mean_primitive_ops": 1264,
+          "mean_search_ms": 0.14907756252569015,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        },
+        "scratch": {
+          "worlds": 64,
+          "accuracy": 1,
+          "accepted": 64,
+          "outside_v01_syntax": 64,
+          "mean_attempts": 1043.625,
+          "mean_primitive_ops": 29193.5,
+          "mean_search_ms": 5.140086500020402,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 64,
+            "fixed": 0,
+            "abstain": 0
+          }
+        },
+        "frozen": {
+          "worlds": 64,
+          "accuracy": 1,
+          "accepted": 64,
+          "outside_v01_syntax": 64,
+          "mean_attempts": 309.78125,
+          "mean_primitive_ops": 8661.1875,
+          "mean_search_ms": 1.9579514218861505,
+          "stages": {
+            "archive": 0,
+            "compose": 40,
+            "enumeration": 24,
+            "fixed": 0,
+            "abstain": 0
+          }
+        },
+        "adaptive": {
+          "worlds": 64,
+          "accuracy": 1,
+          "accepted": 64,
+          "outside_v01_syntax": 64,
+          "mean_attempts": 316.453125,
+          "mean_primitive_ops": 8848.4375,
+          "mean_search_ms": 2.591564578118266,
+          "stages": {
+            "archive": 0,
+            "compose": 40,
+            "enumeration": 24,
+            "fixed": 0,
+            "abstain": 0
+          }
+        }
+      },
+      "repeat_novel": {
+        "v0.1_fixed": {
+          "worlds": 192,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 43,
+          "mean_primitive_ops": 1264,
+          "mean_search_ms": 0.16133648954763657,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 192
+          }
+        },
+        "scratch": {
+          "worlds": 192,
+          "accuracy": 1,
+          "accepted": 192,
+          "outside_v01_syntax": 192,
+          "mean_attempts": 1009.9791666666666,
+          "mean_primitive_ops": 28251.416666666668,
+          "mean_search_ms": 5.005246531252301,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 192,
+            "fixed": 0,
+            "abstain": 0
+          }
+        },
+        "frozen": {
+          "worlds": 192,
+          "accuracy": 1,
+          "accepted": 192,
+          "outside_v01_syntax": 192,
+          "mean_attempts": 370.0364583333333,
+          "mean_primitive_ops": 10347.020833333334,
+          "mean_search_ms": 2.3399766354070075,
+          "stages": {
+            "archive": 0,
+            "compose": 110,
+            "enumeration": 82,
+            "fixed": 0,
+            "abstain": 0
+          }
+        },
+        "adaptive": {
+          "worlds": 192,
+          "accuracy": 1,
+          "accepted": 192,
+          "outside_v01_syntax": 192,
+          "mean_attempts": 4.458333333333333,
+          "mean_primitive_ops": 281.75,
+          "mean_search_ms": 0.04192395312448601,
+          "stages": {
+            "archive": 192,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 0
+          }
+        }
+      },
+      "random": {
+        "v0.1_fixed": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 43,
+          "mean_primitive_ops": 1264,
+          "mean_search_ms": 0.16189803119459611,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        },
+        "scratch": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 2086,
+          "mean_primitive_ops": 58380,
+          "mean_search_ms": 10.701041703093495,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        },
+        "frozen": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 2086,
+          "mean_primitive_ops": 58380,
+          "mean_search_ms": 11.670107031228838,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        },
+        "adaptive": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 2086,
+          "mean_primitive_ops": 58380,
+          "mean_search_ms": 12.94991448435212,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        }
+      },
+      "ood": {
+        "v0.1_fixed": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 43,
+          "mean_primitive_ops": 1264,
+          "mean_search_ms": 0.1624849218728741,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        },
+        "scratch": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 2086,
+          "mean_primitive_ops": 58380,
+          "mean_search_ms": 10.793198500017809,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        },
+        "frozen": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 2086,
+          "mean_primitive_ops": 58380,
+          "mean_search_ms": 11.277455171878614,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        },
+        "adaptive": {
+          "worlds": 64,
+          "accuracy": 0,
+          "accepted": 0,
+          "outside_v01_syntax": 0,
+          "mean_attempts": 2086,
+          "mean_primitive_ops": 58380,
+          "mean_search_ms": 12.827995281213589,
+          "stages": {
+            "archive": 0,
+            "compose": 0,
+            "enumeration": 0,
+            "fixed": 0,
+            "abstain": 64
+          }
+        }
+      }
+    },
+    "h1_invention": {
+      "accuracy": 1,
+      "v01_accuracy": 0,
+      "gain": 1,
+      "pass_gate": true
+    },
+    "h2_transfer": {
+      "op_reduction": 0.6969038484594173,
+      "accuracy_delta": 0,
+      "seed_mean_reduction": 0.6969038484594173,
+      "seed_mean_bootstrap_95": [
+        0.6939965231986572,
+        0.6996163529552811
+      ],
+      "pass_gate": true
+    }
+  }
+}
