@@ -1,0 +1,11 @@
+# External-P1 retrospective support-shift audit
+
+**2026-12-29, descriptive post-hoc analysis only.** No new model fitting, selection or thresholds. External-P1 and its results remain unchanged. The purpose is to examine input-domain coverage and the previously reported worst extrapolation case, not to infer a new cause or optimize RRA-024 against old evaluation folds.
+
+Run `python scripts/audit_external_p1_shift.py`. The script uses the recorded train/validation/test indices and source files, checks split disjointness, z-standardizes predictors using the training fold alone, counts rows outside the axis-aligned training box and 2-D convex hull, measures distances to nearest training observation, and joins the original held-out outcomes. [All 16 split diagnostics](../../../experiments/rra_consolidation/external_p1_shift_audit.json).
+
+## Finding
+
+The barmag1 fold 0 contributed 73.23% of the feedback method's summed normalized test RMSE over 16 folds (not squared error or independent observations). All 100 test rows were outside both the training bounding box and convex hull, whereas 0/32 validation rows were outside the box and 2/32 outside the hull. In standardized feature coordinates, median nearest-training distance was 11.779 at test, 0.058 at validation. Training target std .2406 and test target std .2126 do not indicate a vanishing training denominator. Feedback validation NRMSE .1279 vs test 35.4313 (physical-unit RMSE 8.5256); polynomial Ridge .0196 vs 809.3834, gplearn2560 .4667 vs .2900. Across folds the minimum-validation-error method was also the minimum-test-error method on 11/16. Spearman rank association of max nearest-training distance with feedback test NRMSE was only .0735 over 16 folds; this single large failure cannot establish a generic distance-error relation. Geometry alone does not identify model correctness and rejecting unsupported inputs sacrifices coverage. These public, correlated folds are neither independent observations nor new blind testing.
+
+This motivates a prospective comparison of domain-aware selection and abstention, with both coverage and risk, rather than declaring all extrapolation impossible or removing the hardest fold. No outcome-dependent alteration to the ongoing experimental protocols.

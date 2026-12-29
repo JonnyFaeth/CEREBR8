@@ -1,0 +1,862 @@
+{
+  "status": "retrospective descriptive only; not tuning or prospective test",
+  "records": [
+    {
+      "task": "lv1",
+      "fold": 0,
+      "train_std": 2.673097562240662,
+      "test_std": 0.4402295593147247,
+      "validation_geometry": {
+        "outside_train_box": 1,
+        "outside_train_convex_hull": 26,
+        "nearest_train_distance_median": 0.0012997288453884502,
+        "nearest_train_distance_max": 0.09736685216435643
+      },
+      "test_geometry": {
+        "outside_train_box": 22,
+        "outside_train_convex_hull": 33,
+        "nearest_train_distance_median": 0.00036527335207441535,
+        "nearest_train_distance_max": 1.388027743816456
+      },
+      "validation_chosen": "rra_feedback",
+      "test_best": "rra_feedback",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.002183888847375324,
+          "test_nrmse": 0.00672822448134506,
+          "test_rmse": 0.01798520045929142
+        },
+        "rra_random": {
+          "validation_nrmse": 0.002183888847375324,
+          "test_nrmse": 0.00672822448134506,
+          "test_rmse": 0.01798520045929142
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.0006243249757709041,
+          "test_nrmse": 0.002144923377518312,
+          "test_rmse": 0.005733589451637207
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.19919190795912578,
+          "test_nrmse": 0.23705129803752473,
+          "test_rmse": 0.633661246910092
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.10145405798592654,
+          "test_nrmse": 0.21315900237538749,
+          "test_rmse": 0.5697948096192997
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.0031741875339737166,
+          "test_nrmse": 0.10019484187628862,
+          "test_rmse": 0.2678305875685957
+        }
+      }
+    },
+    {
+      "task": "lv1",
+      "fold": 1,
+      "train_std": 0.29925665183832323,
+      "test_std": 1.2879713908273178,
+      "validation_geometry": {
+        "outside_train_box": 3,
+        "outside_train_convex_hull": 22,
+        "nearest_train_distance_median": 0.02137158442109333,
+        "nearest_train_distance_max": 2.268923881366484
+      },
+      "test_geometry": {
+        "outside_train_box": 100,
+        "outside_train_convex_hull": 100,
+        "nearest_train_distance_median": 14.592106086543597,
+        "nearest_train_distance_max": 17.39019300938172
+      },
+      "validation_chosen": "rra_static",
+      "test_best": "rra_static",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.009994384750192185,
+          "test_nrmse": 0.14294985427416268,
+          "test_rmse": 0.042778694770862144
+        },
+        "rra_random": {
+          "validation_nrmse": 0.2654667715661938,
+          "test_nrmse": 7.890115162005714,
+          "test_rmse": 2.3611694460006194
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.009994384750192185,
+          "test_nrmse": 0.14294985427416268,
+          "test_rmse": 0.042778694770862144
+        },
+        "gplearn32": {
+          "validation_nrmse": 1.5582141965565002,
+          "test_nrmse": 21.94202803755979,
+          "test_rmse": 6.566297845062757
+        },
+        "gplearn2560": {
+          "validation_nrmse": 1.1556644062347745,
+          "test_nrmse": 14.462342035166138,
+          "test_rmse": 4.32795205518446
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.014828276722358091,
+          "test_nrmse": 0.3346948169149209,
+          "test_rmse": 0.10015965029759982
+        }
+      }
+    },
+    {
+      "task": "lv1",
+      "fold": 2,
+      "train_std": 0.3753365232581057,
+      "test_std": 7.156300301675916,
+      "validation_geometry": {
+        "outside_train_box": 0,
+        "outside_train_convex_hull": 21,
+        "nearest_train_distance_median": 0.0014931476751352101,
+        "nearest_train_distance_max": 0.08997422824600276
+      },
+      "test_geometry": {
+        "outside_train_box": 1,
+        "outside_train_convex_hull": 99,
+        "nearest_train_distance_median": 0.0124829944304762,
+        "nearest_train_distance_max": 4.7399585344280615
+      },
+      "validation_chosen": "rra_static",
+      "test_best": "rra_static",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.02183274788303197,
+          "test_nrmse": 2.585060490703519,
+          "test_rmse": 0.9702676169925515
+        },
+        "rra_random": {
+          "validation_nrmse": 0.02183274788303197,
+          "test_nrmse": 2.585060490703519,
+          "test_rmse": 0.9702676169925515
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.02183274788303197,
+          "test_nrmse": 2.585060490703519,
+          "test_rmse": 0.9702676169925515
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.2862179598550456,
+          "test_nrmse": 19.165123031973447,
+          "test_rmse": 7.193370646634759
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.19935691935403674,
+          "test_nrmse": 19.041500107309517,
+          "test_rmse": 7.1469704478964005
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.028578241053027458,
+          "test_nrmse": 7.453588436789378,
+          "test_rmse": 2.7976039696613437
+        }
+      }
+    },
+    {
+      "task": "lv1",
+      "fold": 3,
+      "train_std": 1.6280584642895066,
+      "test_std": 1.8207594687346544,
+      "validation_geometry": {
+        "outside_train_box": 1,
+        "outside_train_convex_hull": 24,
+        "nearest_train_distance_median": 0.002910875405340627,
+        "nearest_train_distance_max": 0.1823964488670951
+      },
+      "test_geometry": {
+        "outside_train_box": 0,
+        "outside_train_convex_hull": 48,
+        "nearest_train_distance_median": 0.0012603259362527972,
+        "nearest_train_distance_max": 1.5309009764098596
+      },
+      "validation_chosen": "rra_feedback",
+      "test_best": "rra_random",
+      "best_validation_regret": 0.0014949037807545683,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.0033263780190533206,
+          "test_nrmse": 0.008434151109747287,
+          "test_rmse": 0.013731291103320806
+        },
+        "rra_random": {
+          "validation_nrmse": 0.0034881030878118353,
+          "test_nrmse": 0.004060848960948467,
+          "test_rmse": 0.0066112995230734
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.0023234174986470914,
+          "test_nrmse": 0.0055557527417030355,
+          "test_rmse": 0.00904509027662926
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.13249887232733382,
+          "test_nrmse": 1.1403487326913637,
+          "test_rmse": 1.8565544064999868
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.1614166342023278,
+          "test_nrmse": 1.1235664965976622,
+          "test_rmse": 1.829231944977931
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.004384177026178599,
+          "test_nrmse": 0.005517407045655533,
+          "test_rmse": 0.00898266124161005
+        }
+      }
+    },
+    {
+      "task": "vdp1",
+      "fold": 0,
+      "train_std": 1.8125372876859438,
+      "test_std": 0.9980017936028424,
+      "validation_geometry": {
+        "outside_train_box": 1,
+        "outside_train_convex_hull": 20,
+        "nearest_train_distance_median": 0.05531438750404548,
+        "nearest_train_distance_max": 0.37123489506443813
+      },
+      "test_geometry": {
+        "outside_train_box": 3,
+        "outside_train_convex_hull": 73,
+        "nearest_train_distance_median": 0.04927117569462212,
+        "nearest_train_distance_max": 0.7962405973890373
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "polynomial_ridge",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.7311003944338406,
+          "test_nrmse": 0.6165603488012494,
+          "test_rmse": 1.117538622310916
+        },
+        "rra_random": {
+          "validation_nrmse": 0.49465577662041654,
+          "test_nrmse": 0.638038966318575,
+          "test_rmse": 1.1564694174490133
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.45852316179677577,
+          "test_nrmse": 0.5712152064056585,
+          "test_rmse": 1.0353488609034789
+        },
+        "gplearn32": {
+          "validation_nrmse": 1.0507182599969203,
+          "test_nrmse": 0.5612180942658045,
+          "test_rmse": 1.0172287223808156
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.778666462549307,
+          "test_nrmse": 0.5983174508494936,
+          "test_rmse": 1.084472689537909
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.03355096260073365,
+          "test_nrmse": 0.06300368570383716,
+          "test_rmse": 0.11419652959985067
+        }
+      }
+    },
+    {
+      "task": "vdp1",
+      "fold": 1,
+      "train_std": 1.6965452416367002,
+      "test_std": 1.0499795936161898,
+      "validation_geometry": {
+        "outside_train_box": 4,
+        "outside_train_convex_hull": 24,
+        "nearest_train_distance_median": 0.05109764897125396,
+        "nearest_train_distance_max": 0.700540898610597
+      },
+      "test_geometry": {
+        "outside_train_box": 2,
+        "outside_train_convex_hull": 52,
+        "nearest_train_distance_median": 0.048413065053532614,
+        "nearest_train_distance_max": 0.8084415324682896
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "polynomial_ridge",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.7944571215954582,
+          "test_nrmse": 0.42117746903236164,
+          "test_rmse": 0.7145466309714418
+        },
+        "rra_random": {
+          "validation_nrmse": 1.1122568135861883,
+          "test_nrmse": 0.5834034887561423,
+          "test_rmse": 0.9897704128034834
+        },
+        "rra_feedback": {
+          "validation_nrmse": 1.1102391237522948,
+          "test_nrmse": 0.6497253777529076,
+          "test_rmse": 1.1022884979973029
+        },
+        "gplearn32": {
+          "validation_nrmse": 1.5722061518405621,
+          "test_nrmse": 0.6242546706810967,
+          "test_rmse": 1.0590762911134999
+        },
+        "gplearn2560": {
+          "validation_nrmse": 1.2616015870065773,
+          "test_nrmse": 0.4626929641617363,
+          "test_rmse": 0.7849795466873739
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.07621952989977912,
+          "test_nrmse": 0.02765111718748904,
+          "test_rmse": 0.04691137129037331
+        }
+      }
+    },
+    {
+      "task": "vdp1",
+      "fold": 2,
+      "train_std": 1.9792797056656175,
+      "test_std": 0.9622183878064984,
+      "validation_geometry": {
+        "outside_train_box": 1,
+        "outside_train_convex_hull": 16,
+        "nearest_train_distance_median": 0.042234887649638356,
+        "nearest_train_distance_max": 0.8028534312466851
+      },
+      "test_geometry": {
+        "outside_train_box": 3,
+        "outside_train_convex_hull": 71,
+        "nearest_train_distance_median": 0.02988555198599753,
+        "nearest_train_distance_max": 0.7110697728840175
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "polynomial_ridge",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.4492551211223077,
+          "test_nrmse": 0.3992212445965089,
+          "test_rmse": 0.7901705075004396
+        },
+        "rra_random": {
+          "validation_nrmse": 0.6808626237446473,
+          "test_nrmse": 0.5367506691115956,
+          "test_rmse": 1.0623797063750222
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.5908233498686336,
+          "test_nrmse": 0.4729811444061178,
+          "test_rmse": 0.9361619802855278
+        },
+        "gplearn32": {
+          "validation_nrmse": 1.2781738075943927,
+          "test_nrmse": 0.7700660040437377,
+          "test_rmse": 1.5241760138267875
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.7012465292161234,
+          "test_nrmse": 0.5080378348675605,
+          "test_rmse": 1.0055489762636627
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.028438351735511572,
+          "test_nrmse": 0.0126921336113557,
+          "test_rmse": 0.0251212824785528
+        }
+      }
+    },
+    {
+      "task": "vdp1",
+      "fold": 3,
+      "train_std": 0.823466045401721,
+      "test_std": 3.047209067830304,
+      "validation_geometry": {
+        "outside_train_box": 4,
+        "outside_train_convex_hull": 27,
+        "nearest_train_distance_median": 0.0514022873394456,
+        "nearest_train_distance_max": 0.9750812097428935
+      },
+      "test_geometry": {
+        "outside_train_box": 21,
+        "outside_train_convex_hull": 77,
+        "nearest_train_distance_median": 0.06397415149207278,
+        "nearest_train_distance_max": 1.7904689120262058
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "polynomial_ridge",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 1.5057345889104066,
+          "test_nrmse": 2.2207674978166527,
+          "test_rmse": 1.828726629183754
+        },
+        "rra_random": {
+          "validation_nrmse": 1.3333801309137752,
+          "test_nrmse": 3.2162890522823337,
+          "test_rmse": 2.6485048267517826
+        },
+        "rra_feedback": {
+          "validation_nrmse": 1.330346813441626,
+          "test_nrmse": 3.198272212057217,
+          "test_rmse": 2.6336685705809706
+        },
+        "gplearn32": {
+          "validation_nrmse": 2.1687845015717775,
+          "test_nrmse": 3.5074577954067094,
+          "test_rmse": 2.8882724001970015
+        },
+        "gplearn2560": {
+          "validation_nrmse": 1.8620529351978183,
+          "test_nrmse": 3.9349545516671647,
+          "test_rmse": 3.240301463496862
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.17617572340507368,
+          "test_nrmse": 0.31221796873575647,
+          "test_rmse": 0.2571008960181915
+        }
+      }
+    },
+    {
+      "task": "glider1",
+      "fold": 0,
+      "train_std": 0.8005613753066473,
+      "test_std": 0.7640899394735658,
+      "validation_geometry": {
+        "outside_train_box": 5,
+        "outside_train_convex_hull": 9,
+        "nearest_train_distance_median": 0.12203537333379294,
+        "nearest_train_distance_max": 0.9219503338735521
+      },
+      "test_geometry": {
+        "outside_train_box": 39,
+        "outside_train_convex_hull": 78,
+        "nearest_train_distance_median": 0.47946286262296134,
+        "nearest_train_distance_max": 1.0737391740963522
+      },
+      "validation_chosen": "rra_feedback",
+      "test_best": "rra_random",
+      "best_validation_regret": 0.26851355629962725,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.9237991120389583,
+          "test_nrmse": 1.1334939890934688,
+          "test_rmse": 0.9074315068104852
+        },
+        "rra_random": {
+          "validation_nrmse": 0.8478379625701967,
+          "test_nrmse": 0.8388441948323602,
+          "test_rmse": 0.6715462622829914
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.7704747991746429,
+          "test_nrmse": 1.1073577511319874,
+          "test_rmse": 0.8865078442026999
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.9444991438566254,
+          "test_nrmse": 1.0229352886311707,
+          "test_rmse": 0.8189224815162722
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.9772116560649639,
+          "test_nrmse": 0.8915535308847435,
+          "test_rmse": 0.7137433208445877
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.9513919239560183,
+          "test_nrmse": 0.9180181462271257,
+          "test_rmse": 0.7349298697000466
+        }
+      }
+    },
+    {
+      "task": "glider1",
+      "fold": 1,
+      "train_std": 0.7612668926302947,
+      "test_std": 0.7757879033415388,
+      "validation_geometry": {
+        "outside_train_box": 1,
+        "outside_train_convex_hull": 3,
+        "nearest_train_distance_median": 0.13504517581859396,
+        "nearest_train_distance_max": 0.47549081442730007
+      },
+      "test_geometry": {
+        "outside_train_box": 21,
+        "outside_train_convex_hull": 100,
+        "nearest_train_distance_median": 0.8257806527133101,
+        "nearest_train_distance_max": 1.355674615133349
+      },
+      "validation_chosen": "rra_feedback",
+      "test_best": "rra_feedback",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.9914581311302789,
+          "test_nrmse": 0.9930182636117804,
+          "test_rmse": 0.7559519278648709
+        },
+        "rra_random": {
+          "validation_nrmse": 0.9812626857081567,
+          "test_nrmse": 1.0187529254599912,
+          "test_rmse": 0.7755428739229497
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.7484959381522428,
+          "test_nrmse": 0.9538493415478859,
+          "test_rmse": 0.7261339242776117
+        },
+        "gplearn32": {
+          "validation_nrmse": 1.0755391671863037,
+          "test_nrmse": 1.0718942718960351,
+          "test_rmse": 0.8159976215945068
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.9600396268926702,
+          "test_nrmse": 1.056112122031417,
+          "test_rmse": 0.8039831934080434
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.987184938536365,
+          "test_nrmse": 1.3218558596261658,
+          "test_rmse": 1.0062851027627582
+        }
+      }
+    },
+    {
+      "task": "glider1",
+      "fold": 2,
+      "train_std": 0.7728373702134393,
+      "test_std": 0.8069454139156454,
+      "validation_geometry": {
+        "outside_train_box": 2,
+        "outside_train_convex_hull": 5,
+        "nearest_train_distance_median": 0.11933341878725813,
+        "nearest_train_distance_max": 0.45986664606815636
+      },
+      "test_geometry": {
+        "outside_train_box": 6,
+        "outside_train_convex_hull": 7,
+        "nearest_train_distance_median": 0.19326745251778593,
+        "nearest_train_distance_max": 0.8177058118524579
+      },
+      "validation_chosen": "rra_feedback",
+      "test_best": "rra_feedback",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.8753031585799618,
+          "test_nrmse": 1.2005016753314675,
+          "test_rmse": 0.9277925576999995
+        },
+        "rra_random": {
+          "validation_nrmse": 0.8069530942043546,
+          "test_nrmse": 0.8735104565502253,
+          "test_rmse": 0.6750815240942168
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.7965323938766974,
+          "test_nrmse": 0.8451287287480407,
+          "test_rmse": 0.6531470642174628
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.9924111498759471,
+          "test_nrmse": 1.0705551072674189,
+          "test_rmse": 0.8273649937691184
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.955598461243215,
+          "test_nrmse": 0.9889403048547974,
+          "test_rmse": 0.7642900245020586
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.9054814260165874,
+          "test_nrmse": 0.957165316504393,
+          "test_rmse": 0.7397331260667694
+        }
+      }
+    },
+    {
+      "task": "glider1",
+      "fold": 3,
+      "train_std": 0.8008037605328758,
+      "test_std": 0.7785542467764888,
+      "validation_geometry": {
+        "outside_train_box": 2,
+        "outside_train_convex_hull": 7,
+        "nearest_train_distance_median": 0.16662245266302095,
+        "nearest_train_distance_max": 0.7400229031909118
+      },
+      "test_geometry": {
+        "outside_train_box": 0,
+        "outside_train_convex_hull": 0,
+        "nearest_train_distance_median": 0.24302437809774755,
+        "nearest_train_distance_max": 0.541319558426831
+      },
+      "validation_chosen": "rra_random",
+      "test_best": "rra_random",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.9940067936219067,
+          "test_nrmse": 0.9480712547434678,
+          "test_rmse": 0.7592190260516911
+        },
+        "rra_random": {
+          "validation_nrmse": 0.6258411764459222,
+          "test_nrmse": 0.6275027421207628,
+          "test_rmse": 0.5025065556349984
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.7224317000814157,
+          "test_nrmse": 0.6441754357860958,
+          "test_rmse": 0.5158581114204096
+        },
+        "gplearn32": {
+          "validation_nrmse": 1.1188545143534676,
+          "test_nrmse": 0.9738442053081309,
+          "test_rmse": 0.7798581017839012
+        },
+        "gplearn2560": {
+          "validation_nrmse": 1.0019992333630074,
+          "test_nrmse": 0.9706143153830847,
+          "test_rmse": 0.777271593785817
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.9837665121987572,
+          "test_nrmse": 0.903545355226304,
+          "test_rmse": 0.7235625182772374
+        }
+      }
+    },
+    {
+      "task": "barmag1",
+      "fold": 0,
+      "train_std": 0.24062280875070974,
+      "test_std": 0.21261880000962446,
+      "validation_geometry": {
+        "outside_train_box": 0,
+        "outside_train_convex_hull": 2,
+        "nearest_train_distance_median": 0.05812556353506597,
+        "nearest_train_distance_max": 0.8188891919535475
+      },
+      "test_geometry": {
+        "outside_train_box": 100,
+        "outside_train_convex_hull": 100,
+        "nearest_train_distance_median": 11.778940706734208,
+        "nearest_train_distance_max": 11.86333044813718
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "gplearn2560",
+      "best_validation_regret": 809.0934175251466,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.09546925245946697,
+          "test_nrmse": 4.962430437026199,
+          "test_rmse": 1.194073949987256
+        },
+        "rra_random": {
+          "validation_nrmse": 0.1003660419420635,
+          "test_nrmse": 7.525334961007719,
+          "test_rmse": 1.81076723510759
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.1278843515580793,
+          "test_nrmse": 35.431284665660364,
+          "test_rmse": 8.525575233897149
+        },
+        "gplearn32": {
+          "validation_nrmse": 1.0827877341775145,
+          "test_nrmse": 0.8913905593490784,
+          "test_rmse": 0.21448890008444146
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.46666778547303744,
+          "test_nrmse": 0.2900030657283238,
+          "test_rmse": 0.06978135222186596
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.019626166453932756,
+          "test_nrmse": 809.383420590875,
+          "test_rmse": 194.75611201883336
+        }
+      }
+    },
+    {
+      "task": "barmag1",
+      "fold": 1,
+      "train_std": 0.19723425596208496,
+      "test_std": 0.275590875650893,
+      "validation_geometry": {
+        "outside_train_box": 0,
+        "outside_train_convex_hull": 11,
+        "nearest_train_distance_median": 0.027386282996881645,
+        "nearest_train_distance_max": 0.3101790601309178
+      },
+      "test_geometry": {
+        "outside_train_box": 0,
+        "outside_train_convex_hull": 0,
+        "nearest_train_distance_median": 0.05102452525062684,
+        "nearest_train_distance_max": 0.7368288194411349
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "polynomial_ridge",
+      "best_validation_regret": 0.0,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.06630043931261799,
+          "test_nrmse": 0.8047662794460498,
+          "test_rmse": 0.158727478349917
+        },
+        "rra_random": {
+          "validation_nrmse": 0.08794405777880335,
+          "test_nrmse": 1.1116092245857332,
+          "test_rmse": 0.2192474183317573
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.09043398720015179,
+          "test_nrmse": 1.0777891772883141,
+          "test_rmse": 0.2125769464664483
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.8480797802698273,
+          "test_nrmse": 1.2253845791869613,
+          "test_rmse": 0.2416878157433529
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.14394755603101683,
+          "test_nrmse": 0.9081439517762016,
+          "test_rmse": 0.17911709663504669
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.0293575708769957,
+          "test_nrmse": 0.7301425135250467,
+          "test_rmse": 0.14400911540139913
+        }
+      }
+    },
+    {
+      "task": "barmag1",
+      "fold": 2,
+      "train_std": 0.24751056805421418,
+      "test_std": 0.2245232820430754,
+      "validation_geometry": {
+        "outside_train_box": 3,
+        "outside_train_convex_hull": 12,
+        "nearest_train_distance_median": 0.030090437382479567,
+        "nearest_train_distance_max": 0.9324823849283336
+      },
+      "test_geometry": {
+        "outside_train_box": 6,
+        "outside_train_convex_hull": 7,
+        "nearest_train_distance_median": 0.023927640653508962,
+        "nearest_train_distance_max": 1.196044340293841
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "rra_random",
+      "best_validation_regret": 0.06912616116557735,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.3737997221692711,
+          "test_nrmse": 0.32234897869957946,
+          "test_rmse": 0.0797847788296287
+        },
+        "rra_random": {
+          "validation_nrmse": 0.23254864570096057,
+          "test_nrmse": 0.16460585620925144,
+          "test_rmse": 0.040741688975402125
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.13679520696324005,
+          "test_nrmse": 0.28384043370032125,
+          "test_rmse": 0.07025350698192102
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.8099502043763929,
+          "test_nrmse": 0.638560812103697,
+          "test_rmse": 0.15805054934094637
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.3069309924126842,
+          "test_nrmse": 0.3696974902125788,
+          "test_rmse": 0.09150403581073266
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.09919085379022043,
+          "test_nrmse": 0.2337320173748288,
+          "test_rmse": 0.05785114439290133
+        }
+      }
+    },
+    {
+      "task": "barmag1",
+      "fold": 3,
+      "train_std": 0.2256163642269794,
+      "test_std": 0.17020070649399693,
+      "validation_geometry": {
+        "outside_train_box": 2,
+        "outside_train_convex_hull": 12,
+        "nearest_train_distance_median": 0.015012694552810686,
+        "nearest_train_distance_max": 0.8699205314996798
+      },
+      "test_geometry": {
+        "outside_train_box": 21,
+        "outside_train_convex_hull": 36,
+        "nearest_train_distance_median": 0.024305470856544272,
+        "nearest_train_distance_max": 1.2024624464642233
+      },
+      "validation_chosen": "polynomial_ridge",
+      "test_best": "rra_random",
+      "best_validation_regret": 0.12078742518293875,
+      "methods": {
+        "rra_static": {
+          "validation_nrmse": 0.38993114939307993,
+          "test_nrmse": 0.4208239857269547,
+          "test_rmse": 0.09494477763922178
+        },
+        "rra_random": {
+          "validation_nrmse": 0.28407682078404745,
+          "test_nrmse": 0.20356837509363992,
+          "test_rmse": 0.04592835666022103
+        },
+        "rra_feedback": {
+          "validation_nrmse": 0.08675448404300141,
+          "test_nrmse": 0.41324776889908293,
+          "test_rmse": 0.0932354591439221
+        },
+        "gplearn32": {
+          "validation_nrmse": 0.9009624709017791,
+          "test_nrmse": 0.5544534080812491,
+          "test_rmse": 0.12509376206454914
+        },
+        "gplearn2560": {
+          "validation_nrmse": 0.16753055488827318,
+          "test_nrmse": 0.310723824523245,
+          "test_rmse": 0.07010437956763647
+        },
+        "polynomial_ridge": {
+          "validation_nrmse": 0.07589686770911502,
+          "test_nrmse": 0.3243558002765787,
+          "test_rmse": 0.07317997637433396
+        }
+      }
+    }
+  ],
+  "n_folds": 16,
+  "validation_chosen_equals_test_best": 11,
+  "max_feedback_fold_fraction_of_total_error_sum": 0.732284664588478,
+  "max_feedback_fold": [
+    "barmag1",
+    0
+  ],
+  "spearman_feedback_error_vs_max_standardized_nearest_distance": 0.07352941176470588,
+  "caveats": "Public deterministic data; overlapping partitions and correlated trajectory rows; 16 folds not independent tasks. Geometry excludes labels, no new fits or method reevaluation; posthoc correlations are not causal or inferential."
+}
