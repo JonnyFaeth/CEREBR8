@@ -1,0 +1,11 @@
+# RRA research roadmap
+
+- v0.1: bounded grammar, exact verified fitting, online success memory, fixed/random/exhaustive/frozen baselines, shifted and IID streams, random and out-of-dictionary controls. Publish complete results, including failures.
+- v0.2: generate truly new compositions from a larger grammar rather than prelisting all candidates; use noise, alternate encodings, unseen functions and high-dimensional tasks; compare against symbolic regression and standard algorithm-selection baselines. Predefine total compute budget, including policy costs, and replication criteria.
+- v0.3: train a tiny open-weight neural model to solve tasks; compare activation perturbations and learned representation switching to compute-matched controls; measure accuracy, calibration, runtime, memory and sample complexity. No claims about biological consciousness.
+- v0.4: adaptive scientific discovery on known simulated dynamical systems; verify against untouched trajectories and interventions. Archive failures and provenance.
+- Review gate: external reproducibility and prior-art comparison before claims of novelty. No human-subject experiments or restricted data in this repository.
+
+RRA fits CORE (hypothesis/protocol, gate), MODEL (synthetic worlds), OPTIMIZE
+(measured comparison), and MAP (provenance/representation catalog). It is
+independent of the brain simulator and PIP/CEREBR8 Learn interface.

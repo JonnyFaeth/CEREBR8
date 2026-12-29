@@ -59,3 +59,19 @@ Select one **small legally reusable published connectome edge list** (e.g., an e
 ## Development
 
 Issues and pull requests welcome once published. The code is MIT-licensed (see LICENSE). External resources retain their own licenses. Any human research requires independent ethics review and proper consent; do not upload patient data or identifiable brain measurements into public issues or this repo.
+
+## Recursive Reality Adapter (RRA) — experimental module v0.1
+
+A bounded, evidence-gated computational experiment in representation adaptation,
+not a claim of altered consciousness. RRA-001 searches a fixed grammar of
+composable representations, verifies on separate validation observations, and
+reprioritizes successful representations across worlds without test feedback.
+
+```sh
+python -m cerebr8.cli rra --output experiments/rra/my_run
+python -m unittest discover -s tests -v
+```
+
+See [the protocol](docs/rra/PROTOCOL.md), [experiment results](docs/rra/RESULTS.md)
+and [RRA roadmap](docs/rra/ROADMAP.md). No API keys, network access, GPU or
+third-party Python dependencies required.
