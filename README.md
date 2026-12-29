@@ -214,3 +214,24 @@ python -m unittest discover -s tests -v
 
 Source data, raw lossless gzip records, summaries and unsuccessful
 hypotheses retained. Independent external replication remains open.
+
+### RRA v0.18–v0.20 — representation-aware verification, stability and grammar search
+
+[Prospective protocol](docs/rra/RESEARCH_PROGRAM_018_020.md),
+[decision record](docs/rra/RESEARCH_DECISION_018_020.md) and
+[replay](docs/rra/REPLAY_018_020.md). All three joint gates failed.
+[018](docs/rra/RESULTS_018.md): combined noise/support shift breaks the
+new verifier. [019](docs/rra/RESULTS_019.md): active Lasso passes two
+of five conditions, including measured vibration. [020](docs/rra/RESULTS_020.md):
+feedback grammar recovers exact hidden nonlinear term structure in
+3/64 evaluation worlds of one family, but loses to random grammar
+overall and verifier accepts too few. All failures and expression
+histories preserved; no promotion. Reproduced exactly 24,992 records,
+59 tests, same host only.
+
+```sh
+python -m pip install -r requirements-rra-015.txt
+PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/run_rra_018_020.py --output /tmp/rra1820
+python scripts/reproduce_rra1820.py --output /tmp/rra1820
+python -m unittest discover -s tests -v
+```

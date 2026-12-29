@@ -69,3 +69,12 @@ active sparse discovery, 020 budgeted representation invention. No
 promotion until verification and rollout requirements hold separately.
 An independent team must replicate externally; neural or human cognition
 protocols remain separate from these results.
+
+## Update after RRA-018 through RRA-020
+All joint gates missed; exact limited structural recovery but no
+qualified autonomous improvement. [Frozen protocol](RESEARCH_PROGRAM_018_020.md);
+[decision](RESEARCH_DECISION_018_020.md). Next proposed 021 active
+challenge under combined shift, 022 prospectively chosen sparse
+solver/stable recursion, 023 verified reusable grammar discovery.
+Independent reproduction remains open. No unconstrained self-modification
+or consciousness claim.

@@ -1,0 +1,3821 @@
+{
+  "protocol": "RRA-018",
+  "python": "3.12.16",
+  "summary": {
+    "thresholds": {
+      "rbf_6": 1.4,
+      "rbf_12": 1.6,
+      "rational_6": 1.5,
+      "rational_12": 1.6
+    },
+    "eligible": {
+      "rbf_6": true,
+      "rbf_12": true,
+      "rational_6": true,
+      "rational_12": true
+    },
+    "sweeps": {
+      "rbf_6": {
+        "0.4": {
+          "n": 288,
+          "accepted": 38,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.19791666666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.13194444444444445,
+          "accept_rate": 0.13194444444444445
+        },
+        "0.5": {
+          "n": 288,
+          "accepted": 60,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.3125,
+          "stress_reject": 1,
+          "correct_accept": 0.20833333333333334,
+          "accept_rate": 0.20833333333333334
+        },
+        "0.6": {
+          "n": 288,
+          "accepted": 77,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.4010416666666667,
+          "stress_reject": 1,
+          "correct_accept": 0.2673611111111111,
+          "accept_rate": 0.2673611111111111
+        },
+        "0.7": {
+          "n": 288,
+          "accepted": 91,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.4739583333333333,
+          "stress_reject": 1,
+          "correct_accept": 0.3159722222222222,
+          "accept_rate": 0.3159722222222222
+        },
+        "0.8": {
+          "n": 288,
+          "accepted": 112,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.5833333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.3888888888888889,
+          "accept_rate": 0.3888888888888889
+        },
+        "0.9": {
+          "n": 288,
+          "accepted": 127,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.6614583333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.4409722222222222,
+          "accept_rate": 0.4409722222222222
+        },
+        "1.0": {
+          "n": 288,
+          "accepted": 141,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.734375,
+          "stress_reject": 1,
+          "correct_accept": 0.4895833333333333,
+          "accept_rate": 0.4895833333333333
+        },
+        "1.1": {
+          "n": 288,
+          "accepted": 148,
+          "wrong": 1,
+          "risk": 0.006756756756756757,
+          "inlib": 0.7708333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5104166666666666,
+          "accept_rate": 0.5138888888888888
+        },
+        "1.2": {
+          "n": 288,
+          "accepted": 157,
+          "wrong": 2,
+          "risk": 0.012738853503184714,
+          "inlib": 0.8177083333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5381944444444444,
+          "accept_rate": 0.5451388888888888
+        },
+        "1.3": {
+          "n": 288,
+          "accepted": 169,
+          "wrong": 6,
+          "risk": 0.03550295857988166,
+          "inlib": 0.8802083333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5659722222222222,
+          "accept_rate": 0.5868055555555556
+        },
+        "1.4": {
+          "n": 288,
+          "accepted": 173,
+          "wrong": 8,
+          "risk": 0.046242774566473986,
+          "inlib": 0.9010416666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.5729166666666666,
+          "accept_rate": 0.6006944444444444
+        },
+        "1.5": {
+          "n": 288,
+          "accepted": 177,
+          "wrong": 10,
+          "risk": 0.05649717514124294,
+          "inlib": 0.921875,
+          "stress_reject": 1,
+          "correct_accept": 0.5798611111111112,
+          "accept_rate": 0.6145833333333334
+        },
+        "1.6": {
+          "n": 288,
+          "accepted": 182,
+          "wrong": 10,
+          "risk": 0.054945054945054944,
+          "inlib": 0.9479166666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.5972222222222222,
+          "accept_rate": 0.6319444444444444
+        }
+      },
+      "rbf_12": {
+        "0.4": {
+          "n": 288,
+          "accepted": 26,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.13541666666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.09027777777777778,
+          "accept_rate": 0.09027777777777778
+        },
+        "0.5": {
+          "n": 288,
+          "accepted": 49,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.2552083333333333,
+          "stress_reject": 1,
+          "correct_accept": 0.1701388888888889,
+          "accept_rate": 0.1701388888888889
+        },
+        "0.6": {
+          "n": 288,
+          "accepted": 69,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.359375,
+          "stress_reject": 1,
+          "correct_accept": 0.23958333333333334,
+          "accept_rate": 0.23958333333333334
+        },
+        "0.7": {
+          "n": 288,
+          "accepted": 84,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.4375,
+          "stress_reject": 1,
+          "correct_accept": 0.2916666666666667,
+          "accept_rate": 0.2916666666666667
+        },
+        "0.8": {
+          "n": 288,
+          "accepted": 102,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.53125,
+          "stress_reject": 1,
+          "correct_accept": 0.3541666666666667,
+          "accept_rate": 0.3541666666666667
+        },
+        "0.9": {
+          "n": 288,
+          "accepted": 116,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.6041666666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.4027777777777778,
+          "accept_rate": 0.4027777777777778
+        },
+        "1.0": {
+          "n": 288,
+          "accepted": 130,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.6770833333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.4513888888888889,
+          "accept_rate": 0.4513888888888889
+        },
+        "1.1": {
+          "n": 288,
+          "accepted": 140,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.7291666666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.4861111111111111,
+          "accept_rate": 0.4861111111111111
+        },
+        "1.2": {
+          "n": 288,
+          "accepted": 150,
+          "wrong": 1,
+          "risk": 0.006666666666666667,
+          "inlib": 0.78125,
+          "stress_reject": 1,
+          "correct_accept": 0.5173611111111112,
+          "accept_rate": 0.5208333333333334
+        },
+        "1.3": {
+          "n": 288,
+          "accepted": 158,
+          "wrong": 3,
+          "risk": 0.0189873417721519,
+          "inlib": 0.8229166666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.5381944444444444,
+          "accept_rate": 0.5486111111111112
+        },
+        "1.4": {
+          "n": 288,
+          "accepted": 162,
+          "wrong": 3,
+          "risk": 0.018518518518518517,
+          "inlib": 0.84375,
+          "stress_reject": 1,
+          "correct_accept": 0.5520833333333334,
+          "accept_rate": 0.5625
+        },
+        "1.5": {
+          "n": 288,
+          "accepted": 169,
+          "wrong": 6,
+          "risk": 0.03550295857988166,
+          "inlib": 0.8802083333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5659722222222222,
+          "accept_rate": 0.5868055555555556
+        },
+        "1.6": {
+          "n": 288,
+          "accepted": 175,
+          "wrong": 7,
+          "risk": 0.04,
+          "inlib": 0.9114583333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5833333333333334,
+          "accept_rate": 0.6076388888888888
+        }
+      },
+      "rational_6": {
+        "0.4": {
+          "n": 288,
+          "accepted": 23,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.11979166666666667,
+          "stress_reject": 1,
+          "correct_accept": 0.0798611111111111,
+          "accept_rate": 0.0798611111111111
+        },
+        "0.5": {
+          "n": 288,
+          "accepted": 46,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.23958333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.1597222222222222,
+          "accept_rate": 0.1597222222222222
+        },
+        "0.6": {
+          "n": 288,
+          "accepted": 69,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.359375,
+          "stress_reject": 1,
+          "correct_accept": 0.23958333333333334,
+          "accept_rate": 0.23958333333333334
+        },
+        "0.7": {
+          "n": 288,
+          "accepted": 82,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.4270833333333333,
+          "stress_reject": 1,
+          "correct_accept": 0.2847222222222222,
+          "accept_rate": 0.2847222222222222
+        },
+        "0.8": {
+          "n": 288,
+          "accepted": 107,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.5572916666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.3715277777777778,
+          "accept_rate": 0.3715277777777778
+        },
+        "0.9": {
+          "n": 288,
+          "accepted": 124,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.6458333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.4305555555555556,
+          "accept_rate": 0.4305555555555556
+        },
+        "1.0": {
+          "n": 288,
+          "accepted": 134,
+          "wrong": 1,
+          "risk": 0.007462686567164179,
+          "inlib": 0.6979166666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.4618055555555556,
+          "accept_rate": 0.4652777777777778
+        },
+        "1.1": {
+          "n": 288,
+          "accepted": 149,
+          "wrong": 1,
+          "risk": 0.006711409395973154,
+          "inlib": 0.7760416666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.5138888888888888,
+          "accept_rate": 0.5173611111111112
+        },
+        "1.2": {
+          "n": 288,
+          "accepted": 156,
+          "wrong": 3,
+          "risk": 0.019230769230769232,
+          "inlib": 0.8125,
+          "stress_reject": 1,
+          "correct_accept": 0.53125,
+          "accept_rate": 0.5416666666666666
+        },
+        "1.3": {
+          "n": 288,
+          "accepted": 159,
+          "wrong": 4,
+          "risk": 0.025157232704402517,
+          "inlib": 0.828125,
+          "stress_reject": 1,
+          "correct_accept": 0.5381944444444444,
+          "accept_rate": 0.5520833333333334
+        },
+        "1.4": {
+          "n": 288,
+          "accepted": 167,
+          "wrong": 6,
+          "risk": 0.03592814371257485,
+          "inlib": 0.8697916666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.5590277777777778,
+          "accept_rate": 0.5798611111111112
+        },
+        "1.5": {
+          "n": 288,
+          "accepted": 172,
+          "wrong": 8,
+          "risk": 0.046511627906976744,
+          "inlib": 0.8958333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5694444444444444,
+          "accept_rate": 0.5972222222222222
+        },
+        "1.6": {
+          "n": 288,
+          "accepted": 172,
+          "wrong": 8,
+          "risk": 0.046511627906976744,
+          "inlib": 0.8958333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5694444444444444,
+          "accept_rate": 0.5972222222222222
+        }
+      },
+      "rational_12": {
+        "0.4": {
+          "n": 288,
+          "accepted": 20,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.10416666666666667,
+          "stress_reject": 1,
+          "correct_accept": 0.06944444444444445,
+          "accept_rate": 0.06944444444444445
+        },
+        "0.5": {
+          "n": 288,
+          "accepted": 41,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.21354166666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.1423611111111111,
+          "accept_rate": 0.1423611111111111
+        },
+        "0.6": {
+          "n": 288,
+          "accepted": 62,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.3229166666666667,
+          "stress_reject": 1,
+          "correct_accept": 0.2152777777777778,
+          "accept_rate": 0.2152777777777778
+        },
+        "0.7": {
+          "n": 288,
+          "accepted": 76,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.3958333333333333,
+          "stress_reject": 1,
+          "correct_accept": 0.2638888888888889,
+          "accept_rate": 0.2638888888888889
+        },
+        "0.8": {
+          "n": 288,
+          "accepted": 94,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.4895833333333333,
+          "stress_reject": 1,
+          "correct_accept": 0.3263888888888889,
+          "accept_rate": 0.3263888888888889
+        },
+        "0.9": {
+          "n": 288,
+          "accepted": 108,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.5625,
+          "stress_reject": 1,
+          "correct_accept": 0.375,
+          "accept_rate": 0.375
+        },
+        "1.0": {
+          "n": 288,
+          "accepted": 124,
+          "wrong": 1,
+          "risk": 0.008064516129032258,
+          "inlib": 0.6458333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.4270833333333333,
+          "accept_rate": 0.4305555555555556
+        },
+        "1.1": {
+          "n": 288,
+          "accepted": 135,
+          "wrong": 1,
+          "risk": 0.007407407407407408,
+          "inlib": 0.703125,
+          "stress_reject": 1,
+          "correct_accept": 0.4652777777777778,
+          "accept_rate": 0.46875
+        },
+        "1.2": {
+          "n": 288,
+          "accepted": 142,
+          "wrong": 3,
+          "risk": 0.02112676056338028,
+          "inlib": 0.7395833333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.4826388888888889,
+          "accept_rate": 0.4930555555555556
+        },
+        "1.3": {
+          "n": 288,
+          "accepted": 147,
+          "wrong": 3,
+          "risk": 0.02040816326530612,
+          "inlib": 0.765625,
+          "stress_reject": 1,
+          "correct_accept": 0.5,
+          "accept_rate": 0.5104166666666666
+        },
+        "1.4": {
+          "n": 288,
+          "accepted": 157,
+          "wrong": 5,
+          "risk": 0.03184713375796178,
+          "inlib": 0.8177083333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5277777777777778,
+          "accept_rate": 0.5451388888888888
+        },
+        "1.5": {
+          "n": 288,
+          "accepted": 160,
+          "wrong": 5,
+          "risk": 0.03125,
+          "inlib": 0.8333333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.5381944444444444,
+          "accept_rate": 0.5555555555555556
+        },
+        "1.6": {
+          "n": 288,
+          "accepted": 161,
+          "wrong": 5,
+          "risk": 0.031055900621118012,
+          "inlib": 0.8385416666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.5416666666666666,
+          "accept_rate": 0.5590277777777778
+        }
+      }
+    },
+    "splits": {
+      "development": {
+        "rbf_6": {
+          "old": {
+            "n": 288,
+            "accepted": 182,
+            "wrong": 10,
+            "risk": 0.054945054945054944,
+            "inlib": 0.9479166666666666,
+            "stress_reject": 1,
+            "correct_accept": 0.5972222222222222,
+            "accept_rate": 0.6319444444444444,
+            "upper": 0.08333333333333333,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 45,
+                "wrong": 1,
+                "risk": 0.022222222222222223,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.6111111111111112,
+                "accept_rate": 0.625
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 42,
+                "wrong": 9,
+                "risk": 0.21428571428571427,
+                "inlib": 0.875,
+                "stress_reject": 1,
+                "correct_accept": 0.4583333333333333,
+                "accept_rate": 0.5833333333333334
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 129,
+            "wrong": 2,
+            "risk": 0.015503875968992248,
+            "inlib": 0.671875,
+            "stress_reject": 1,
+            "correct_accept": 0.4409722222222222,
+            "accept_rate": 0.4479166666666667,
+            "upper": 0.03125,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 45,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 20,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.4166666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.2777777777777778,
+                "accept_rate": 0.2777777777777778
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 16,
+                "wrong": 2,
+                "risk": 0.125,
+                "inlib": 0.3333333333333333,
+                "stress_reject": 1,
+                "correct_accept": 0.19444444444444445,
+                "accept_rate": 0.2222222222222222
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 180,
+            "wrong": 7,
+            "risk": 0.03888888888888889,
+            "inlib": 0.9375,
+            "stress_reject": 1,
+            "correct_accept": 0.6006944444444444,
+            "accept_rate": 0.625,
+            "upper": 0.06179775280898876,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 46,
+                "wrong": 1,
+                "risk": 0.021739130434782608,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 39,
+                "wrong": 6,
+                "risk": 0.15384615384615385,
+                "inlib": 0.8125,
+                "stress_reject": 1,
+                "correct_accept": 0.4583333333333333,
+                "accept_rate": 0.5416666666666666
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 173,
+            "wrong": 8,
+            "risk": 0.046242774566473986,
+            "inlib": 0.9010416666666666,
+            "stress_reject": 1,
+            "correct_accept": 0.5729166666666666,
+            "accept_rate": 0.6006944444444444,
+            "upper": 0.06896551724137931,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 2,
+                "risk": 0.041666666666666664,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 29,
+                "wrong": 6,
+                "risk": 0.20689655172413793,
+                "inlib": 0.6041666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.3194444444444444,
+                "accept_rate": 0.4027777777777778
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rbf_12": {
+          "old": {
+            "n": 288,
+            "accepted": 182,
+            "wrong": 10,
+            "risk": 0.054945054945054944,
+            "inlib": 0.9479166666666666,
+            "stress_reject": 1,
+            "correct_accept": 0.5972222222222222,
+            "accept_rate": 0.6319444444444444,
+            "upper": 0.08333333333333333,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 45,
+                "wrong": 1,
+                "risk": 0.022222222222222223,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.6111111111111112,
+                "accept_rate": 0.625
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 42,
+                "wrong": 9,
+                "risk": 0.21428571428571427,
+                "inlib": 0.875,
+                "stress_reject": 1,
+                "correct_accept": 0.4583333333333333,
+                "accept_rate": 0.5833333333333334
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 129,
+            "wrong": 2,
+            "risk": 0.015503875968992248,
+            "inlib": 0.671875,
+            "stress_reject": 1,
+            "correct_accept": 0.4409722222222222,
+            "accept_rate": 0.4479166666666667,
+            "upper": 0.03125,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 45,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 20,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.4166666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.2777777777777778,
+                "accept_rate": 0.2777777777777778
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 16,
+                "wrong": 2,
+                "risk": 0.125,
+                "inlib": 0.3333333333333333,
+                "stress_reject": 1,
+                "correct_accept": 0.19444444444444445,
+                "accept_rate": 0.2222222222222222
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 184,
+            "wrong": 9,
+            "risk": 0.04891304347826087,
+            "inlib": 0.9583333333333334,
+            "stress_reject": 1,
+            "correct_accept": 0.6076388888888888,
+            "accept_rate": 0.6388888888888888,
+            "upper": 0.07526881720430108,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 46,
+                "wrong": 1,
+                "risk": 0.021739130434782608,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 43,
+                "wrong": 8,
+                "risk": 0.18604651162790697,
+                "inlib": 0.8958333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.4861111111111111,
+                "accept_rate": 0.5972222222222222
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 175,
+            "wrong": 7,
+            "risk": 0.04,
+            "inlib": 0.9114583333333334,
+            "stress_reject": 1,
+            "correct_accept": 0.5833333333333334,
+            "accept_rate": 0.6076388888888888,
+            "upper": 0.056179775280898875,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 1,
+                "risk": 0.02127659574468085,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 32,
+                "wrong": 6,
+                "risk": 0.1875,
+                "inlib": 0.6666666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.3611111111111111,
+                "accept_rate": 0.4444444444444444
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rational_6": {
+          "old": {
+            "n": 288,
+            "accepted": 168,
+            "wrong": 6,
+            "risk": 0.03571428571428571,
+            "inlib": 0.875,
+            "stress_reject": 1,
+            "correct_accept": 0.5625,
+            "accept_rate": 0.5833333333333334,
+            "upper": 0.058823529411764705,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 43,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.8958333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.5972222222222222,
+                "accept_rate": 0.5972222222222222
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 44,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9166666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6111111111111112,
+                "accept_rate": 0.6111111111111112
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 33,
+                "wrong": 6,
+                "risk": 0.18181818181818182,
+                "inlib": 0.6875,
+                "stress_reject": 1,
+                "correct_accept": 0.375,
+                "accept_rate": 0.4583333333333333
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 120,
+            "wrong": 1,
+            "risk": 0.008333333333333333,
+            "inlib": 0.625,
+            "stress_reject": 1,
+            "correct_accept": 0.4131944444444444,
+            "accept_rate": 0.4166666666666667,
+            "upper": 0.023255813953488372,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 36,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.75,
+                "stress_reject": 1,
+                "correct_accept": 0.5,
+                "accept_rate": 0.5
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 20,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.4166666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.2777777777777778,
+                "accept_rate": 0.2777777777777778
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 16,
+                "wrong": 1,
+                "risk": 0.0625,
+                "inlib": 0.3333333333333333,
+                "stress_reject": 1,
+                "correct_accept": 0.20833333333333334,
+                "accept_rate": 0.2222222222222222
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 177,
+            "wrong": 7,
+            "risk": 0.03954802259887006,
+            "inlib": 0.921875,
+            "stress_reject": 1,
+            "correct_accept": 0.5902777777777778,
+            "accept_rate": 0.6145833333333334,
+            "upper": 0.06111111111111111,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 45,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 46,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 38,
+                "wrong": 7,
+                "risk": 0.18421052631578946,
+                "inlib": 0.7916666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.4305555555555556,
+                "accept_rate": 0.5277777777777778
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 172,
+            "wrong": 8,
+            "risk": 0.046511627906976744,
+            "inlib": 0.8958333333333334,
+            "stress_reject": 1,
+            "correct_accept": 0.5694444444444444,
+            "accept_rate": 0.5972222222222222,
+            "upper": 0.06779661016949153,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 2,
+                "risk": 0.041666666666666664,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 1,
+                "risk": 0.020833333333333332,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 28,
+                "wrong": 5,
+                "risk": 0.17857142857142858,
+                "inlib": 0.5833333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.3194444444444444,
+                "accept_rate": 0.3888888888888889
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rational_12": {
+          "old": {
+            "n": 288,
+            "accepted": 168,
+            "wrong": 6,
+            "risk": 0.03571428571428571,
+            "inlib": 0.875,
+            "stress_reject": 1,
+            "correct_accept": 0.5625,
+            "accept_rate": 0.5833333333333334,
+            "upper": 0.058823529411764705,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 43,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.8958333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.5972222222222222,
+                "accept_rate": 0.5972222222222222
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 44,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9166666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6111111111111112,
+                "accept_rate": 0.6111111111111112
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 33,
+                "wrong": 6,
+                "risk": 0.18181818181818182,
+                "inlib": 0.6875,
+                "stress_reject": 1,
+                "correct_accept": 0.375,
+                "accept_rate": 0.4583333333333333
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 120,
+            "wrong": 1,
+            "risk": 0.008333333333333333,
+            "inlib": 0.625,
+            "stress_reject": 1,
+            "correct_accept": 0.4131944444444444,
+            "accept_rate": 0.4166666666666667,
+            "upper": 0.023255813953488372,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 36,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.75,
+                "stress_reject": 1,
+                "correct_accept": 0.5,
+                "accept_rate": 0.5
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 20,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.4166666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.2777777777777778,
+                "accept_rate": 0.2777777777777778
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 16,
+                "wrong": 1,
+                "risk": 0.0625,
+                "inlib": 0.3333333333333333,
+                "stress_reject": 1,
+                "correct_accept": 0.20833333333333334,
+                "accept_rate": 0.2222222222222222
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 176,
+            "wrong": 7,
+            "risk": 0.03977272727272727,
+            "inlib": 0.9166666666666666,
+            "stress_reject": 1,
+            "correct_accept": 0.5868055555555556,
+            "accept_rate": 0.6111111111111112,
+            "upper": 0.061452513966480445,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 44,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9166666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6111111111111112,
+                "accept_rate": 0.6111111111111112
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 46,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 38,
+                "wrong": 7,
+                "risk": 0.18421052631578946,
+                "inlib": 0.7916666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.4305555555555556,
+                "accept_rate": 0.5277777777777778
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 161,
+            "wrong": 5,
+            "risk": 0.031055900621118012,
+            "inlib": 0.8385416666666666,
+            "stress_reject": 1,
+            "correct_accept": 0.5416666666666666,
+            "accept_rate": 0.5590277777777778,
+            "upper": 0.054878048780487805,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 46,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 1,
+                "risk": 0.020833333333333332,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 19,
+                "wrong": 4,
+                "risk": 0.21052631578947367,
+                "inlib": 0.3958333333333333,
+                "stress_reject": 1,
+                "correct_accept": 0.20833333333333334,
+                "accept_rate": 0.2638888888888889
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      "calibration": {
+        "rbf_6": {
+          "old": {
+            "n": 288,
+            "accepted": 193,
+            "wrong": 22,
+            "risk": 0.11398963730569948,
+            "inlib": 0.9166666666666666,
+            "stress_reject": 0.8229166666666666,
+            "correct_accept": 0.59375,
+            "accept_rate": 0.6701388888888888,
+            "upper": 0.14358974358974358,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 53,
+                "wrong": 3,
+                "risk": 0.05660377358490566,
+                "inlib": 1,
+                "stress_reject": 0.7916666666666666,
+                "correct_accept": 0.6944444444444444,
+                "accept_rate": 0.7361111111111112
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 56,
+                "wrong": 13,
+                "risk": 0.23214285714285715,
+                "inlib": 0.9375,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.5972222222222222,
+                "accept_rate": 0.7777777777777778
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 37,
+                "wrong": 6,
+                "risk": 0.16216216216216217,
+                "inlib": 0.75,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.4305555555555556,
+                "accept_rate": 0.5138888888888888
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 129,
+            "wrong": 1,
+            "risk": 0.007751937984496124,
+            "inlib": 0.6614583333333334,
+            "stress_reject": 0.9791666666666666,
+            "correct_accept": 0.4444444444444444,
+            "accept_rate": 0.4479166666666667,
+            "upper": 0.023622047244094488,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 45,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 23,
+                "wrong": 1,
+                "risk": 0.043478260869565216,
+                "inlib": 0.4583333333333333,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.3055555555555556,
+                "accept_rate": 0.3194444444444444
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 13,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.2708333333333333,
+                "stress_reject": 1,
+                "correct_accept": 0.18055555555555555,
+                "accept_rate": 0.18055555555555555
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 185,
+            "wrong": 15,
+            "risk": 0.08108108108108109,
+            "inlib": 0.9166666666666666,
+            "stress_reject": 0.90625,
+            "correct_accept": 0.5902777777777778,
+            "accept_rate": 0.6423611111111112,
+            "upper": 0.12041884816753927,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 50,
+                "wrong": 1,
+                "risk": 0.02,
+                "inlib": 1,
+                "stress_reject": 0.9166666666666666,
+                "correct_accept": 0.6805555555555556,
+                "accept_rate": 0.6944444444444444
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 49,
+                "wrong": 8,
+                "risk": 0.16326530612244897,
+                "inlib": 0.8958333333333334,
+                "stress_reject": 0.75,
+                "correct_accept": 0.5694444444444444,
+                "accept_rate": 0.6805555555555556
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 39,
+                "wrong": 6,
+                "risk": 0.15384615384615385,
+                "inlib": 0.7916666666666666,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.4583333333333333,
+                "accept_rate": 0.5416666666666666
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 190,
+            "wrong": 25,
+            "risk": 0.13157894736842105,
+            "inlib": 0.9010416666666666,
+            "stress_reject": 0.8229166666666666,
+            "correct_accept": 0.5729166666666666,
+            "accept_rate": 0.6597222222222222,
+            "upper": 0.164021164021164,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 51,
+                "wrong": 2,
+                "risk": 0.0392156862745098,
+                "inlib": 1,
+                "stress_reject": 0.875,
+                "correct_accept": 0.6805555555555556,
+                "accept_rate": 0.7083333333333334
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 53,
+                "wrong": 11,
+                "risk": 0.20754716981132076,
+                "inlib": 0.9166666666666666,
+                "stress_reject": 0.625,
+                "correct_accept": 0.5833333333333334,
+                "accept_rate": 0.7361111111111112
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 38,
+                "wrong": 12,
+                "risk": 0.3157894736842105,
+                "inlib": 0.6875,
+                "stress_reject": 0.7916666666666666,
+                "correct_accept": 0.3611111111111111,
+                "accept_rate": 0.5277777777777778
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rbf_12": {
+          "old": {
+            "n": 288,
+            "accepted": 193,
+            "wrong": 22,
+            "risk": 0.11398963730569948,
+            "inlib": 0.9166666666666666,
+            "stress_reject": 0.8229166666666666,
+            "correct_accept": 0.59375,
+            "accept_rate": 0.6701388888888888,
+            "upper": 0.14358974358974358,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 53,
+                "wrong": 3,
+                "risk": 0.05660377358490566,
+                "inlib": 1,
+                "stress_reject": 0.7916666666666666,
+                "correct_accept": 0.6944444444444444,
+                "accept_rate": 0.7361111111111112
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 56,
+                "wrong": 13,
+                "risk": 0.23214285714285715,
+                "inlib": 0.9375,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.5972222222222222,
+                "accept_rate": 0.7777777777777778
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 37,
+                "wrong": 6,
+                "risk": 0.16216216216216217,
+                "inlib": 0.75,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.4305555555555556,
+                "accept_rate": 0.5138888888888888
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 129,
+            "wrong": 1,
+            "risk": 0.007751937984496124,
+            "inlib": 0.6614583333333334,
+            "stress_reject": 0.9791666666666666,
+            "correct_accept": 0.4444444444444444,
+            "accept_rate": 0.4479166666666667,
+            "upper": 0.023622047244094488,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 45,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 23,
+                "wrong": 1,
+                "risk": 0.043478260869565216,
+                "inlib": 0.4583333333333333,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.3055555555555556,
+                "accept_rate": 0.3194444444444444
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 13,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.2708333333333333,
+                "stress_reject": 1,
+                "correct_accept": 0.18055555555555555,
+                "accept_rate": 0.18055555555555555
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 184,
+            "wrong": 12,
+            "risk": 0.06521739130434782,
+            "inlib": 0.9270833333333334,
+            "stress_reject": 0.9375,
+            "correct_accept": 0.5972222222222222,
+            "accept_rate": 0.6388888888888888,
+            "upper": 0.09392265193370165,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 47,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 51,
+                "wrong": 8,
+                "risk": 0.1568627450980392,
+                "inlib": 0.9375,
+                "stress_reject": 0.75,
+                "correct_accept": 0.5972222222222222,
+                "accept_rate": 0.7083333333333334
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 38,
+                "wrong": 4,
+                "risk": 0.10526315789473684,
+                "inlib": 0.7916666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.4722222222222222,
+                "accept_rate": 0.5277777777777778
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 190,
+            "wrong": 27,
+            "risk": 0.14210526315789473,
+            "inlib": 0.875,
+            "stress_reject": 0.7708333333333334,
+            "correct_accept": 0.5659722222222222,
+            "accept_rate": 0.6597222222222222,
+            "upper": 0.1736842105263158,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 52,
+                "wrong": 4,
+                "risk": 0.07692307692307693,
+                "inlib": 1,
+                "stress_reject": 0.8333333333333334,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.7222222222222222
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 49,
+                "wrong": 1,
+                "risk": 0.02040816326530612,
+                "inlib": 1,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6805555555555556
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 55,
+                "wrong": 13,
+                "risk": 0.23636363636363636,
+                "inlib": 0.9166666666666666,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.5833333333333334,
+                "accept_rate": 0.7638888888888888
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 34,
+                "wrong": 9,
+                "risk": 0.2647058823529412,
+                "inlib": 0.5833333333333334,
+                "stress_reject": 0.75,
+                "correct_accept": 0.3472222222222222,
+                "accept_rate": 0.4722222222222222
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rational_6": {
+          "old": {
+            "n": 288,
+            "accepted": 210,
+            "wrong": 29,
+            "risk": 0.1380952380952381,
+            "inlib": 0.9166666666666666,
+            "stress_reject": 0.6458333333333334,
+            "correct_accept": 0.6284722222222222,
+            "accept_rate": 0.7291666666666666,
+            "upper": 0.16901408450704225,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 60,
+                "wrong": 2,
+                "risk": 0.03333333333333333,
+                "inlib": 1,
+                "stress_reject": 0.5,
+                "correct_accept": 0.8055555555555556,
+                "accept_rate": 0.8333333333333334
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 3,
+                "risk": 0.0625,
+                "inlib": 0.9375,
+                "stress_reject": 0.875,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 58,
+                "wrong": 7,
+                "risk": 0.1206896551724138,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 0.5,
+                "correct_accept": 0.7083333333333334,
+                "accept_rate": 0.8055555555555556
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 44,
+                "wrong": 17,
+                "risk": 0.38636363636363635,
+                "inlib": 0.7708333333333334,
+                "stress_reject": 0.7083333333333334,
+                "correct_accept": 0.375,
+                "accept_rate": 0.6111111111111112
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 137,
+            "wrong": 10,
+            "risk": 0.072992700729927,
+            "inlib": 0.6145833333333334,
+            "stress_reject": 0.8020833333333334,
+            "correct_accept": 0.4409722222222222,
+            "accept_rate": 0.4756944444444444,
+            "upper": 0.1095890410958904,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 59,
+                "wrong": 2,
+                "risk": 0.03389830508474576,
+                "inlib": 1,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.7916666666666666,
+                "accept_rate": 0.8194444444444444
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 34,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.7083333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.4722222222222222,
+                "accept_rate": 0.4722222222222222
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 30,
+                "wrong": 5,
+                "risk": 0.16666666666666666,
+                "inlib": 0.5,
+                "stress_reject": 0.75,
+                "correct_accept": 0.3472222222222222,
+                "accept_rate": 0.4166666666666667
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 14,
+                "wrong": 3,
+                "risk": 0.21428571428571427,
+                "inlib": 0.25,
+                "stress_reject": 0.9166666666666666,
+                "correct_accept": 0.1527777777777778,
+                "accept_rate": 0.19444444444444445
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 186,
+            "wrong": 13,
+            "risk": 0.06989247311827956,
+            "inlib": 0.890625,
+            "stress_reject": 0.84375,
+            "correct_accept": 0.6006944444444444,
+            "accept_rate": 0.6458333333333334,
+            "upper": 0.09392265193370165,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 53,
+                "wrong": 1,
+                "risk": 0.018867924528301886,
+                "inlib": 1,
+                "stress_reject": 0.7916666666666666,
+                "correct_accept": 0.7222222222222222,
+                "accept_rate": 0.7361111111111112
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 44,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9166666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6111111111111112,
+                "accept_rate": 0.6111111111111112
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 53,
+                "wrong": 4,
+                "risk": 0.07547169811320754,
+                "inlib": 0.9166666666666666,
+                "stress_reject": 0.625,
+                "correct_accept": 0.6805555555555556,
+                "accept_rate": 0.7361111111111112
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 36,
+                "wrong": 8,
+                "risk": 0.2222222222222222,
+                "inlib": 0.7291666666666666,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.3888888888888889,
+                "accept_rate": 0.5
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 194,
+            "wrong": 24,
+            "risk": 0.12371134020618557,
+            "inlib": 0.8802083333333334,
+            "stress_reject": 0.7395833333333334,
+            "correct_accept": 0.5902777777777778,
+            "accept_rate": 0.6736111111111112,
+            "upper": 0.15422885572139303,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 56,
+                "wrong": 1,
+                "risk": 0.017857142857142856,
+                "inlib": 1,
+                "stress_reject": 0.6666666666666666,
+                "correct_accept": 0.7638888888888888,
+                "accept_rate": 0.7777777777777778
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 49,
+                "wrong": 3,
+                "risk": 0.061224489795918366,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 0.875,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6805555555555556
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 59,
+                "wrong": 6,
+                "risk": 0.1016949152542373,
+                "inlib": 1,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.7361111111111112,
+                "accept_rate": 0.8194444444444444
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 30,
+                "wrong": 14,
+                "risk": 0.4666666666666667,
+                "inlib": 0.5625,
+                "stress_reject": 0.875,
+                "correct_accept": 0.2222222222222222,
+                "accept_rate": 0.4166666666666667
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rational_12": {
+          "old": {
+            "n": 288,
+            "accepted": 210,
+            "wrong": 29,
+            "risk": 0.1380952380952381,
+            "inlib": 0.9166666666666666,
+            "stress_reject": 0.6458333333333334,
+            "correct_accept": 0.6284722222222222,
+            "accept_rate": 0.7291666666666666,
+            "upper": 0.16901408450704225,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 60,
+                "wrong": 2,
+                "risk": 0.03333333333333333,
+                "inlib": 1,
+                "stress_reject": 0.5,
+                "correct_accept": 0.8055555555555556,
+                "accept_rate": 0.8333333333333334
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 3,
+                "risk": 0.0625,
+                "inlib": 0.9375,
+                "stress_reject": 0.875,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 58,
+                "wrong": 7,
+                "risk": 0.1206896551724138,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 0.5,
+                "correct_accept": 0.7083333333333334,
+                "accept_rate": 0.8055555555555556
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 44,
+                "wrong": 17,
+                "risk": 0.38636363636363635,
+                "inlib": 0.7708333333333334,
+                "stress_reject": 0.7083333333333334,
+                "correct_accept": 0.375,
+                "accept_rate": 0.6111111111111112
+              }
+            }
+          },
+          "strict": {
+            "n": 288,
+            "accepted": 137,
+            "wrong": 10,
+            "risk": 0.072992700729927,
+            "inlib": 0.6145833333333334,
+            "stress_reject": 0.8020833333333334,
+            "correct_accept": 0.4409722222222222,
+            "accept_rate": 0.4756944444444444,
+            "upper": 0.1095890410958904,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 59,
+                "wrong": 2,
+                "risk": 0.03389830508474576,
+                "inlib": 1,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.7916666666666666,
+                "accept_rate": 0.8194444444444444
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 34,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.7083333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.4722222222222222,
+                "accept_rate": 0.4722222222222222
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 30,
+                "wrong": 5,
+                "risk": 0.16666666666666666,
+                "inlib": 0.5,
+                "stress_reject": 0.75,
+                "correct_accept": 0.3472222222222222,
+                "accept_rate": 0.4166666666666667
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 14,
+                "wrong": 3,
+                "risk": 0.21428571428571427,
+                "inlib": 0.25,
+                "stress_reject": 0.9166666666666666,
+                "correct_accept": 0.1527777777777778,
+                "accept_rate": 0.19444444444444445
+              }
+            }
+          },
+          "challenge": {
+            "n": 288,
+            "accepted": 188,
+            "wrong": 11,
+            "risk": 0.05851063829787234,
+            "inlib": 0.9114583333333334,
+            "stress_reject": 0.8645833333333334,
+            "correct_accept": 0.6145833333333334,
+            "accept_rate": 0.6527777777777778,
+            "upper": 0.0797872340425532,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 50,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 0.9166666666666666,
+                "correct_accept": 0.6944444444444444,
+                "accept_rate": 0.6944444444444444
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 46,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 55,
+                "wrong": 3,
+                "risk": 0.05454545454545454,
+                "inlib": 0.9375,
+                "stress_reject": 0.5833333333333334,
+                "correct_accept": 0.7222222222222222,
+                "accept_rate": 0.7638888888888888
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 37,
+                "wrong": 8,
+                "risk": 0.21621621621621623,
+                "inlib": 0.75,
+                "stress_reject": 0.9583333333333334,
+                "correct_accept": 0.4027777777777778,
+                "accept_rate": 0.5138888888888888
+              }
+            }
+          },
+          "aware": {
+            "n": 288,
+            "accepted": 190,
+            "wrong": 20,
+            "risk": 0.10526315789473684,
+            "inlib": 0.8541666666666666,
+            "stress_reject": 0.7291666666666666,
+            "correct_accept": 0.5902777777777778,
+            "accept_rate": 0.6597222222222222,
+            "upper": 0.1326530612244898,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 59,
+                "wrong": 2,
+                "risk": 0.03389830508474576,
+                "inlib": 1,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.7916666666666666,
+                "accept_rate": 0.8194444444444444
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 48,
+                "wrong": 2,
+                "risk": 0.041666666666666664,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 0.9166666666666666,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 59,
+                "wrong": 6,
+                "risk": 0.1016949152542373,
+                "inlib": 1,
+                "stress_reject": 0.5416666666666666,
+                "correct_accept": 0.7361111111111112,
+                "accept_rate": 0.8194444444444444
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 24,
+                "wrong": 10,
+                "risk": 0.4166666666666667,
+                "inlib": 0.4583333333333333,
+                "stress_reject": 0.9166666666666666,
+                "correct_accept": 0.19444444444444445,
+                "accept_rate": 0.3333333333333333
+              }
+            }
+          },
+          "abstain": {
+            "n": 288,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 72,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        }
+      },
+      "evaluation": {
+        "rbf_6": {
+          "old": {
+            "n": 576,
+            "accepted": 374,
+            "wrong": 17,
+            "risk": 0.045454545454545456,
+            "inlib": 0.9713541666666666,
+            "stress_reject": 0.9947916666666666,
+            "correct_accept": 0.6197916666666666,
+            "accept_rate": 0.6493055555555556,
+            "upper": 0.064,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 94,
+                "wrong": 4,
+                "risk": 0.0425531914893617,
+                "inlib": 0.96875,
+                "stress_reject": 0.9791666666666666,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 89,
+                "wrong": 13,
+                "risk": 0.14606741573033707,
+                "inlib": 0.9270833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.5277777777777778,
+                "accept_rate": 0.6180555555555556
+              }
+            }
+          },
+          "strict": {
+            "n": 576,
+            "accepted": 258,
+            "wrong": 3,
+            "risk": 0.011627906976744186,
+            "inlib": 0.671875,
+            "stress_reject": 1,
+            "correct_accept": 0.4427083333333333,
+            "accept_rate": 0.4479166666666667,
+            "upper": 0.022641509433962263,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 90,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 45,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.46875,
+                "stress_reject": 1,
+                "correct_accept": 0.3125,
+                "accept_rate": 0.3125
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 28,
+                "wrong": 3,
+                "risk": 0.10714285714285714,
+                "inlib": 0.2916666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.1736111111111111,
+                "accept_rate": 0.19444444444444445
+              }
+            }
+          },
+          "challenge": {
+            "n": 576,
+            "accepted": 370,
+            "wrong": 15,
+            "risk": 0.04054054054054054,
+            "inlib": 0.9609375,
+            "stress_reject": 0.9947916666666666,
+            "correct_accept": 0.6163194444444444,
+            "accept_rate": 0.6423611111111112,
+            "upper": 0.05722070844686648,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 94,
+                "wrong": 3,
+                "risk": 0.031914893617021274,
+                "inlib": 0.96875,
+                "stress_reject": 0.9791666666666666,
+                "correct_accept": 0.6319444444444444,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 86,
+                "wrong": 12,
+                "risk": 0.13953488372093023,
+                "inlib": 0.8958333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.5138888888888888,
+                "accept_rate": 0.5972222222222222
+              }
+            }
+          },
+          "aware": {
+            "n": 576,
+            "accepted": 361,
+            "wrong": 20,
+            "risk": 0.055401662049861494,
+            "inlib": 0.9270833333333334,
+            "stress_reject": 0.9739583333333334,
+            "correct_accept": 0.5920138888888888,
+            "accept_rate": 0.6267361111111112,
+            "upper": 0.07344632768361582,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 100,
+                "wrong": 8,
+                "risk": 0.08,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 0.8958333333333334,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6944444444444444
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 70,
+                "wrong": 12,
+                "risk": 0.17142857142857143,
+                "inlib": 0.7291666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.4027777777777778,
+                "accept_rate": 0.4861111111111111
+              }
+            }
+          },
+          "abstain": {
+            "n": 576,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rbf_12": {
+          "old": {
+            "n": 576,
+            "accepted": 374,
+            "wrong": 17,
+            "risk": 0.045454545454545456,
+            "inlib": 0.9713541666666666,
+            "stress_reject": 0.9947916666666666,
+            "correct_accept": 0.6197916666666666,
+            "accept_rate": 0.6493055555555556,
+            "upper": 0.064,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 94,
+                "wrong": 4,
+                "risk": 0.0425531914893617,
+                "inlib": 0.96875,
+                "stress_reject": 0.9791666666666666,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 89,
+                "wrong": 13,
+                "risk": 0.14606741573033707,
+                "inlib": 0.9270833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.5277777777777778,
+                "accept_rate": 0.6180555555555556
+              }
+            }
+          },
+          "strict": {
+            "n": 576,
+            "accepted": 258,
+            "wrong": 3,
+            "risk": 0.011627906976744186,
+            "inlib": 0.671875,
+            "stress_reject": 1,
+            "correct_accept": 0.4427083333333333,
+            "accept_rate": 0.4479166666666667,
+            "upper": 0.022641509433962263,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 90,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 45,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.46875,
+                "stress_reject": 1,
+                "correct_accept": 0.3125,
+                "accept_rate": 0.3125
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 28,
+                "wrong": 3,
+                "risk": 0.10714285714285714,
+                "inlib": 0.2916666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.1736111111111111,
+                "accept_rate": 0.19444444444444445
+              }
+            }
+          },
+          "challenge": {
+            "n": 576,
+            "accepted": 372,
+            "wrong": 15,
+            "risk": 0.04032258064516129,
+            "inlib": 0.96875,
+            "stress_reject": 1,
+            "correct_accept": 0.6197916666666666,
+            "accept_rate": 0.6458333333333334,
+            "upper": 0.05913978494623656,
+            "qualifies": true,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 95,
+                "wrong": 3,
+                "risk": 0.031578947368421054,
+                "inlib": 0.9895833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6597222222222222
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 86,
+                "wrong": 12,
+                "risk": 0.13953488372093023,
+                "inlib": 0.8958333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.5138888888888888,
+                "accept_rate": 0.5972222222222222
+              }
+            }
+          },
+          "aware": {
+            "n": 576,
+            "accepted": 366,
+            "wrong": 24,
+            "risk": 0.06557377049180328,
+            "inlib": 0.9401041666666666,
+            "stress_reject": 0.9739583333333334,
+            "correct_accept": 0.59375,
+            "accept_rate": 0.6354166666666666,
+            "upper": 0.08767123287671233,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 1,
+                "risk": 0.010416666666666666,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6597222222222222,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 99,
+                "wrong": 8,
+                "risk": 0.08080808080808081,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 0.8958333333333334,
+                "correct_accept": 0.6319444444444444,
+                "accept_rate": 0.6875
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 75,
+                "wrong": 15,
+                "risk": 0.2,
+                "inlib": 0.78125,
+                "stress_reject": 1,
+                "correct_accept": 0.4166666666666667,
+                "accept_rate": 0.5208333333333334
+              }
+            }
+          },
+          "abstain": {
+            "n": 576,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rational_6": {
+          "old": {
+            "n": 576,
+            "accepted": 359,
+            "wrong": 22,
+            "risk": 0.06128133704735376,
+            "inlib": 0.9348958333333334,
+            "stress_reject": 1,
+            "correct_accept": 0.5850694444444444,
+            "accept_rate": 0.6232638888888888,
+            "upper": 0.08426966292134831,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 90,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 92,
+                "wrong": 2,
+                "risk": 0.021739130434782608,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 81,
+                "wrong": 20,
+                "risk": 0.24691358024691357,
+                "inlib": 0.84375,
+                "stress_reject": 1,
+                "correct_accept": 0.4236111111111111,
+                "accept_rate": 0.5625
+              }
+            }
+          },
+          "strict": {
+            "n": 576,
+            "accepted": 250,
+            "wrong": 3,
+            "risk": 0.012,
+            "inlib": 0.6510416666666666,
+            "stress_reject": 1,
+            "correct_accept": 0.4288194444444444,
+            "accept_rate": 0.4340277777777778,
+            "upper": 0.024193548387096774,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 73,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.7604166666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.5069444444444444,
+                "accept_rate": 0.5069444444444444
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 53,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.5520833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.3680555555555556,
+                "accept_rate": 0.3680555555555556
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 28,
+                "wrong": 3,
+                "risk": 0.10714285714285714,
+                "inlib": 0.2916666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.1736111111111111,
+                "accept_rate": 0.19444444444444445
+              }
+            }
+          },
+          "challenge": {
+            "n": 576,
+            "accepted": 368,
+            "wrong": 24,
+            "risk": 0.06521739130434782,
+            "inlib": 0.9583333333333334,
+            "stress_reject": 1,
+            "correct_accept": 0.5972222222222222,
+            "accept_rate": 0.6388888888888888,
+            "upper": 0.08648648648648649,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 91,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9479166666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6319444444444444,
+                "accept_rate": 0.6319444444444444
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 94,
+                "wrong": 2,
+                "risk": 0.02127659574468085,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 87,
+                "wrong": 22,
+                "risk": 0.25287356321839083,
+                "inlib": 0.90625,
+                "stress_reject": 1,
+                "correct_accept": 0.4513888888888889,
+                "accept_rate": 0.6041666666666666
+              }
+            }
+          },
+          "aware": {
+            "n": 576,
+            "accepted": 351,
+            "wrong": 29,
+            "risk": 0.08262108262108261,
+            "inlib": 0.8958333333333334,
+            "stress_reject": 0.9635416666666666,
+            "correct_accept": 0.5590277777777778,
+            "accept_rate": 0.609375,
+            "upper": 0.10773480662983426,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 94,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 103,
+                "wrong": 10,
+                "risk": 0.0970873786407767,
+                "inlib": 1,
+                "stress_reject": 0.8541666666666666,
+                "correct_accept": 0.6458333333333334,
+                "accept_rate": 0.7152777777777778
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 58,
+                "wrong": 19,
+                "risk": 0.3275862068965517,
+                "inlib": 0.6041666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.2708333333333333,
+                "accept_rate": 0.4027777777777778
+              }
+            }
+          },
+          "abstain": {
+            "n": 576,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        },
+        "rational_12": {
+          "old": {
+            "n": 576,
+            "accepted": 359,
+            "wrong": 22,
+            "risk": 0.06128133704735376,
+            "inlib": 0.9348958333333334,
+            "stress_reject": 1,
+            "correct_accept": 0.5850694444444444,
+            "accept_rate": 0.6232638888888888,
+            "upper": 0.08426966292134831,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 90,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9375,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.625
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 92,
+                "wrong": 2,
+                "risk": 0.021739130434782608,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.625,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 81,
+                "wrong": 20,
+                "risk": 0.24691358024691357,
+                "inlib": 0.84375,
+                "stress_reject": 1,
+                "correct_accept": 0.4236111111111111,
+                "accept_rate": 0.5625
+              }
+            }
+          },
+          "strict": {
+            "n": 576,
+            "accepted": 250,
+            "wrong": 3,
+            "risk": 0.012,
+            "inlib": 0.6510416666666666,
+            "stress_reject": 1,
+            "correct_accept": 0.4288194444444444,
+            "accept_rate": 0.4340277777777778,
+            "upper": 0.024193548387096774,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 73,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.7604166666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.5069444444444444,
+                "accept_rate": 0.5069444444444444
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 53,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.5520833333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.3680555555555556,
+                "accept_rate": 0.3680555555555556
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 28,
+                "wrong": 3,
+                "risk": 0.10714285714285714,
+                "inlib": 0.2916666666666667,
+                "stress_reject": 1,
+                "correct_accept": 0.1736111111111111,
+                "accept_rate": 0.19444444444444445
+              }
+            }
+          },
+          "challenge": {
+            "n": 576,
+            "accepted": 368,
+            "wrong": 23,
+            "risk": 0.0625,
+            "inlib": 0.9583333333333334,
+            "stress_reject": 1,
+            "correct_accept": 0.5989583333333334,
+            "accept_rate": 0.6388888888888888,
+            "upper": 0.08378378378378379,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 92,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9583333333333334,
+                "stress_reject": 1,
+                "correct_accept": 0.6388888888888888,
+                "accept_rate": 0.6388888888888888
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 3,
+                "risk": 0.03125,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6458333333333334,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 84,
+                "wrong": 20,
+                "risk": 0.23809523809523808,
+                "inlib": 0.875,
+                "stress_reject": 1,
+                "correct_accept": 0.4444444444444444,
+                "accept_rate": 0.5833333333333334
+              }
+            }
+          },
+          "aware": {
+            "n": 576,
+            "accepted": 343,
+            "wrong": 25,
+            "risk": 0.0728862973760933,
+            "inlib": 0.8697916666666666,
+            "stress_reject": 0.953125,
+            "correct_accept": 0.5520833333333334,
+            "accept_rate": 0.5954861111111112,
+            "upper": 0.09302325581395349,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 96,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 1,
+                "stress_reject": 1,
+                "correct_accept": 0.6666666666666666,
+                "accept_rate": 0.6666666666666666
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 94,
+                "wrong": 0,
+                "risk": 0.0,
+                "inlib": 0.9791666666666666,
+                "stress_reject": 1,
+                "correct_accept": 0.6527777777777778,
+                "accept_rate": 0.6527777777777778
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 105,
+                "wrong": 12,
+                "risk": 0.11428571428571428,
+                "inlib": 1,
+                "stress_reject": 0.8125,
+                "correct_accept": 0.6458333333333334,
+                "accept_rate": 0.7291666666666666
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 48,
+                "wrong": 13,
+                "risk": 0.2708333333333333,
+                "inlib": 0.5,
+                "stress_reject": 1,
+                "correct_accept": 0.24305555555555555,
+                "accept_rate": 0.3333333333333333
+              }
+            }
+          },
+          "abstain": {
+            "n": 576,
+            "accepted": 0,
+            "wrong": 0,
+            "risk": null,
+            "inlib": 0,
+            "stress_reject": 1,
+            "correct_accept": 0.0,
+            "accept_rate": 0.0,
+            "upper": 1,
+            "qualifies": false,
+            "cells": {
+              "0.03_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.03_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_0": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              },
+              "0.14_1": {
+                "n": 144,
+                "accepted": 0,
+                "wrong": 0,
+                "risk": null,
+                "inlib": 0,
+                "stress_reject": 1,
+                "correct_accept": 0.0,
+                "accept_rate": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "h18": false
+  }
+}

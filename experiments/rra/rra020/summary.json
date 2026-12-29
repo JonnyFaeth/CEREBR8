@@ -1,0 +1,305 @@
+{
+  "protocol": "RRA-020",
+  "python": "3.12.16",
+  "summary": {
+    "splits": {
+      "grammar_dev": {
+        "static": {
+          "n": 96,
+          "accepted": 1,
+          "wrong": 1,
+          "risk": 1.0,
+          "inlib": 0.015625,
+          "stress_reject": 1,
+          "correct_accept": 0.0,
+          "accept_rate": 0.010416666666666666,
+          "upper": 1.0,
+          "mean_test_rmse": 0.856282801421205,
+          "nested_fraction": 0,
+          "mean_feature_cost": 296,
+          "mean_roll_rmse": 0.06474036335472393,
+          "families": {
+            "0": {
+              "n": 32,
+              "mean_test_rmse": 1.394065505231695,
+              "mean_roll": 0.1096224615548526
+            },
+            "1": {
+              "n": 32,
+              "mean_test_rmse": 0.3185000976107151,
+              "mean_roll": 0.019858265154595246
+            },
+            "2": {
+              "n": 32,
+              "mean_test_rmse": 0.9670834452024812,
+              "mean_roll": 0.06329882351386469
+            }
+          }
+        },
+        "random_grammar": {
+          "n": 96,
+          "accepted": 4,
+          "wrong": 3,
+          "risk": 0.75,
+          "inlib": 0.0625,
+          "stress_reject": 1,
+          "correct_accept": 0.010416666666666666,
+          "accept_rate": 0.041666666666666664,
+          "upper": 1.0,
+          "mean_test_rmse": 0.876066419704686,
+          "nested_fraction": 0.65625,
+          "mean_feature_cost": 139.59375,
+          "mean_roll_rmse": 0.05855735927950729,
+          "families": {
+            "0": {
+              "n": 32,
+              "mean_test_rmse": 1.4734484625730775,
+              "mean_roll": 0.10083664117270141
+            },
+            "1": {
+              "n": 32,
+              "mean_test_rmse": 0.2786843768362946,
+              "mean_roll": 0.016278077386313164
+            },
+            "2": {
+              "n": 32,
+              "mean_test_rmse": 0.7869488009436985,
+              "mean_roll": 0.06393119136074898
+            }
+          }
+        },
+        "feedback": {
+          "n": 96,
+          "accepted": 3,
+          "wrong": 2,
+          "risk": 0.6666666666666666,
+          "inlib": 0.046875,
+          "stress_reject": 1,
+          "correct_accept": 0.010416666666666666,
+          "accept_rate": 0.03125,
+          "upper": 1.0,
+          "mean_test_rmse": 0.8993247299008765,
+          "nested_fraction": 0.859375,
+          "mean_feature_cost": 156.92708333333334,
+          "mean_roll_rmse": 0.05879488226134667,
+          "families": {
+            "0": {
+              "n": 32,
+              "mean_test_rmse": 1.4937250406836287,
+              "mean_roll": 0.10048111990722362
+            },
+            "1": {
+              "n": 32,
+              "mean_test_rmse": 0.30492441911812446,
+              "mean_roll": 0.01710864461546973
+            },
+            "2": {
+              "n": 32,
+              "mean_test_rmse": 0.8144057709029511,
+              "mean_roll": 0.06512565787831756
+            }
+          }
+        }
+      },
+      "model_selection": {
+        "static": {
+          "n": 96,
+          "accepted": 20,
+          "wrong": 4,
+          "risk": 0.2,
+          "inlib": 0.3125,
+          "stress_reject": 1,
+          "correct_accept": 0.16666666666666666,
+          "accept_rate": 0.20833333333333334,
+          "upper": 0.35294117647058826,
+          "mean_test_rmse": 0.37177999636687065,
+          "nested_fraction": 0,
+          "mean_feature_cost": 296,
+          "mean_roll_rmse": 0.03637513548373171,
+          "families": {
+            "0": {
+              "n": 32,
+              "mean_test_rmse": 0.6178522889596259,
+              "mean_roll": 0.06353755842971827
+            },
+            "1": {
+              "n": 32,
+              "mean_test_rmse": 0.1257077037741154,
+              "mean_roll": 0.00921271253774515
+            },
+            "2": {
+              "n": 32,
+              "mean_test_rmse": 0.9053818069016153,
+              "mean_roll": 0.0777591475743745
+            }
+          }
+        },
+        "random_grammar": {
+          "n": 96,
+          "accepted": 14,
+          "wrong": 3,
+          "risk": 0.21428571428571427,
+          "inlib": 0.21875,
+          "stress_reject": 1,
+          "correct_accept": 0.11458333333333333,
+          "accept_rate": 0.14583333333333334,
+          "upper": 0.4166666666666667,
+          "mean_test_rmse": 0.3393057833600835,
+          "nested_fraction": 0.703125,
+          "mean_feature_cost": 139.32291666666666,
+          "mean_roll_rmse": 0.03552831676751813,
+          "families": {
+            "0": {
+              "n": 32,
+              "mean_test_rmse": 0.5305523368535437,
+              "mean_roll": 0.0609461934886371
+            },
+            "1": {
+              "n": 32,
+              "mean_test_rmse": 0.1480592298666232,
+              "mean_roll": 0.010110440046399154
+            },
+            "2": {
+              "n": 32,
+              "mean_test_rmse": 0.7061350553396534,
+              "mean_roll": 0.07589825132783265
+            }
+          }
+        },
+        "feedback": {
+          "n": 96,
+          "accepted": 16,
+          "wrong": 7,
+          "risk": 0.4375,
+          "inlib": 0.25,
+          "stress_reject": 1,
+          "correct_accept": 0.09375,
+          "accept_rate": 0.16666666666666666,
+          "upper": 0.625,
+          "mean_test_rmse": 0.3568177026164201,
+          "nested_fraction": 0.890625,
+          "mean_feature_cost": 160.15625,
+          "mean_roll_rmse": 0.037231443113726025,
+          "families": {
+            "0": {
+              "n": 32,
+              "mean_test_rmse": 0.5381621745224506,
+              "mean_roll": 0.06162333127647504
+            },
+            "1": {
+              "n": 32,
+              "mean_test_rmse": 0.17547323071038953,
+              "mean_roll": 0.012839554950977015
+            },
+            "2": {
+              "n": 32,
+              "mean_test_rmse": 0.6903653426591938,
+              "mean_roll": 0.07280041586938439
+            }
+          }
+        }
+      },
+      "evaluation": {
+        "static": {
+          "n": 192,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "inlib": 0,
+          "stress_reject": 1,
+          "correct_accept": 0.0,
+          "accept_rate": 0.0,
+          "upper": 1,
+          "mean_test_rmse": 0.7638168672353316,
+          "nested_fraction": 0,
+          "mean_feature_cost": 296,
+          "mean_roll_rmse": 0.052419090794713886,
+          "families": {
+            "0": {
+              "n": 64,
+              "mean_test_rmse": 0.9450005393122164,
+              "mean_roll": 0.059651934235203465
+            },
+            "1": {
+              "n": 64,
+              "mean_test_rmse": 0.5826331951584468,
+              "mean_roll": 0.0451862473542243
+            },
+            "2": {
+              "n": 64,
+              "mean_test_rmse": 0.6852247188759146,
+              "mean_roll": 0.047702340630220635
+            }
+          }
+        },
+        "random_grammar": {
+          "n": 192,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "inlib": 0,
+          "stress_reject": 1,
+          "correct_accept": 0.0,
+          "accept_rate": 0.0,
+          "upper": 1,
+          "mean_test_rmse": 0.5691244501722108,
+          "nested_fraction": 0.328125,
+          "mean_feature_cost": 140.44270833333334,
+          "mean_roll_rmse": 0.04783283625264491,
+          "families": {
+            "0": {
+              "n": 64,
+              "mean_test_rmse": 0.6895999388628327,
+              "mean_roll": 0.05243530821713246
+            },
+            "1": {
+              "n": 64,
+              "mean_test_rmse": 0.4486489614815889,
+              "mean_roll": 0.04323036428815736
+            },
+            "2": {
+              "n": 64,
+              "mean_test_rmse": 0.5949934623425039,
+              "mean_roll": 0.06288403912133413
+            }
+          }
+        },
+        "feedback": {
+          "n": 192,
+          "accepted": 3,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.0234375,
+          "stress_reject": 1,
+          "correct_accept": 0.015625,
+          "accept_rate": 0.015625,
+          "upper": 0.0,
+          "mean_test_rmse": 0.624114128384736,
+          "nested_fraction": 0.84375,
+          "mean_feature_cost": 158.484375,
+          "mean_roll_rmse": 0.04853265284325141,
+          "families": {
+            "0": {
+              "n": 64,
+              "mean_test_rmse": 0.726420503172533,
+              "mean_roll": 0.05344805648746919
+            },
+            "1": {
+              "n": 64,
+              "mean_test_rmse": 0.5218077535969389,
+              "mean_roll": 0.043617249199033634
+            },
+            "2": {
+              "n": 64,
+              "mean_test_rmse": 0.5812805998158742,
+              "mean_roll": 0.05919752871769905
+            }
+          }
+        }
+      }
+    },
+    "h20_invention": false,
+    "h20_verification": false,
+    "h20": false
+  }
+}
