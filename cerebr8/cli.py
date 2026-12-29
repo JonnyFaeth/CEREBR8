@@ -7,6 +7,7 @@ from .palace import demo
 from .dandi import sync_to
 from .rra import experiment
 from .rra_benchmark2 import experiment2
+from .rra_abstraction import experiment3
 
 def main():
     p=argparse.ArgumentParser(prog='cerebr8',description='CEREBR8 open research starter')
@@ -26,6 +27,8 @@ def main():
     rra.add_argument('--output',default='experiments/rra/run')
     rra2=sub.add_parser('rra2')
     rra2.add_argument('--output',default='experiments/rra/rra002_run')
+    rra3=sub.add_parser('rra3')
+    rra3.add_argument('--output',default='experiments/rra/rra003_run')
     args=p.parse_args()
     if args.command=='sources':
         values=sources();validate_sources(values)
@@ -39,6 +42,7 @@ def main():
     elif args.command=='palace-demo': result=demo()
     elif args.command=='rra': result=experiment(args.output)
     elif args.command=='rra2': result=experiment2(args.output)
+    elif args.command=='rra3': result=experiment3(args.output)
     else:
         result={'saved_public_metadata_records':sync_to(args.output,args.limit),'path':args.output}
     print(json.dumps(result,indent=2))
