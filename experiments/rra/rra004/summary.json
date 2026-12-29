@@ -1,0 +1,314 @@
+{
+  "protocol": "RRA-004",
+  "seeds": [
+    400,
+    401,
+    402,
+    403,
+    404,
+    405
+  ],
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "status": "synthetic; not independently validated",
+  "summary": {
+    "groups": {
+      "in_catalog": {
+        "random": {
+          "worlds": 144,
+          "accuracy": 0.9791666666666666,
+          "accept": 141,
+          "mean_queries": 5.3125,
+          "mean_ops": 199.63888888888889,
+          "mean_ms": 0.01888266671004304
+        },
+        "passive": {
+          "worlds": 144,
+          "accuracy": 0.2361111111111111,
+          "accept": 34,
+          "mean_queries": 5.472222222222222,
+          "mean_ops": 230.27777777777777,
+          "mean_ms": 0.06455363890406968
+        },
+        "sampled": {
+          "worlds": 144,
+          "accuracy": 1,
+          "accept": 144,
+          "mean_queries": 4.861111111111111,
+          "mean_ops": 645.5763888888889,
+          "mean_ms": 0.1493437083202783
+        },
+        "full": {
+          "worlds": 144,
+          "accuracy": 1,
+          "accept": 144,
+          "mean_queries": 4.75,
+          "mean_ops": 2133.9791666666665,
+          "mean_ms": 0.2064262083460259
+        },
+        "plain_full": {
+          "worlds": 144,
+          "accuracy": 0.5,
+          "accept": 72,
+          "mean_queries": 3.6527777777777777,
+          "mean_ops": 693.9305555555555,
+          "mean_ms": 0.1155095209052585
+        }
+      },
+      "primitive": {
+        "random": {
+          "worlds": 72,
+          "accuracy": 1,
+          "accept": 72,
+          "mean_queries": 5.375,
+          "mean_ops": 200.02777777777777,
+          "mean_ms": 0.017190277794219985
+        },
+        "passive": {
+          "worlds": 72,
+          "accuracy": 0.2222222222222222,
+          "accept": 16,
+          "mean_queries": 5.444444444444445,
+          "mean_ops": 230.44444444444446,
+          "mean_ms": 0.059052541637861895
+        },
+        "sampled": {
+          "worlds": 72,
+          "accuracy": 1,
+          "accept": 72,
+          "mean_queries": 4.916666666666667,
+          "mean_ops": 650.7083333333334,
+          "mean_ms": 0.17690051384357097
+        },
+        "full": {
+          "worlds": 72,
+          "accuracy": 1,
+          "accept": 72,
+          "mean_queries": 4.763888888888889,
+          "mean_ops": 2129.9166666666665,
+          "mean_ms": 0.19874105559362457
+        },
+        "plain_full": {
+          "worlds": 72,
+          "accuracy": 1,
+          "accept": 72,
+          "mean_queries": 4.097222222222222,
+          "mean_ops": 697.5833333333334,
+          "mean_ms": 0.11683141672670495
+        }
+      },
+      "macro": {
+        "random": {
+          "worlds": 72,
+          "accuracy": 0.9583333333333334,
+          "accept": 69,
+          "mean_queries": 5.25,
+          "mean_ops": 199.25,
+          "mean_ms": 0.020575055625866093
+        },
+        "passive": {
+          "worlds": 72,
+          "accuracy": 0.25,
+          "accept": 18,
+          "mean_queries": 5.5,
+          "mean_ops": 230.11111111111111,
+          "mean_ms": 0.07005473617027747
+        },
+        "sampled": {
+          "worlds": 72,
+          "accuracy": 1,
+          "accept": 72,
+          "mean_queries": 4.805555555555555,
+          "mean_ops": 640.4444444444445,
+          "mean_ms": 0.12178690279698558
+        },
+        "full": {
+          "worlds": 72,
+          "accuracy": 1,
+          "accept": 72,
+          "mean_queries": 4.736111111111111,
+          "mean_ops": 2138.0416666666665,
+          "mean_ms": 0.21411136109842724
+        },
+        "plain_full": {
+          "worlds": 72,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 3.2083333333333335,
+          "mean_ops": 690.2777777777778,
+          "mean_ms": 0.11418762508381203
+        }
+      },
+      "random": {
+        "random": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 1.0833333333333333,
+          "mean_ops": 148,
+          "mean_ms": 0.008613000015126696
+        },
+        "passive": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 1.125,
+          "mean_ops": 149,
+          "mean_ms": 0.0085500834453948
+        },
+        "sampled": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 1.2083333333333333,
+          "mean_ops": 177.33333333333334,
+          "mean_ms": 0.037308958250529635
+        },
+        "full": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 1.25,
+          "mean_ops": 310.5833333333333,
+          "mean_ms": 0.05054270836050515
+        },
+        "plain_full": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 1.25,
+          "mean_ops": 101.5,
+          "mean_ms": 0.012308333377101613
+        }
+      },
+      "ood": {
+        "random": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 2.6666666666666665,
+          "mean_ops": 193.66666666666666,
+          "mean_ms": 0.015529458437413268
+        },
+        "passive": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 3,
+          "mean_ops": 216,
+          "mean_ms": 0.010897250035668549
+        },
+        "sampled": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 2.5,
+          "mean_ops": 553,
+          "mean_ms": 0.08960516678750234
+        },
+        "full": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 5,
+          "mean_ops": 2144,
+          "mean_ms": 0.2901805415452448
+        },
+        "plain_full": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_queries": 2,
+          "mean_ops": 688,
+          "mean_ms": 0.21371520832265864
+        }
+      }
+    },
+    "h4": {
+      "accuracy": 1,
+      "gain": 0.02083333333333337,
+      "query_reduction": 0.10588235294117643,
+      "pass_gate": false
+    }
+  },
+  "catalogs": [
+    {
+      "seed": 400,
+      "macros": [
+        "mul(mod5(x),x)",
+        "add(mod7(x),popcount(x))",
+        "sub(square(x),div3(x))",
+        "add(square(x),x)"
+      ],
+      "full_catalog": 144,
+      "plain_catalog": 48,
+      "full_setup_pred_evals": 13392,
+      "plain_setup_pred_evals": 4464
+    },
+    {
+      "seed": 401,
+      "macros": [
+        "mul(mod5(x),x)",
+        "add(mod7(x),popcount(x))",
+        "add(square(x),x)",
+        "sub(square(x),div3(x))"
+      ],
+      "full_catalog": 144,
+      "plain_catalog": 48,
+      "full_setup_pred_evals": 13392,
+      "plain_setup_pred_evals": 4464
+    },
+    {
+      "seed": 402,
+      "macros": [
+        "add(mod7(x),popcount(x))",
+        "mul(mod5(x),x)",
+        "add(square(x),x)",
+        "sub(square(x),div3(x))"
+      ],
+      "full_catalog": 144,
+      "plain_catalog": 48,
+      "full_setup_pred_evals": 13392,
+      "plain_setup_pred_evals": 4464
+    },
+    {
+      "seed": 403,
+      "macros": [
+        "mul(mod5(x),x)",
+        "add(mod7(x),popcount(x))",
+        "add(square(x),x)",
+        "sub(square(x),div3(x))"
+      ],
+      "full_catalog": 144,
+      "plain_catalog": 48,
+      "full_setup_pred_evals": 13392,
+      "plain_setup_pred_evals": 4464
+    },
+    {
+      "seed": 404,
+      "macros": [
+        "add(mod7(x),popcount(x))",
+        "add(square(x),x)",
+        "sub(square(x),div3(x))",
+        "mul(mod5(x),x)"
+      ],
+      "full_catalog": 144,
+      "plain_catalog": 48,
+      "full_setup_pred_evals": 13392,
+      "plain_setup_pred_evals": 4464
+    },
+    {
+      "seed": 405,
+      "macros": [
+        "add(mod7(x),popcount(x))",
+        "sub(square(x),div3(x))",
+        "mul(mod5(x),x)",
+        "add(square(x),x)"
+      ],
+      "full_catalog": 144,
+      "plain_catalog": 48,
+      "full_setup_pred_evals": 13392,
+      "plain_setup_pred_evals": 4464
+    }
+  ]
+}
