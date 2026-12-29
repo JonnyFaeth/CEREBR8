@@ -136,3 +136,18 @@ on evidence independent from search/fitting. OPTIMIZE: compare risk,
 inference, and resource costs jointly. CORE: do not promote failed
 strategies. PIP and Learn remain future user-controlled applications
 requiring separately consented human studies.
+
+### Implementation clarifications (before execution)
+012 in-library mix 6 linear, 5 quadratic, 5 controlled per seed.
+The challenge gate score is max of IID and challenge scores; thresholds
+are chosen on development only and frozen before calibration and
+evaluation. 013 replay instruments the assess function (including
+independent evaluation) using tracemalloc, not whole-process RSS.
+Wall time field measures acquisition/model/gate, not test truth scoring;
+seeds may be scheduled concurrently. 014 all intervals are calculated
+in original units, and error is the mean of per-seed test RMSE, not a
+pooled RMSE across dependent repeated predictions. Fixed and external
+methods share the same chronological pools and same target budget except
+persistence; persistence needs no labeled fit examples. Portability
+on the *same host* is interpreter portability only, not hardware or
+independent external replication.

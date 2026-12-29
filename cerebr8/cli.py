@@ -16,6 +16,9 @@ from .rra_delayed import experiment8
 from .rra_flexibility import experiment9
 from .rra_verification import experiment10
 from .rra_audit import experiment11
+from .rra_challenge import experiment12
+from .rra_stopping import experiment13
+from .rra_external import experiment14
 
 def main():
     p=argparse.ArgumentParser(prog='cerebr8',description='CEREBR8 open research starter')
@@ -41,9 +44,12 @@ def main():
     rra4.add_argument('--output',default='experiments/rra/rra004_run')
     rra5=sub.add_parser('rra5')
     rra5.add_argument('--output',default='experiments/rra/rra005_run')
-    for k in (6,7,8,9,10,11):
+    for k in (6,7,8,9,10,11,12,13,14):
         parser=sub.add_parser(f"rra{k}")
         parser.add_argument("--output",default=f"experiments/rra/rra{k:03d}_run")
+        if k==13:
+            parser.add_argument("--prior-summary",default="experiments/rra/rra012/summary.json")
+            parser.add_argument("--no-trace",action="store_true")
     args=p.parse_args()
     if args.command=='sources':
         values=sources();validate_sources(values)
@@ -66,6 +72,9 @@ def main():
     elif args.command=='rra9': result=experiment9(args.output)
     elif args.command=='rra10': result=experiment10(args.output)
     elif args.command=='rra11': result=experiment11(args.output)
+    elif args.command=='rra12': result=experiment12(args.output)
+    elif args.command=='rra13': result=experiment13(args.output,prior_summary=args.prior_summary,instrument=not args.no_trace)
+    elif args.command=='rra14': result=experiment14(args.output)
     else:
         result={'saved_public_metadata_records':sync_to(args.output,args.limit),'path':args.output}
     print(json.dumps(result,indent=2))
