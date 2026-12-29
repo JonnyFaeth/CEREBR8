@@ -1,0 +1,14 @@
+{
+  "mode": "same host repeat of frozen full benchmark; excludes elapsed and process CPU times, not independent replication",
+  "freeze_commit": "661c5ca2e5b33a01103dfb77ee3e94f849866580",
+  "rows_compared": 356,
+  "non_timing_frame_fields_equal": 31,
+  "different_non_timing_cells": 0,
+  "splits_byte_identical": true,
+  "summary_excluding_timing_equal": true,
+  "archived_source_sha256": {
+    "runs.csv": "20434ccdcbf0efdca2d997b40acef049430b03d5dc245fc232977383afe5c5db",
+    "summary.json": "8f0989c0b1442929db45b0da09f8317f5406e95b7f4543c5a4898b806e3077f7",
+    "splits.json": "7e927c97d334b308ca9f407d8bbef46780d1fffddac28ff78aabdcfef7370894"
+  }
+}

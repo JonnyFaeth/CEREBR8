@@ -1,0 +1,30 @@
+{
+  "status": "same-host deterministic non-timing comparison; not independent replication",
+  "files": {
+    "worlds.csv.xz": {
+      "exact_non_timing_match": true,
+      "original_non_timing_sha256": "c34c119813001e3a67013042dada9472a7cf31fe8013c96508e34b6252611e20",
+      "replay_non_timing_sha256": "c34c119813001e3a67013042dada9472a7cf31fe8013c96508e34b6252611e20",
+      "rows_or_blocks": 2304
+    },
+    "source_worlds.csv.xz": {
+      "exact_non_timing_match": true,
+      "original_non_timing_sha256": "ff74549362b7f45d0462055b0f658bffda1639745d4a8ac3cc9becdf37e594e3",
+      "replay_non_timing_sha256": "ff74549362b7f45d0462055b0f658bffda1639745d4a8ac3cc9becdf37e594e3",
+      "rows_or_blocks": 192
+    },
+    "archives.json.xz": {
+      "exact_non_timing_match": true,
+      "original_non_timing_sha256": "e771460513a1f7938b25d3a58ce0c0f0d5130d9fb5b90eb6fde62fe082ad516d",
+      "replay_non_timing_sha256": "e771460513a1f7938b25d3a58ce0c0f0d5130d9fb5b90eb6fde62fe082ad516d",
+      "rows_or_blocks": 12
+    },
+    "summary.json": {
+      "exact_non_timing_match": true,
+      "original_non_timing_sha256": "a5f00cd4568be0554a2ba8a9a621ab205a4e6196bd5f44455752bd9b6020dbe5",
+      "replay_non_timing_sha256": "a5f00cd4568be0554a2ba8a9a621ab205a4e6196bd5f44455752bd9b6020dbe5",
+      "rows_or_blocks": null
+    }
+  },
+  "all_match": true
+}
