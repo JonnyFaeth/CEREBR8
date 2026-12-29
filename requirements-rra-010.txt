@@ -1,0 +1,2 @@
+# Optional external ridge baseline, required to reproduce RRA-010.
+scikit-learn==1.8.0

@@ -127,3 +127,18 @@ selection-gate confounds; OPTIMIZE compares information and computation
 costs; CORE requires evidence before promoting strategy. Potential
 PIP and CEREBR8 Learn uses would need separately preregistered,
 consented human-workflow tests; none are conducted here.
+
+### Implementation clarifications before benchmark execution
+009 uses a keyed deterministic hash-like PRNG mapping for stress labels,
+and unrelated random-label controls. The trace replay instruments each
+search (not the generator, evaluator or whole process); peak bytes are
+Python allocations only, not RSS. The library promotion unit is reserved
+by the underlying search. The stored program is not updated by a test.
+010 computes the interval from the second half of validation only; audit
+and IID datasets are generated separately, and the audit is not used by
+010. External ridge3 uses scikit-learn 1.8.0 with PolynomialFeatures and
+cholesky fit; only the candidate model predictions, not coefficients of
+the truth, are used. 011 computes the independent audit in the evaluator,
+delivers only aggregated audit loss to the selector at the prescribed due
+step (not latent evaluator loss), and uses the same fixed gate as 010.
+The test and audit families share the generator structure, not observations.
