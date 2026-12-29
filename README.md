@@ -140,3 +140,30 @@ python -m unittest discover -s tests -v
 
 All use Python standard library only. RRA-008 reference CSV is stored
 losslessly as gzip; replication creates ordinary CSV.
+
+### RRA v0.9–v0.11 — representation reset, independent verification, audit
+
+[Research specification](docs/rra/RESEARCH_PROGRAM_009_011.md) and
+[research decisions](docs/rra/RESEARCH_DECISION_009_011.md).
+All three primary gates missed. 12,288 new records, 42 unit tests.
+- [v0.9](docs/rra/RESULTS_009.md): gated reset 29.17% vs frozen 12.50%,
+  tied scratch at higher total work.
+- [v0.10](docs/rra/RESULTS_010.md): ungated success sampled active
+  97.22% vs random 90.97%, but missed stress rejection and gain targets.
+- [v0.11](docs/rra/RESULTS_011.md): independent audit penalizes incorrect
+  admission and unjustified rejection; adaptive still misses cost gate.
+  Pilot only because H10 missed.
+
+```sh
+python -m pip install -r requirements-rra-010.txt  # external ridge baseline
+python -m cerebr8.cli rra9 --output experiments/rra/my_rra009_run
+python -m cerebr8.cli rra10 --output experiments/rra/my_rra010_run
+python -m cerebr8.cli rra11 --output experiments/rra/my_rra011_run
+python scripts/reproduce_rra91011.py
+python -m unittest discover -s tests -v
+```
+
+010 requires the external scikit-learn baseline; otherwise standard-library
+implementation. 011 raw CSV stored losslessly as gzip. Deterministic
+replay excludes wall time and traced allocation fields. See the decision
+record for prospective 012–014 and why no adaptive policy is promoted.

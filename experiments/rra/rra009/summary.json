@@ -1,0 +1,779 @@
+{
+  "protocol": "RRA-009",
+  "seeds": [
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907
+  ],
+  "python": "3.12.16",
+  "summary": {
+    "budgets": {
+      "40000": {
+        "scratch": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3645833333333333,
+            "coverage": 0.3645833333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 5135010,
+            "reset_fraction": 0
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.08333333333333333,
+            "coverage": 0.08333333333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 3505272,
+            "reset_fraction": 0
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.16666666666666666,
+            "coverage": 0.16666666666666666,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1596328,
+            "reset_fraction": 0
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1908944,
+            "reset_fraction": 0
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1272691,
+            "reset_fraction": 0
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.0625,
+            "coverage": 0.0625,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4777963,
+            "reset_fraction": 0
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.09375,
+            "coverage": 0.09375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1155081,
+            "reset_fraction": 0
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.078125,
+            "coverage": 0.078125,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 2350191,
+            "reset_fraction": 0
+          }
+        },
+        "frozen": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3645833333333333,
+            "coverage": 0.3645833333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 5132907,
+            "reset_fraction": 0
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.08333333333333333,
+            "coverage": 0.08333333333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 3507049,
+            "reset_fraction": 0
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.16666666666666666,
+            "coverage": 0.16666666666666666,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1601115,
+            "reset_fraction": 0
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1905934,
+            "reset_fraction": 0
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1268749,
+            "reset_fraction": 0
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.0625,
+            "coverage": 0.0625,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4775798,
+            "reset_fraction": 0
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.09375,
+            "coverage": 0.09375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1155360,
+            "reset_fraction": 0
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.078125,
+            "coverage": 0.078125,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 2351689,
+            "reset_fraction": 0
+          }
+        },
+        "recursive": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3645833333333333,
+            "coverage": 0.3645833333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 5132915,
+            "reset_fraction": 0
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.08333333333333333,
+            "coverage": 0.08333333333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 3507057,
+            "reset_fraction": 0
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.16666666666666666,
+            "coverage": 0.16666666666666666,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1601123,
+            "reset_fraction": 0
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1905934,
+            "reset_fraction": 0
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1268749,
+            "reset_fraction": 0
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.0625,
+            "coverage": 0.0625,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4775806,
+            "reset_fraction": 0
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.09375,
+            "coverage": 0.09375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1155363,
+            "reset_fraction": 0
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.078125,
+            "coverage": 0.078125,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 2351694,
+            "reset_fraction": 0
+          }
+        },
+        "reset": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3645833333333333,
+            "coverage": 0.3645833333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 5145990,
+            "reset_fraction": 0.625
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.08333333333333333,
+            "coverage": 0.08333333333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 3514254,
+            "reset_fraction": 0.9166666666666666
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.16666666666666666,
+            "coverage": 0.16666666666666666,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1603760,
+            "reset_fraction": 0.8333333333333334
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1910494,
+            "reset_fraction": 1
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1274627,
+            "reset_fraction": 1
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.0625,
+            "coverage": 0.0625,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4788881,
+            "reset_fraction": 0.9375
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.09375,
+            "coverage": 0.09375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1157790,
+            "reset_fraction": 0.90625
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.078125,
+            "coverage": 0.078125,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 2356464,
+            "reset_fraction": 0.921875
+          }
+        },
+        "reverse": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3645833333333333,
+            "coverage": 0.3645833333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 5123117,
+            "reset_fraction": 0.625
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.08333333333333333,
+            "coverage": 0.08333333333333333,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 3497840,
+            "reset_fraction": 0.9166666666666666
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.16666666666666666,
+            "coverage": 0.16666666666666666,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1593498,
+            "reset_fraction": 0.8333333333333334
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1904342,
+            "reset_fraction": 1
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 1268168,
+            "reset_fraction": 1
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.0625,
+            "coverage": 0.0625,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4766008,
+            "reset_fraction": 0.9375
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.09375,
+            "coverage": 0.09375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 1153203,
+            "reset_fraction": 0.90625
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.078125,
+            "coverage": 0.078125,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 2344637,
+            "reset_fraction": 0.921875
+          }
+        }
+      },
+      "160000": {
+        "scratch": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.4791666666666667,
+            "coverage": 0.484375,
+            "wrong_accept": 0.005208333333333333,
+            "conditional_accuracy": 0.989247311827957,
+            "work": 18017594,
+            "reset_fraction": 0
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.2916666666666667,
+            "coverage": 0.3020833333333333,
+            "wrong_accept": 0.010416666666666666,
+            "conditional_accuracy": 0.9655172413793104,
+            "work": 12534495,
+            "reset_fraction": 0
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.2916666666666667,
+            "coverage": 0.3125,
+            "wrong_accept": 0.020833333333333332,
+            "conditional_accuracy": 0.9333333333333333,
+            "work": 5955955,
+            "reset_fraction": 0
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0.2916666666666667,
+            "coverage": 0.2916666666666667,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 6578540,
+            "reset_fraction": 0
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 5112584,
+            "reset_fraction": 0
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.21875,
+            "coverage": 0.2265625,
+            "wrong_accept": 0.0078125,
+            "conditional_accuracy": 0.9655172413793104,
+            "work": 17647079,
+            "reset_fraction": 0
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.375,
+            "coverage": 0.375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 3962116,
+            "reset_fraction": 0
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.25,
+            "coverage": 0.265625,
+            "wrong_accept": 0.015625,
+            "conditional_accuracy": 0.9411764705882353,
+            "work": 8572379,
+            "reset_fraction": 0
+          }
+        },
+        "frozen": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3958333333333333,
+            "coverage": 0.4010416666666667,
+            "wrong_accept": 0.005208333333333333,
+            "conditional_accuracy": 0.987012987012987,
+            "work": 19263367,
+            "reset_fraction": 0
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.125,
+            "coverage": 0.13541666666666666,
+            "wrong_accept": 0.010416666666666666,
+            "conditional_accuracy": 0.9230769230769231,
+            "work": 13784770,
+            "reset_fraction": 0
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.25,
+            "coverage": 0.2708333333333333,
+            "wrong_accept": 0.020833333333333332,
+            "conditional_accuracy": 0.9230769230769231,
+            "work": 6120803,
+            "reset_fraction": 0
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 7663967,
+            "reset_fraction": 0
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 5108018,
+            "reset_fraction": 0
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.09375,
+            "coverage": 0.1015625,
+            "wrong_accept": 0.0078125,
+            "conditional_accuracy": 0.9230769230769231,
+            "work": 18892788,
+            "reset_fraction": 0
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.125,
+            "coverage": 0.125,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4603216,
+            "reset_fraction": 0
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.125,
+            "coverage": 0.140625,
+            "wrong_accept": 0.015625,
+            "conditional_accuracy": 0.8888888888888888,
+            "work": 9181554,
+            "reset_fraction": 0
+          }
+        },
+        "recursive": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3958333333333333,
+            "coverage": 0.4010416666666667,
+            "wrong_accept": 0.005208333333333333,
+            "conditional_accuracy": 0.987012987012987,
+            "work": 19266246,
+            "reset_fraction": 0
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.125,
+            "coverage": 0.13541666666666666,
+            "wrong_accept": 0.010416666666666666,
+            "conditional_accuracy": 0.9230769230769231,
+            "work": 13785532,
+            "reset_fraction": 0
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.25,
+            "coverage": 0.2708333333333333,
+            "wrong_accept": 0.020833333333333332,
+            "conditional_accuracy": 0.9230769230769231,
+            "work": 6122257,
+            "reset_fraction": 0
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 7663275,
+            "reset_fraction": 0
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 5110135,
+            "reset_fraction": 0
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.09375,
+            "coverage": 0.1015625,
+            "wrong_accept": 0.0078125,
+            "conditional_accuracy": 0.9230769230769231,
+            "work": 18895667,
+            "reset_fraction": 0
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.125,
+            "coverage": 0.125,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4604405,
+            "reset_fraction": 0
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.125,
+            "coverage": 0.140625,
+            "wrong_accept": 0.015625,
+            "conditional_accuracy": 0.8888888888888888,
+            "work": 9181127,
+            "reset_fraction": 0
+          }
+        },
+        "reset": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.4791666666666667,
+            "coverage": 0.484375,
+            "wrong_accept": 0.005208333333333333,
+            "conditional_accuracy": 0.989247311827957,
+            "work": 19140404,
+            "reset_fraction": 0.625
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.2916666666666667,
+            "coverage": 0.3020833333333333,
+            "wrong_accept": 0.010416666666666666,
+            "conditional_accuracy": 0.9655172413793104,
+            "work": 13657613,
+            "reset_fraction": 0.9166666666666666
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.2916666666666667,
+            "coverage": 0.3125,
+            "wrong_accept": 0.020833333333333332,
+            "conditional_accuracy": 0.9333333333333333,
+            "work": 6335541,
+            "reset_fraction": 0.8333333333333334
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0.2916666666666667,
+            "coverage": 0.2916666666666667,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 7322072,
+            "reset_fraction": 1
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 5112212,
+            "reset_fraction": 1
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.21875,
+            "coverage": 0.2265625,
+            "wrong_accept": 0.0078125,
+            "conditional_accuracy": 0.9655172413793104,
+            "work": 18769825,
+            "reset_fraction": 0.9375
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.375,
+            "coverage": 0.375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4444103,
+            "reset_fraction": 0.90625
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.25,
+            "coverage": 0.265625,
+            "wrong_accept": 0.015625,
+            "conditional_accuracy": 0.9411764705882353,
+            "work": 9213510,
+            "reset_fraction": 0.921875
+          }
+        },
+        "reverse": {
+          "all": {
+            "n": 192,
+            "accuracy": 0.3802083333333333,
+            "coverage": 0.3854166666666667,
+            "wrong_accept": 0.005208333333333333,
+            "conditional_accuracy": 0.9864864864864865,
+            "work": 19436481,
+            "reset_fraction": 0.625
+          },
+          "novel": {
+            "n": 96,
+            "accuracy": 0.09375,
+            "coverage": 0.10416666666666667,
+            "wrong_accept": 0.010416666666666666,
+            "conditional_accuracy": 0.9,
+            "work": 13957538,
+            "reset_fraction": 0.9166666666666666
+          },
+          "related": {
+            "n": 48,
+            "accuracy": 0.1875,
+            "coverage": 0.20833333333333334,
+            "wrong_accept": 0.020833333333333332,
+            "conditional_accuracy": 0.9,
+            "work": 6292691,
+            "reset_fraction": 0.8333333333333334
+          },
+          "shift": {
+            "n": 48,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 7664847,
+            "reset_fraction": 1
+          },
+          "controls": {
+            "n": 32,
+            "accuracy": 0,
+            "coverage": 0,
+            "wrong_accept": 0,
+            "conditional_accuracy": null,
+            "work": 5108364,
+            "reset_fraction": 1
+          },
+          "novel_controls": {
+            "n": 128,
+            "accuracy": 0.0703125,
+            "coverage": 0.078125,
+            "wrong_accept": 0.0078125,
+            "conditional_accuracy": 0.9,
+            "work": 19065902,
+            "reset_fraction": 0.9375
+          },
+          "noisy": {
+            "n": 32,
+            "accuracy": 0.09375,
+            "coverage": 0.09375,
+            "wrong_accept": 0,
+            "conditional_accuracy": 1.0,
+            "work": 4632556,
+            "reset_fraction": 0.90625
+          },
+          "clean": {
+            "n": 64,
+            "accuracy": 0.09375,
+            "coverage": 0.109375,
+            "wrong_accept": 0.015625,
+            "conditional_accuracy": 0.8571428571428571,
+            "work": 9324982,
+            "reset_fraction": 0.921875
+          }
+        }
+      }
+    },
+    "h9": {
+      "delta_scratch": 0.0,
+      "delta_frozen": 0.16666666666666669,
+      "work_delta": 1122810,
+      "wrong_accept_delta": 0.0,
+      "pass_gate": false
+    },
+    "seed_deltas": {
+      "900": 0.0,
+      "901": 0.0,
+      "902": 0.0,
+      "903": 0.0,
+      "904": 0.0,
+      "905": 0.0,
+      "906": 0.0,
+      "907": 0.0
+    }
+  }
+}

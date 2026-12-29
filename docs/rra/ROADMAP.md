@@ -41,3 +41,12 @@ promising under the shared gate; verification independence, uncertainty and
 safe abstention need further work. Prioritize proposed 009–011 in that
 decision record before neural or human-workflow bridges. Strong external
 comparators and replication remain required.
+
+## Update after RRA-009 through RRA-011
+All three primary gates missed. [Research protocol](RESEARCH_PROGRAM_009_011.md)
+and [decision log](RESEARCH_DECISION_009_011.md) clarify that active
+acquisition improves ungated prediction in the specified synthetic task,
+but uncertainty under shift remains inadequate; audit-aware strategy
+selection is only a pilot. Prioritize independently heldout stress-aware
+verification, resource/risk Pareto testing and external benchmark
+portability (proposed 012–014). No human/AI consciousness evidence.
