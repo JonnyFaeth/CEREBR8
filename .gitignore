@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+*.nwb
+*.nii
+*.nii.gz
+*.edf
+*.h5
+*.zarr/
+raw-data/
+private-data/
+participant-data/
+results/

@@ -1,0 +1,38 @@
+import argparse
+import json
+from .benchmark import benchmark
+from .registry import sources,validate_sources
+from .simulator import make_network,simulate
+from .palace import demo
+from .dandi import sync_to
+
+def main():
+    p=argparse.ArgumentParser(prog='cerebr8',description='CEREBR8 open research starter')
+    sub=p.add_subparsers(dest='command',required=True)
+    sub.add_parser('sources')
+    sub.add_parser('palace-demo')
+    model=sub.add_parser('model')
+    model.add_argument('--neurons',type=int,default=64)
+    model.add_argument('--steps',type=int,default=200)
+    bench=sub.add_parser('benchmark')
+    bench.add_argument('--neurons',type=int,default=100)
+    bench.add_argument('--steps',type=int,default=350)
+    sync=sub.add_parser('dandi-sync')
+    sync.add_argument('--limit',type=int,default=10)
+    sync.add_argument('--output',default='data/dandi_public_catalog.json')
+    args=p.parse_args()
+    if args.command=='sources':
+        values=sources();validate_sources(values)
+        result={'count':len(values),'groups':{d:len([x for x in values if x['division']==d]) for d in ('map','model','optimize','core')},'sources':values}
+    elif args.command=='model':
+        graph=make_network(args.neurons)
+        result=simulate(graph,args.steps)
+        result.pop('history');result.pop('final_potentials')
+        result['data_type']='SYNTHETIC — not inferred from human or animal data'
+    elif args.command=='benchmark': result=benchmark(args.neurons,args.steps)
+    elif args.command=='palace-demo': result=demo()
+    else:
+        result={'saved_public_metadata_records':sync_to(args.output,args.limit),'path':args.output}
+    print(json.dumps(result,indent=2))
+
+if __name__=='__main__':main()

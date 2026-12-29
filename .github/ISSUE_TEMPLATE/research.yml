@@ -1,0 +1,27 @@
+name: Research reproducibility task
+description: Propose a literature-backed test, model or integration
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Scientific question and falsifiable hypothesis
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary references, versions, data licenses, DOI(s)
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Reproduction protocol and evaluation criteria
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Known limitations, privacy and ethics concerns
+    validations:
+      required: true
