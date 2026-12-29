@@ -4,6 +4,8 @@
 
 **Follow-up through RRA-026:** [manuscript v0.2 addendum](MANUSCRIPT_ADDENDUM_024_026.md) and [research decision 024–026](../RESEARCH_DECISION_024_026.md). Three new joint gates failed; bounded source-inclusive transfer subgate passed. Old counts below refer to the original 001–023 cutoff.
 
+**Latest follow-up through RRA-029:** [manuscript v0.3 addendum](MANUSCRIPT_ADDENDUM_027_029.md) and [research decision 027–029](../RESEARCH_DECISION_027_029.md). All three new joint gates failed; narrow relevance discrimination did not beat fixed memory.
+
 ## Read in order
 
 1. [Working manuscript v0.1](MANUSCRIPT_DRAFT.md) — scientific question, methods, evidence and limitations.

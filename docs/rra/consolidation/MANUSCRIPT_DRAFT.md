@@ -4,7 +4,7 @@
 **Working manuscript v0.1 — 2026-12-29. Not submitted, peer reviewed, or independently replicated.**  
 CEREBR8 open research initiative. Project lead: Jonathan Faeth. Human author list, affiliations, contribution statement, and approval to submit remain to be confirmed. AI research assistance contributed to code, analysis, literature search and drafting; human authors must verify all claims.
 
-**Later follow-up available:** [manuscript v0.2 addendum (RRA-024–026)](MANUSCRIPT_ADDENDUM_024_026.md). This document retains its original experiment cutoff and claims.
+**Later follow-up available:** [manuscript v0.3 addendum (RRA-027–029)](MANUSCRIPT_ADDENDUM_027_029.md) and [manuscript v0.2 addendum (RRA-024–026)](MANUSCRIPT_ADDENDUM_024_026.md). This document retains its original experiment cutoff and claims.
 
 ## Abstract
 

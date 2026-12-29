@@ -1,0 +1,1301 @@
+{
+  "status": "independent raw-ledger calculations on same project; not independent replication",
+  "rra027": {
+    "rows": 1920,
+    "source_rows": 192,
+    "checks": "raw normalized errors, coverage, routes from charged scout evidence, budget and comparator",
+    "comparator": "always_memory",
+    "stats": {
+      "development": {
+        "always_empty": {
+          "n": 128,
+          "nonstress_nrmse": 0.9823796823741348,
+          "related_nrmse": 1.013239472688614,
+          "accepted": 3,
+          "wrong": 2,
+          "known_coverage": 0.03125,
+          "stress_reject": 1,
+          "memory_routes": 0,
+          "families": {
+            "mixed": {
+              "n": 32,
+              "nrmse": 1.0048081735160712,
+              "accepted": 1,
+              "memory_routes": 0
+            },
+            "rational_stress": {
+              "n": 32,
+              "nrmse": 0.8725321890203744,
+              "accepted": 0,
+              "memory_routes": 0
+            },
+            "related_sin": {
+              "n": 16,
+              "nrmse": 0.9675265744496484,
+              "accepted": 1,
+              "memory_routes": 0
+            },
+            "related_tanh": {
+              "n": 16,
+              "nrmse": 1.0589523709275799,
+              "accepted": 1,
+              "memory_routes": 0
+            },
+            "unrelated": {
+              "n": 32,
+              "nrmse": 0.9290914009177188,
+              "accepted": 0,
+              "memory_routes": 0
+            }
+          }
+        },
+        "always_memory": {
+          "n": 128,
+          "nonstress_nrmse": 0.8443950884204657,
+          "related_nrmse": 0.6290584411932919,
+          "accepted": 14,
+          "wrong": 3,
+          "known_coverage": 0.171875,
+          "stress_reject": 1,
+          "memory_routes": 128,
+          "families": {
+            "mixed": {
+              "n": 32,
+              "nrmse": 0.9311427496115184,
+              "accepted": 3,
+              "memory_routes": 32
+            },
+            "rational_stress": {
+              "n": 32,
+              "nrmse": 0.9370567997113355,
+              "accepted": 0,
+              "memory_routes": 32
+            },
+            "related_sin": {
+              "n": 16,
+              "nrmse": 0.6044701123010694,
+              "accepted": 5,
+              "memory_routes": 16
+            },
+            "related_tanh": {
+              "n": 16,
+              "nrmse": 0.6536467700855144,
+              "accepted": 6,
+              "memory_routes": 16
+            },
+            "unrelated": {
+              "n": 32,
+              "nrmse": 0.9729840744565867,
+              "accepted": 0,
+              "memory_routes": 32
+            }
+          }
+        },
+        "balanced_search": {
+          "n": 128,
+          "nonstress_nrmse": 0.8917818476150895,
+          "related_nrmse": 0.7221035449644295,
+          "accepted": 10,
+          "wrong": 2,
+          "known_coverage": 0.140625,
+          "stress_reject": 1,
+          "memory_routes": 0,
+          "families": {
+            "mixed": {
+              "n": 32,
+              "nrmse": 0.9720413173535075,
+              "accepted": 1,
+              "memory_routes": 0
+            },
+            "rational_stress": {
+              "n": 32,
+              "nrmse": 0.9171808236610509,
+              "accepted": 0,
+              "memory_routes": 0
+            },
+            "related_sin": {
+              "n": 16,
+              "nrmse": 0.7001539706587917,
+              "accepted": 5,
+              "memory_routes": 0
+            },
+            "related_tanh": {
+              "n": 16,
+              "nrmse": 0.7440531192700673,
+              "accepted": 4,
+              "memory_routes": 0
+            },
+            "unrelated": {
+              "n": 32,
+              "nrmse": 0.9812006805273316,
+              "accepted": 0,
+              "memory_routes": 0
+            }
+          }
+        },
+        "router": {
+          "n": 128,
+          "nonstress_nrmse": 0.938306475087846,
+          "related_nrmse": 0.8522571554211291,
+          "accepted": 12,
+          "wrong": 1,
+          "known_coverage": 0.171875,
+          "stress_reject": 1,
+          "memory_routes": 43,
+          "families": {
+            "mixed": {
+              "n": 32,
+              "nrmse": 0.9793761263529127,
+              "accepted": 1,
+              "memory_routes": 9
+            },
+            "rational_stress": {
+              "n": 32,
+              "nrmse": 0.926084640791121,
+              "accepted": 0,
+              "memory_routes": 9
+            },
+            "related_sin": {
+              "n": 16,
+              "nrmse": 0.9303135312692115,
+              "accepted": 5,
+              "memory_routes": 9
+            },
+            "related_tanh": {
+              "n": 16,
+              "nrmse": 0.7742007795730468,
+              "accepted": 6,
+              "memory_routes": 9
+            },
+            "unrelated": {
+              "n": 32,
+              "nrmse": 0.9832861434894965,
+              "accepted": 0,
+              "memory_routes": 7
+            }
+          }
+        },
+        "sham_router": {
+          "n": 128,
+          "nonstress_nrmse": 1.1910035689010743,
+          "related_nrmse": 1.3531921070107034,
+          "accepted": 1,
+          "wrong": 1,
+          "known_coverage": 0.015625,
+          "stress_reject": 1,
+          "memory_routes": 26,
+          "families": {
+            "mixed": {
+              "n": 32,
+              "nrmse": 1.2215464478816458,
+              "accepted": 0,
+              "memory_routes": 5
+            },
+            "rational_stress": {
+              "n": 32,
+              "nrmse": 0.9507040801213145,
+              "accepted": 0,
+              "memory_routes": 9
+            },
+            "related_sin": {
+              "n": 16,
+              "nrmse": 1.371338213198611,
+              "accepted": 1,
+              "memory_routes": 4
+            },
+            "related_tanh": {
+              "n": 16,
+              "nrmse": 1.335046000822796,
+              "accepted": 0,
+              "memory_routes": 0
+            },
+            "unrelated": {
+              "n": 32,
+              "nrmse": 0.9982721518108739,
+              "accepted": 0,
+              "memory_routes": 8
+            }
+          }
+        }
+      },
+      "evaluation": {
+        "always_empty": {
+          "n": 256,
+          "nonstress_nrmse": 0.9901826771907837,
+          "related_nrmse": 1.0143985219794756,
+          "accepted": 4,
+          "wrong": 2,
+          "known_coverage": 0.0234375,
+          "stress_reject": 1,
+          "memory_routes": 0,
+          "families": {
+            "mixed": {
+              "n": 64,
+              "nrmse": 1.0868617811461008,
+              "accepted": 1,
+              "memory_routes": 0
+            },
+            "rational_stress": {
+              "n": 64,
+              "nrmse": 0.8928406383000025,
+              "accepted": 0,
+              "memory_routes": 0
+            },
+            "related_sin": {
+              "n": 32,
+              "nrmse": 1.0142911982159923,
+              "accepted": 2,
+              "memory_routes": 0
+            },
+            "related_tanh": {
+              "n": 32,
+              "nrmse": 1.0145058457429588,
+              "accepted": 0,
+              "memory_routes": 0
+            },
+            "unrelated": {
+              "n": 64,
+              "nrmse": 0.8692877284467749,
+              "accepted": 1,
+              "memory_routes": 0
+            }
+          }
+        },
+        "always_memory": {
+          "n": 256,
+          "nonstress_nrmse": 0.784826362251648,
+          "related_nrmse": 0.4955862528658971,
+          "accepted": 35,
+          "wrong": 5,
+          "known_coverage": 0.234375,
+          "stress_reject": 1,
+          "memory_routes": 256,
+          "families": {
+            "mixed": {
+              "n": 64,
+              "nrmse": 0.8957333148006379,
+              "accepted": 5,
+              "memory_routes": 64
+            },
+            "rational_stress": {
+              "n": 64,
+              "nrmse": 0.9592343311474696,
+              "accepted": 0,
+              "memory_routes": 64
+            },
+            "related_sin": {
+              "n": 32,
+              "nrmse": 0.37414410009843796,
+              "accepted": 19,
+              "memory_routes": 32
+            },
+            "related_tanh": {
+              "n": 32,
+              "nrmse": 0.6170284056333561,
+              "accepted": 11,
+              "memory_routes": 32
+            },
+            "unrelated": {
+              "n": 64,
+              "nrmse": 0.9631595190884091,
+              "accepted": 0,
+              "memory_routes": 64
+            }
+          }
+        },
+        "balanced_search": {
+          "n": 256,
+          "nonstress_nrmse": 0.8548533003772085,
+          "related_nrmse": 0.6288095696262681,
+          "accepted": 27,
+          "wrong": 7,
+          "known_coverage": 0.1796875,
+          "stress_reject": 1,
+          "memory_routes": 0,
+          "families": {
+            "mixed": {
+              "n": 64,
+              "nrmse": 0.9843494636680035,
+              "accepted": 4,
+              "memory_routes": 0
+            },
+            "rational_stress": {
+              "n": 64,
+              "nrmse": 0.9779715050568727,
+              "accepted": 0,
+              "memory_routes": 0
+            },
+            "related_sin": {
+              "n": 32,
+              "nrmse": 0.4461894842072543,
+              "accepted": 16,
+              "memory_routes": 0
+            },
+            "related_tanh": {
+              "n": 32,
+              "nrmse": 0.811429655045282,
+              "accepted": 7,
+              "memory_routes": 0
+            },
+            "unrelated": {
+              "n": 64,
+              "nrmse": 0.9514008678373539,
+              "accepted": 0,
+              "memory_routes": 0
+            }
+          }
+        },
+        "router": {
+          "n": 256,
+          "nonstress_nrmse": 0.8461330263715575,
+          "related_nrmse": 0.6451524377869282,
+          "accepted": 30,
+          "wrong": 5,
+          "known_coverage": 0.1953125,
+          "stress_reject": 1,
+          "memory_routes": 100,
+          "families": {
+            "mixed": {
+              "n": 64,
+              "nrmse": 0.9683498404860482,
+              "accepted": 5,
+              "memory_routes": 29
+            },
+            "rational_stress": {
+              "n": 64,
+              "nrmse": 1.0021780345321636,
+              "accepted": 0,
+              "memory_routes": 19
+            },
+            "related_sin": {
+              "n": 32,
+              "nrmse": 0.4350143398006304,
+              "accepted": 19,
+              "memory_routes": 27
+            },
+            "related_tanh": {
+              "n": 32,
+              "nrmse": 0.8552905357732261,
+              "accepted": 5,
+              "memory_routes": 17
+            },
+            "unrelated": {
+              "n": 64,
+              "nrmse": 0.924896800841696,
+              "accepted": 1,
+              "memory_routes": 8
+            }
+          }
+        },
+        "sham_router": {
+          "n": 256,
+          "nonstress_nrmse": 1.119369202508248,
+          "related_nrmse": 1.1567494821355757,
+          "accepted": 2,
+          "wrong": 0,
+          "known_coverage": 0.015625,
+          "stress_reject": 1,
+          "memory_routes": 70,
+          "families": {
+            "mixed": {
+              "n": 64,
+              "nrmse": 1.2546380339629497,
+              "accepted": 0,
+              "memory_routes": 23
+            },
+            "rational_stress": {
+              "n": 64,
+              "nrmse": 1.0141757898460966,
+              "accepted": 0,
+              "memory_routes": 15
+            },
+            "related_sin": {
+              "n": 32,
+              "nrmse": 1.160059981108843,
+              "accepted": 1,
+              "memory_routes": 7
+            },
+            "related_tanh": {
+              "n": 32,
+              "nrmse": 1.1534389831623082,
+              "accepted": 0,
+              "memory_routes": 11
+            },
+            "unrelated": {
+              "n": 64,
+              "nrmse": 0.946720091426219,
+              "accepted": 1,
+              "memory_routes": 14
+            }
+          }
+        }
+      }
+    }
+  },
+  "rra028": {
+    "rows": 540,
+    "splits": 60,
+    "checks": "split/pool disjointness, query budget and indices, source/code hashes, risks and aggregate scores",
+    "comparator": "random",
+    "stats": {
+      "development": {
+        "random": {
+          "kernel": {
+            "n": 40,
+            "macro_nrmse": 10.87184070051627,
+            "accepted": 9,
+            "accepted_bad": 1,
+            "coverage": 0.225,
+            "risk": 0.1111111111111111,
+            "catastrophic": 9,
+            "supported": 11,
+            "mean_test_d90": 3.2473046388615723,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.5
+          },
+          "polynomial": {
+            "n": 40,
+            "macro_nrmse": 26.674829383381454,
+            "accepted": 8,
+            "accepted_bad": 1,
+            "coverage": 0.2,
+            "risk": 0.125,
+            "catastrophic": 17,
+            "supported": 11,
+            "mean_test_d90": 3.2473046388615723,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.5357142857142857
+          },
+          "robust_rra": {
+            "n": 40,
+            "macro_nrmse": 4.204032603675296,
+            "accepted": 10,
+            "accepted_bad": 2,
+            "coverage": 0.25,
+            "risk": 0.2,
+            "catastrophic": 16,
+            "supported": 11,
+            "mean_test_d90": 3.2473046388615723,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.6071428571428571
+          }
+        },
+        "spacefill": {
+          "kernel": {
+            "n": 40,
+            "macro_nrmse": 10.90689591115848,
+            "accepted": 5,
+            "accepted_bad": 1,
+            "coverage": 0.125,
+            "risk": 0.2,
+            "catastrophic": 11,
+            "supported": 6,
+            "mean_test_d90": 3.0900312416244753,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.5357142857142857
+          },
+          "polynomial": {
+            "n": 40,
+            "macro_nrmse": 63.81233851260598,
+            "accepted": 6,
+            "accepted_bad": 1,
+            "coverage": 0.15,
+            "risk": 0.16666666666666666,
+            "catastrophic": 17,
+            "supported": 6,
+            "mean_test_d90": 3.0900312416244753,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.4642857142857143
+          },
+          "robust_rra": {
+            "n": 40,
+            "macro_nrmse": 2.6289444468119005,
+            "accepted": 6,
+            "accepted_bad": 0,
+            "coverage": 0.15,
+            "risk": 0.0,
+            "catastrophic": 17,
+            "supported": 6,
+            "mean_test_d90": 3.0900312416244753,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.5357142857142857
+          }
+        },
+        "target": {
+          "kernel": {
+            "n": 40,
+            "macro_nrmse": 10.779340146834112,
+            "accepted": 8,
+            "accepted_bad": 1,
+            "coverage": 0.2,
+            "risk": 0.125,
+            "catastrophic": 9,
+            "supported": 9,
+            "mean_test_d90": 3.0783994312628424,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.5714285714285714
+          },
+          "polynomial": {
+            "n": 40,
+            "macro_nrmse": 32.903320632552656,
+            "accepted": 8,
+            "accepted_bad": 1,
+            "coverage": 0.2,
+            "risk": 0.125,
+            "catastrophic": 16,
+            "supported": 9,
+            "mean_test_d90": 3.0783994312628424,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.5
+          },
+          "robust_rra": {
+            "n": 40,
+            "macro_nrmse": 2.692167015184728,
+            "accepted": 9,
+            "accepted_bad": 0,
+            "coverage": 0.225,
+            "risk": 0.0,
+            "catastrophic": 15,
+            "supported": 9,
+            "mean_test_d90": 3.0783994312628424,
+            "support_ceiling": 0.35,
+            "matched70_risk": 0.5357142857142857
+          }
+        }
+      },
+      "new_derivative": {
+        "random": {
+          "kernel": {
+            "n": 16,
+            "macro_nrmse": 2.447245666840736,
+            "accepted": 2,
+            "accepted_bad": 0,
+            "coverage": 0.125,
+            "risk": 0.0,
+            "catastrophic": 7,
+            "supported": 4,
+            "mean_test_d90": 6.3150233946273895,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.6666666666666666
+          },
+          "polynomial": {
+            "n": 16,
+            "macro_nrmse": 7.5463950733308796,
+            "accepted": 4,
+            "accepted_bad": 1,
+            "coverage": 0.25,
+            "risk": 0.25,
+            "catastrophic": 4,
+            "supported": 4,
+            "mean_test_d90": 6.3150233946273895,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.4166666666666667
+          },
+          "robust_rra": {
+            "n": 16,
+            "macro_nrmse": 3.0897598240167996,
+            "accepted": 2,
+            "accepted_bad": 1,
+            "coverage": 0.125,
+            "risk": 0.5,
+            "catastrophic": 4,
+            "supported": 4,
+            "mean_test_d90": 6.3150233946273895,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.5833333333333334
+          }
+        },
+        "spacefill": {
+          "kernel": {
+            "n": 16,
+            "macro_nrmse": 2.5605643801830578,
+            "accepted": 3,
+            "accepted_bad": 2,
+            "coverage": 0.1875,
+            "risk": 0.6666666666666666,
+            "catastrophic": 7,
+            "supported": 3,
+            "mean_test_d90": 5.234890250130492,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.75
+          },
+          "polynomial": {
+            "n": 16,
+            "macro_nrmse": 156.2371060664844,
+            "accepted": 3,
+            "accepted_bad": 1,
+            "coverage": 0.1875,
+            "risk": 0.3333333333333333,
+            "catastrophic": 6,
+            "supported": 3,
+            "mean_test_d90": 5.234890250130492,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.4166666666666667
+          },
+          "robust_rra": {
+            "n": 16,
+            "macro_nrmse": 7.198538981901457,
+            "accepted": 1,
+            "accepted_bad": 0,
+            "coverage": 0.0625,
+            "risk": 0.0,
+            "catastrophic": 3,
+            "supported": 3,
+            "mean_test_d90": 5.234890250130492,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.6666666666666666
+          }
+        },
+        "target": {
+          "kernel": {
+            "n": 16,
+            "macro_nrmse": 2.3949232369001408,
+            "accepted": 3,
+            "accepted_bad": 2,
+            "coverage": 0.1875,
+            "risk": 0.6666666666666666,
+            "catastrophic": 7,
+            "supported": 5,
+            "mean_test_d90": 5.219966682633041,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.6666666666666666
+          },
+          "polynomial": {
+            "n": 16,
+            "macro_nrmse": 19.559103235108893,
+            "accepted": 4,
+            "accepted_bad": 1,
+            "coverage": 0.25,
+            "risk": 0.25,
+            "catastrophic": 4,
+            "supported": 5,
+            "mean_test_d90": 5.219966682633041,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.4166666666666667
+          },
+          "robust_rra": {
+            "n": 16,
+            "macro_nrmse": 5.801715937375029,
+            "accepted": 2,
+            "accepted_bad": 1,
+            "coverage": 0.125,
+            "risk": 0.5,
+            "catastrophic": 4,
+            "supported": 5,
+            "mean_test_d90": 5.219966682633041,
+            "support_ceiling": 0.375,
+            "matched70_risk": 0.4166666666666667
+          }
+        }
+      },
+      "measured": {
+        "random": {
+          "kernel": {
+            "n": 4,
+            "macro_nrmse": 0.21617561113621367,
+            "accepted": 0,
+            "accepted_bad": 0,
+            "coverage": 0.0,
+            "risk": null,
+            "catastrophic": 0,
+            "supported": 0,
+            "mean_test_d90": 0.6299292390296438,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          },
+          "polynomial": {
+            "n": 4,
+            "macro_nrmse": 0.1352270991421683,
+            "accepted": 0,
+            "accepted_bad": 0,
+            "coverage": 0.0,
+            "risk": null,
+            "catastrophic": 0,
+            "supported": 0,
+            "mean_test_d90": 0.6299292390296438,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          },
+          "robust_rra": {
+            "n": 4,
+            "macro_nrmse": 0.1366767651560214,
+            "accepted": 0,
+            "accepted_bad": 0,
+            "coverage": 0.0,
+            "risk": null,
+            "catastrophic": 0,
+            "supported": 0,
+            "mean_test_d90": 0.6299292390296438,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          }
+        },
+        "spacefill": {
+          "kernel": {
+            "n": 4,
+            "macro_nrmse": 0.27860681262980935,
+            "accepted": 0,
+            "accepted_bad": 0,
+            "coverage": 0.0,
+            "risk": null,
+            "catastrophic": 0,
+            "supported": 0,
+            "mean_test_d90": 0.22789697128941017,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          },
+          "polynomial": {
+            "n": 4,
+            "macro_nrmse": 0.17954386245548862,
+            "accepted": 0,
+            "accepted_bad": 0,
+            "coverage": 0.0,
+            "risk": null,
+            "catastrophic": 0,
+            "supported": 0,
+            "mean_test_d90": 0.22789697128941017,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          },
+          "robust_rra": {
+            "n": 4,
+            "macro_nrmse": 0.1393366572282712,
+            "accepted": 0,
+            "accepted_bad": 0,
+            "coverage": 0.0,
+            "risk": null,
+            "catastrophic": 0,
+            "supported": 0,
+            "mean_test_d90": 0.22789697128941017,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          }
+        },
+        "target": {
+          "kernel": {
+            "n": 4,
+            "macro_nrmse": 0.22642360631750835,
+            "accepted": 1,
+            "accepted_bad": 0,
+            "coverage": 0.25,
+            "risk": 0.0,
+            "catastrophic": 0,
+            "supported": 1,
+            "mean_test_d90": 0.17217773882914578,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          },
+          "polynomial": {
+            "n": 4,
+            "macro_nrmse": 0.12629637815645595,
+            "accepted": 1,
+            "accepted_bad": 0,
+            "coverage": 0.25,
+            "risk": 0.0,
+            "catastrophic": 0,
+            "supported": 1,
+            "mean_test_d90": 0.17217773882914578,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          },
+          "robust_rra": {
+            "n": 4,
+            "macro_nrmse": 0.1262186498851809,
+            "accepted": 1,
+            "accepted_bad": 0,
+            "coverage": 0.25,
+            "risk": 0.0,
+            "catastrophic": 0,
+            "supported": 1,
+            "mean_test_d90": 0.17217773882914578,
+            "support_ceiling": 1,
+            "matched70_risk": 0.0
+          }
+        }
+      }
+    }
+  },
+  "rra029": {
+    "rows": 8640,
+    "audit_records": 8640,
+    "transitions": 847,
+    "checks": "raw hashes, state continuity, evidence sign/admission/restoration, same feedback across conditions, counts and scores",
+    "comparator": "random_evict",
+    "stats": {
+      "calibration": {
+        "context_decay": {
+          "pooled": {
+            "accepted": 189,
+            "wrong_accepted": 2,
+            "risk": 0.010582010582010581,
+            "supported": 432,
+            "inlibrary_accepted": 189,
+            "coverage": 0.4375,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3537258488685825,
+            "recurrent_exact": 121,
+            "contamination": 0.5989583333333334,
+            "final_tainted": 3,
+            "restorations": 21
+          },
+          "coarse": {
+            "accepted": 95,
+            "wrong_accepted": 1,
+            "risk": 0.010526315789473684,
+            "supported": 216,
+            "inlibrary_accepted": 95,
+            "coverage": 0.4398148148148148,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.35318757992332195,
+            "recurrent_exact": 60,
+            "contamination": 0.6041666666666666,
+            "final_tainted": 2,
+            "restorations": 10
+          },
+          "noisy": {
+            "accepted": 94,
+            "wrong_accepted": 1,
+            "risk": 0.010638297872340425,
+            "supported": 216,
+            "inlibrary_accepted": 94,
+            "coverage": 0.4351851851851852,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.354264117813843,
+            "recurrent_exact": 61,
+            "contamination": 0.59375,
+            "final_tainted": 1,
+            "restorations": 11
+          }
+        },
+        "context_window": {
+          "pooled": {
+            "accepted": 173,
+            "wrong_accepted": 2,
+            "risk": 0.011560693641618497,
+            "supported": 432,
+            "inlibrary_accepted": 173,
+            "coverage": 0.40046296296296297,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3990515797331485,
+            "recurrent_exact": 107,
+            "contamination": 0.5625,
+            "final_tainted": 4,
+            "restorations": 11
+          },
+          "coarse": {
+            "accepted": 85,
+            "wrong_accepted": 1,
+            "risk": 0.011764705882352941,
+            "supported": 216,
+            "inlibrary_accepted": 85,
+            "coverage": 0.39351851851851855,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.411311458926643,
+            "recurrent_exact": 52,
+            "contamination": 0.6006944444444444,
+            "final_tainted": 2,
+            "restorations": 5
+          },
+          "noisy": {
+            "accepted": 88,
+            "wrong_accepted": 1,
+            "risk": 0.011363636363636364,
+            "supported": 216,
+            "inlibrary_accepted": 88,
+            "coverage": 0.4074074074074074,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.3867917005396539,
+            "recurrent_exact": 55,
+            "contamination": 0.5243055555555556,
+            "final_tainted": 2,
+            "restorations": 6
+          }
+        },
+        "global_decay": {
+          "pooled": {
+            "accepted": 194,
+            "wrong_accepted": 2,
+            "risk": 0.010309278350515464,
+            "supported": 432,
+            "inlibrary_accepted": 194,
+            "coverage": 0.44907407407407407,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3538150963718777,
+            "recurrent_exact": 124,
+            "contamination": 0.7048611111111112,
+            "final_tainted": 4,
+            "restorations": 26
+          },
+          "coarse": {
+            "accepted": 97,
+            "wrong_accepted": 1,
+            "risk": 0.010309278350515464,
+            "supported": 216,
+            "inlibrary_accepted": 97,
+            "coverage": 0.44907407407407407,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.3538150963718777,
+            "recurrent_exact": 62,
+            "contamination": 0.7048611111111112,
+            "final_tainted": 2,
+            "restorations": 13
+          },
+          "noisy": {
+            "accepted": 97,
+            "wrong_accepted": 1,
+            "risk": 0.010309278350515464,
+            "supported": 216,
+            "inlibrary_accepted": 97,
+            "coverage": 0.44907407407407407,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.3538150963718777,
+            "recurrent_exact": 62,
+            "contamination": 0.7048611111111112,
+            "final_tainted": 2,
+            "restorations": 13
+          }
+        },
+        "random_evict": {
+          "pooled": {
+            "accepted": 192,
+            "wrong_accepted": 2,
+            "risk": 0.010416666666666666,
+            "supported": 432,
+            "inlibrary_accepted": 192,
+            "coverage": 0.4444444444444444,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.36254710926991995,
+            "recurrent_exact": 118,
+            "contamination": 0.6458333333333334,
+            "final_tainted": 4,
+            "restorations": 16
+          },
+          "coarse": {
+            "accepted": 96,
+            "wrong_accepted": 1,
+            "risk": 0.010416666666666666,
+            "supported": 216,
+            "inlibrary_accepted": 96,
+            "coverage": 0.4444444444444444,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.36254710926991995,
+            "recurrent_exact": 59,
+            "contamination": 0.6458333333333334,
+            "final_tainted": 2,
+            "restorations": 8
+          },
+          "noisy": {
+            "accepted": 96,
+            "wrong_accepted": 1,
+            "risk": 0.010416666666666666,
+            "supported": 216,
+            "inlibrary_accepted": 96,
+            "coverage": 0.4444444444444444,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.36254710926991995,
+            "recurrent_exact": 59,
+            "contamination": 0.6458333333333334,
+            "final_tainted": 2,
+            "restorations": 8
+          }
+        },
+        "score_only": {
+          "pooled": {
+            "accepted": 184,
+            "wrong_accepted": 2,
+            "risk": 0.010869565217391304,
+            "supported": 432,
+            "inlibrary_accepted": 184,
+            "coverage": 0.42592592592592593,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.37707948904631,
+            "recurrent_exact": 120,
+            "contamination": 0.7256944444444444,
+            "final_tainted": 6,
+            "restorations": 12
+          },
+          "coarse": {
+            "accepted": 92,
+            "wrong_accepted": 1,
+            "risk": 0.010869565217391304,
+            "supported": 216,
+            "inlibrary_accepted": 92,
+            "coverage": 0.42592592592592593,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.37707948904631,
+            "recurrent_exact": 60,
+            "contamination": 0.7256944444444444,
+            "final_tainted": 3,
+            "restorations": 6
+          },
+          "noisy": {
+            "accepted": 92,
+            "wrong_accepted": 1,
+            "risk": 0.010869565217391304,
+            "supported": 216,
+            "inlibrary_accepted": 92,
+            "coverage": 0.42592592592592593,
+            "stress": 72,
+            "stress_rejected": 72,
+            "recurrent_rmse": 0.37707948904631,
+            "recurrent_exact": 60,
+            "contamination": 0.7256944444444444,
+            "final_tainted": 3,
+            "restorations": 6
+          }
+        }
+      },
+      "evaluation": {
+        "context_decay": {
+          "pooled": {
+            "accepted": 362,
+            "wrong_accepted": 3,
+            "risk": 0.008287292817679558,
+            "supported": 864,
+            "inlibrary_accepted": 362,
+            "coverage": 0.41898148148148145,
+            "stress": 288,
+            "stress_rejected": 288,
+            "recurrent_rmse": 0.35474459678603254,
+            "recurrent_exact": 227,
+            "contamination": 0.7482638888888888,
+            "final_tainted": 12,
+            "restorations": 34
+          },
+          "coarse": {
+            "accepted": 186,
+            "wrong_accepted": 2,
+            "risk": 0.010752688172043012,
+            "supported": 432,
+            "inlibrary_accepted": 186,
+            "coverage": 0.4305555555555556,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3416940808423937,
+            "recurrent_exact": 118,
+            "contamination": 0.8177083333333334,
+            "final_tainted": 7,
+            "restorations": 18
+          },
+          "noisy": {
+            "accepted": 176,
+            "wrong_accepted": 1,
+            "risk": 0.005681818181818182,
+            "supported": 432,
+            "inlibrary_accepted": 176,
+            "coverage": 0.4074074074074074,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3677951127296714,
+            "recurrent_exact": 109,
+            "contamination": 0.6788194444444444,
+            "final_tainted": 5,
+            "restorations": 16
+          }
+        },
+        "context_window": {
+          "pooled": {
+            "accepted": 351,
+            "wrong_accepted": 2,
+            "risk": 0.005698005698005698,
+            "supported": 864,
+            "inlibrary_accepted": 351,
+            "coverage": 0.40625,
+            "stress": 288,
+            "stress_rejected": 288,
+            "recurrent_rmse": 0.37974501422474827,
+            "recurrent_exact": 213,
+            "contamination": 0.5911458333333334,
+            "final_tainted": 7,
+            "restorations": 26
+          },
+          "coarse": {
+            "accepted": 175,
+            "wrong_accepted": 1,
+            "risk": 0.005714285714285714,
+            "supported": 432,
+            "inlibrary_accepted": 175,
+            "coverage": 0.4050925925925926,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3781487623410101,
+            "recurrent_exact": 107,
+            "contamination": 0.6631944444444444,
+            "final_tainted": 4,
+            "restorations": 12
+          },
+          "noisy": {
+            "accepted": 176,
+            "wrong_accepted": 1,
+            "risk": 0.005681818181818182,
+            "supported": 432,
+            "inlibrary_accepted": 176,
+            "coverage": 0.4074074074074074,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.38134126610848645,
+            "recurrent_exact": 106,
+            "contamination": 0.5190972222222222,
+            "final_tainted": 3,
+            "restorations": 14
+          }
+        },
+        "global_decay": {
+          "pooled": {
+            "accepted": 370,
+            "wrong_accepted": 2,
+            "risk": 0.005405405405405406,
+            "supported": 864,
+            "inlibrary_accepted": 370,
+            "coverage": 0.42824074074074076,
+            "stress": 288,
+            "stress_rejected": 288,
+            "recurrent_rmse": 0.3474608162956195,
+            "recurrent_exact": 228,
+            "contamination": 0.7274305555555556,
+            "final_tainted": 8,
+            "restorations": 34
+          },
+          "coarse": {
+            "accepted": 185,
+            "wrong_accepted": 1,
+            "risk": 0.005405405405405406,
+            "supported": 432,
+            "inlibrary_accepted": 185,
+            "coverage": 0.42824074074074076,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3474608162956195,
+            "recurrent_exact": 114,
+            "contamination": 0.7274305555555556,
+            "final_tainted": 4,
+            "restorations": 17
+          },
+          "noisy": {
+            "accepted": 185,
+            "wrong_accepted": 1,
+            "risk": 0.005405405405405406,
+            "supported": 432,
+            "inlibrary_accepted": 185,
+            "coverage": 0.42824074074074076,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3474608162956195,
+            "recurrent_exact": 114,
+            "contamination": 0.7274305555555556,
+            "final_tainted": 4,
+            "restorations": 17
+          }
+        },
+        "random_evict": {
+          "pooled": {
+            "accepted": 362,
+            "wrong_accepted": 2,
+            "risk": 0.0055248618784530384,
+            "supported": 864,
+            "inlibrary_accepted": 362,
+            "coverage": 0.41898148148148145,
+            "stress": 288,
+            "stress_rejected": 288,
+            "recurrent_rmse": 0.3683289640011558,
+            "recurrent_exact": 226,
+            "contamination": 0.6128472222222222,
+            "final_tainted": 10,
+            "restorations": 30
+          },
+          "coarse": {
+            "accepted": 181,
+            "wrong_accepted": 1,
+            "risk": 0.0055248618784530384,
+            "supported": 432,
+            "inlibrary_accepted": 181,
+            "coverage": 0.41898148148148145,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3683289640011558,
+            "recurrent_exact": 113,
+            "contamination": 0.6128472222222222,
+            "final_tainted": 5,
+            "restorations": 15
+          },
+          "noisy": {
+            "accepted": 181,
+            "wrong_accepted": 1,
+            "risk": 0.0055248618784530384,
+            "supported": 432,
+            "inlibrary_accepted": 181,
+            "coverage": 0.41898148148148145,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.3683289640011558,
+            "recurrent_exact": 113,
+            "contamination": 0.6128472222222222,
+            "final_tainted": 5,
+            "restorations": 15
+          }
+        },
+        "score_only": {
+          "pooled": {
+            "accepted": 330,
+            "wrong_accepted": 4,
+            "risk": 0.012121212121212121,
+            "supported": 864,
+            "inlibrary_accepted": 330,
+            "coverage": 0.3819444444444444,
+            "stress": 288,
+            "stress_rejected": 288,
+            "recurrent_rmse": 0.4168740109314571,
+            "recurrent_exact": 192,
+            "contamination": 0.8611111111111112,
+            "final_tainted": 16,
+            "restorations": 22
+          },
+          "coarse": {
+            "accepted": 165,
+            "wrong_accepted": 2,
+            "risk": 0.012121212121212121,
+            "supported": 432,
+            "inlibrary_accepted": 165,
+            "coverage": 0.3819444444444444,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.4168740109314571,
+            "recurrent_exact": 96,
+            "contamination": 0.8611111111111112,
+            "final_tainted": 8,
+            "restorations": 11
+          },
+          "noisy": {
+            "accepted": 165,
+            "wrong_accepted": 2,
+            "risk": 0.012121212121212121,
+            "supported": 432,
+            "inlibrary_accepted": 165,
+            "coverage": 0.3819444444444444,
+            "stress": 144,
+            "stress_rejected": 144,
+            "recurrent_rmse": 0.4168740109314571,
+            "recurrent_exact": 96,
+            "contamination": 0.8611111111111112,
+            "final_tainted": 8,
+            "restorations": 11
+          }
+        }
+      }
+    }
+  }
+}

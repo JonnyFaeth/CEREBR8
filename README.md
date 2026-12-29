@@ -279,3 +279,16 @@ All three integrated gates failed. Related transfer improved 27.38% at a fixed
 regression and verification failed. Reversible memory did not beat simpler
 random eviction. This is exploratory bounded symbolic learning, not a trusted
 CORE update or independently replicated claim.
+
+### RRA 0.27–0.29 — applicability, coverage-seeking acquisition, decay
+
+[Program](docs/rra/RESEARCH_PROGRAM_027_029.md),
+[027 routing](docs/rra/RESULTS_027.md),
+[028 acquisition](docs/rra/RESULTS_028.md),
+[029 revision ablation](docs/rra/RESULTS_029.md),
+[decision](docs/rra/RESEARCH_DECISION_027_029.md),
+[manuscript v0.3 addendum](docs/rra/consolidation/MANUSCRIPT_ADDENDUM_027_029.md).
+All joint gates failed. Routing discriminated related vs unrelated tasks but
+lost to fixed memory after charged scouts; better covariate coverage did not
+qualify prediction or verification; global decay improved recurrence only
+modestly and retained tainted priors. No trusted CORE promotion.

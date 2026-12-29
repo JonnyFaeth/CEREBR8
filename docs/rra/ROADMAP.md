@@ -97,3 +97,13 @@ implements reversible storage but loses to random eviction. Prioritize selective
 memory applicability and coverage-seeking evidence acquisition before adding
 further complexity. Proposed 027–029 are unexecuted; new protocols required.
 [Manuscript addendum](consolidation/MANUSCRIPT_ADDENDUM_024_026.md).
+
+## Update after RRA-027 through RRA-029
+
+[Program](RESEARCH_PROGRAM_027_029.md), [decision](RESEARCH_DECISION_027_029.md),
+[manuscript addendum](consolidation/MANUSCRIPT_ADDENDUM_027_029.md).
+All three joint gates fail. Hard routing recognizes relevance but loses to
+always-memory; geometry-guided observations insufficient for verification;
+evidence decay does not prevent taint. Narrow the hypothesis and prioritize
+graded allocation, hypothesis-directed evidence, and independent review rather
+than increasing archive complexity. Proposed 030–032 are not executed.
