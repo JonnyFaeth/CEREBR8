@@ -1,0 +1,658 @@
+{
+  "protocol": "RRA-008",
+  "seeds": [
+    800,
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "python": "3.12.16",
+  "summary": {
+    "policies": {
+      "random": {
+        "calibration": {
+          "n": 288,
+          "accuracy": 0.21180555555555555,
+          "mean_cost": 23255.631944444445,
+          "mean_loss": 38880.631944444445,
+          "total_loss": 11197622,
+          "coverage": 0.21875,
+          "wrong_accepted": 2,
+          "actions": {
+            "random": 288
+          }
+        },
+        "evaluation": {
+          "n": 576,
+          "accuracy": 0.13541666666666666,
+          "mean_cost": 12894.378472222223,
+          "mean_loss": 29665.211805555555,
+          "total_loss": 17087162,
+          "coverage": 0.16145833333333334,
+          "wrong_accepted": 15,
+          "actions": {
+            "random": 576
+          }
+        },
+        "all": {
+          "n": 864,
+          "accuracy": 0.16087962962962962,
+          "mean_cost": 16348.12962962963,
+          "mean_loss": 32737.01851851852,
+          "total_loss": 28284784,
+          "coverage": 0.18055555555555555,
+          "wrong_accepted": 17,
+          "actions": {
+            "random": 864
+          }
+        },
+        "stress": {
+          "n": 120,
+          "accuracy": 0,
+          "mean_cost": 13974.45,
+          "mean_loss": 33474.45,
+          "total_loss": 4016934,
+          "coverage": 0.025,
+          "wrong_accepted": 3,
+          "actions": {
+            "random": 120
+          }
+        },
+        "context": {
+          "1/0.02": {
+            "n": 105,
+            "accuracy": 0.1619047619047619,
+            "mean_cost": 2428.495238095238,
+            "mean_loss": 19190.4,
+            "total_loss": 2014992,
+            "coverage": 0.1619047619047619,
+            "wrong_accepted": 0,
+            "actions": {
+              "random": 105
+            }
+          },
+          "1/0.12": {
+            "n": 327,
+            "accuracy": 0.14067278287461774,
+            "mean_cost": 2428.770642201835,
+            "mean_loss": 18759.045871559632,
+            "total_loss": 6134208,
+            "coverage": 0.1834862385321101,
+            "wrong_accepted": 14,
+            "actions": {
+              "random": 327
+            }
+          },
+          "1000/0.02": {
+            "n": 39,
+            "accuracy": 0.15384615384615385,
+            "mean_cost": 44394,
+            "mean_loss": 61317.07692307692,
+            "total_loss": 2391366,
+            "coverage": 0.15384615384615385,
+            "wrong_accepted": 0,
+            "actions": {
+              "random": 39
+            }
+          },
+          "1000/0.12": {
+            "n": 105,
+            "accuracy": 0.08571428571428572,
+            "mean_cost": 44253.29523809524,
+            "mean_loss": 62348.53333333333,
+            "total_loss": 6546596,
+            "coverage": 0.09523809523809523,
+            "wrong_accepted": 1,
+            "actions": {
+              "random": 105
+            }
+          }
+        }
+      },
+      "sampled": {
+        "calibration": {
+          "n": 288,
+          "accuracy": 0.7847222222222222,
+          "mean_cost": 27947.38888888889,
+          "mean_loss": 32044.61111111111,
+          "total_loss": 9228848,
+          "coverage": 0.7951388888888888,
+          "wrong_accepted": 3,
+          "actions": {
+            "sampled": 288
+          }
+        },
+        "evaluation": {
+          "n": 576,
+          "accuracy": 0.6197916666666666,
+          "mean_cost": 17878.89236111111,
+          "mean_loss": 24892.78125,
+          "total_loss": 14338242,
+          "coverage": 0.6493055555555556,
+          "wrong_accepted": 17,
+          "actions": {
+            "sampled": 576
+          }
+        },
+        "all": {
+          "n": 864,
+          "accuracy": 0.6747685185185185,
+          "mean_cost": 21235.05787037037,
+          "mean_loss": 27276.724537037036,
+          "total_loss": 23567090,
+          "coverage": 0.6979166666666666,
+          "wrong_accepted": 20,
+          "actions": {
+            "sampled": 864
+          }
+        },
+        "stress": {
+          "n": 120,
+          "accuracy": 0,
+          "mean_cost": 19158.45,
+          "mean_loss": 38325.11666666667,
+          "total_loss": 4599014,
+          "coverage": 0.041666666666666664,
+          "wrong_accepted": 5,
+          "actions": {
+            "sampled": 120
+          }
+        },
+        "context": {
+          "1/0.02": {
+            "n": 105,
+            "accuracy": 0.6952380952380952,
+            "mean_cost": 7476.228571428572,
+            "mean_loss": 13571.466666666667,
+            "total_loss": 1425004,
+            "coverage": 0.6952380952380952,
+            "wrong_accepted": 0,
+            "actions": {
+              "sampled": 105
+            }
+          },
+          "1/0.12": {
+            "n": 327,
+            "accuracy": 0.636085626911315,
+            "mean_cost": 7512.28134556575,
+            "mean_loss": 14178.948012232417,
+            "total_loss": 4636516,
+            "coverage": 0.6666666666666666,
+            "wrong_accepted": 10,
+            "actions": {
+              "sampled": 327
+            }
+          },
+          "1000/0.02": {
+            "n": 39,
+            "accuracy": 0.6410256410256411,
+            "mean_cost": 49154.8717948718,
+            "mean_loss": 56334.35897435898,
+            "total_loss": 2197040,
+            "coverage": 0.6410256410256411,
+            "wrong_accepted": 0,
+            "actions": {
+              "sampled": 39
+            }
+          },
+          "1000/0.12": {
+            "n": 105,
+            "accuracy": 0.4857142857142857,
+            "mean_cost": 48949.35238095238,
+            "mean_loss": 57901.73333333333,
+            "total_loss": 6079682,
+            "coverage": 0.5523809523809524,
+            "wrong_accepted": 7,
+            "actions": {
+              "sampled": 105
+            }
+          }
+        }
+      },
+      "full": {
+        "calibration": {
+          "n": 288,
+          "accuracy": 0.8402777777777778,
+          "mean_cost": 47120.333333333336,
+          "mean_loss": 50314.77777777778,
+          "total_loss": 14490656,
+          "coverage": 0.8402777777777778,
+          "wrong_accepted": 0,
+          "actions": {
+            "full": 288
+          }
+        },
+        "evaluation": {
+          "n": 576,
+          "accuracy": 0.6701388888888888,
+          "mean_cost": 37060.34722222222,
+          "mean_loss": 43240.90277777778,
+          "total_loss": 24906760,
+          "coverage": 0.6909722222222222,
+          "wrong_accepted": 12,
+          "actions": {
+            "full": 576
+          }
+        },
+        "all": {
+          "n": 864,
+          "accuracy": 0.7268518518518519,
+          "mean_cost": 40413.67592592593,
+          "mean_loss": 45598.86111111111,
+          "total_loss": 39397416,
+          "coverage": 0.7407407407407407,
+          "wrong_accepted": 12,
+          "actions": {
+            "full": 864
+          }
+        },
+        "stress": {
+          "n": 120,
+          "accuracy": 0,
+          "mean_cost": 39570.45,
+          "mean_loss": 58737.11666666667,
+          "total_loss": 7048454,
+          "coverage": 0.041666666666666664,
+          "wrong_accepted": 5,
+          "actions": {
+            "full": 120
+          }
+        },
+        "context": {
+          "1/0.02": {
+            "n": 105,
+            "accuracy": 0.7238095238095238,
+            "mean_cost": 26656.457142857143,
+            "mean_loss": 32180.266666666666,
+            "total_loss": 3378928,
+            "coverage": 0.7238095238095238,
+            "wrong_accepted": 0,
+            "actions": {
+              "full": 105
+            }
+          },
+          "1/0.12": {
+            "n": 327,
+            "accuracy": 0.6880733944954128,
+            "mean_cost": 26976.85626911315,
+            "mean_loss": 32726.091743119265,
+            "total_loss": 10701432,
+            "coverage": 0.7125382262996942,
+            "wrong_accepted": 8,
+            "actions": {
+              "full": 327
+            }
+          },
+          "1000/0.02": {
+            "n": 39,
+            "accuracy": 0.6666666666666666,
+            "mean_cost": 68296.92307692308,
+            "mean_loss": 74963.58974358975,
+            "total_loss": 2923580,
+            "coverage": 0.6666666666666666,
+            "wrong_accepted": 0,
+            "actions": {
+              "full": 39
+            }
+          },
+          "1000/0.12": {
+            "n": 105,
+            "accuracy": 0.5619047619047619,
+            "mean_cost": 67264.95238095238,
+            "mean_loss": 75264.95238095238,
+            "total_loss": 7902820,
+            "coverage": 0.6,
+            "wrong_accepted": 4,
+            "actions": {
+              "full": 105
+            }
+          }
+        }
+      },
+      "sparse": {
+        "calibration": {
+          "n": 288,
+          "accuracy": 0.2152777777777778,
+          "mean_cost": 25184.631944444445,
+          "mean_loss": 40809.631944444445,
+          "total_loss": 11753174,
+          "coverage": 0.21875,
+          "wrong_accepted": 1,
+          "actions": {
+            "sparse": 288
+          }
+        },
+        "evaluation": {
+          "n": 576,
+          "accuracy": 0.1371527777777778,
+          "mean_cost": 14830.878472222223,
+          "mean_loss": 31532.26736111111,
+          "total_loss": 18162586,
+          "coverage": 0.16493055555555555,
+          "wrong_accepted": 16,
+          "actions": {
+            "sparse": 576
+          }
+        },
+        "all": {
+          "n": 864,
+          "accuracy": 0.16319444444444445,
+          "mean_cost": 18282.12962962963,
+          "mean_loss": 34624.72222222222,
+          "total_loss": 29915760,
+          "coverage": 0.18287037037037038,
+          "wrong_accepted": 17,
+          "actions": {
+            "sparse": 864
+          }
+        },
+        "stress": {
+          "n": 120,
+          "accuracy": 0,
+          "mean_cost": 15918.45,
+          "mean_loss": 34918.45,
+          "total_loss": 4190214,
+          "coverage": 0.05,
+          "wrong_accepted": 6,
+          "actions": {
+            "sparse": 120
+          }
+        },
+        "context": {
+          "1/0.02": {
+            "n": 105,
+            "accuracy": 0.1619047619047619,
+            "mean_cost": 4364.266666666666,
+            "mean_loss": 21126.17142857143,
+            "total_loss": 2218248,
+            "coverage": 0.1619047619047619,
+            "wrong_accepted": 0,
+            "actions": {
+              "sparse": 105
+            }
+          },
+          "1/0.12": {
+            "n": 327,
+            "accuracy": 0.14984709480122324,
+            "mean_cost": 4364.844036697248,
+            "mean_loss": 20572.79510703364,
+            "total_loss": 6727304,
+            "coverage": 0.18960244648318042,
+            "wrong_accepted": 13,
+            "actions": {
+              "sparse": 327
+            }
+          },
+          "1000/0.02": {
+            "n": 39,
+            "accuracy": 0.15384615384615385,
+            "mean_cost": 46338,
+            "mean_loss": 63261.07692307692,
+            "total_loss": 2467182,
+            "coverage": 0.15384615384615385,
+            "wrong_accepted": 0,
+            "actions": {
+              "sparse": 39
+            }
+          },
+          "1000/0.12": {
+            "n": 105,
+            "accuracy": 0.06666666666666667,
+            "mean_cost": 46189.066666666666,
+            "mean_loss": 64284.304761904765,
+            "total_loss": 6749852,
+            "coverage": 0.09523809523809523,
+            "wrong_accepted": 3,
+            "actions": {
+              "sparse": 105
+            }
+          }
+        }
+      },
+      "frozen": {
+        "calibration": {
+          "n": 288,
+          "accuracy": 0.4826388888888889,
+          "mean_cost": 27304.54861111111,
+          "mean_loss": 37443.4375,
+          "total_loss": 10783710,
+          "coverage": 0.4930555555555556,
+          "wrong_accepted": 3,
+          "actions": {
+            "random": 97,
+            "sampled": 115,
+            "full": 25,
+            "sparse": 51
+          }
+        },
+        "evaluation": {
+          "n": 576,
+          "accuracy": 0.3576388888888889,
+          "mean_cost": 15221.024305555555,
+          "mean_loss": 27339.07986111111,
+          "total_loss": 15747310,
+          "coverage": 0.3940972222222222,
+          "wrong_accepted": 21,
+          "actions": {
+            "random": 302,
+            "sampled": 267,
+            "sparse": 7
+          }
+        },
+        "all": {
+          "n": 864,
+          "accuracy": 0.3993055555555556,
+          "mean_cost": 19248.86574074074,
+          "mean_loss": 30707.199074074073,
+          "total_loss": 26531020,
+          "coverage": 0.4270833333333333,
+          "wrong_accepted": 24,
+          "actions": {
+            "random": 399,
+            "sampled": 382,
+            "full": 25,
+            "sparse": 58
+          }
+        },
+        "stress": {
+          "n": 120,
+          "accuracy": 0,
+          "mean_cost": 16241.05,
+          "mean_loss": 35407.71666666667,
+          "total_loss": 4248926,
+          "coverage": 0.041666666666666664,
+          "wrong_accepted": 5,
+          "actions": {
+            "random": 67,
+            "sampled": 52,
+            "sparse": 1
+          }
+        },
+        "context": {
+          "1/0.02": {
+            "n": 105,
+            "accuracy": 0.44761904761904764,
+            "mean_cost": 4754.4,
+            "mean_loss": 15802.019047619047,
+            "total_loss": 1659212,
+            "coverage": 0.44761904761904764,
+            "wrong_accepted": 0,
+            "actions": {
+              "random": 57,
+              "sampled": 48
+            }
+          },
+          "1/0.12": {
+            "n": 327,
+            "accuracy": 0.30275229357798167,
+            "mean_cost": 4051.65749235474,
+            "mean_loss": 17140.34250764526,
+            "total_loss": 5604892,
+            "coverage": 0.345565749235474,
+            "wrong_accepted": 14,
+            "actions": {
+              "sampled": 106,
+              "random": 221
+            }
+          },
+          "1000/0.02": {
+            "n": 39,
+            "accuracy": 0.48717948717948717,
+            "mean_cost": 48335.846153846156,
+            "mean_loss": 58592.256410256414,
+            "total_loss": 2285098,
+            "coverage": 0.48717948717948717,
+            "wrong_accepted": 0,
+            "actions": {
+              "sampled": 27,
+              "sparse": 7,
+              "random": 5
+            }
+          },
+          "1000/0.12": {
+            "n": 105,
+            "accuracy": 0.3904761904761905,
+            "mean_cost": 48172.45714285714,
+            "mean_loss": 59029.6,
+            "total_loss": 6198108,
+            "coverage": 0.45714285714285713,
+            "wrong_accepted": 7,
+            "actions": {
+              "sampled": 86,
+              "random": 19
+            }
+          }
+        }
+      },
+      "adaptive": {
+        "calibration": {
+          "n": 288,
+          "accuracy": 0.4826388888888889,
+          "mean_cost": 27304.54861111111,
+          "mean_loss": 37443.4375,
+          "total_loss": 10783710,
+          "coverage": 0.4930555555555556,
+          "wrong_accepted": 3,
+          "actions": {
+            "random": 97,
+            "sampled": 115,
+            "full": 25,
+            "sparse": 51
+          }
+        },
+        "evaluation": {
+          "n": 576,
+          "accuracy": 0.3559027777777778,
+          "mean_cost": 15293.649305555555,
+          "mean_loss": 27446.427083333332,
+          "total_loss": 15809142,
+          "coverage": 0.3923611111111111,
+          "wrong_accepted": 21,
+          "actions": {
+            "random": 277,
+            "sampled": 265,
+            "sparse": 34
+          }
+        },
+        "all": {
+          "n": 864,
+          "accuracy": 0.39814814814814814,
+          "mean_cost": 19297.28240740741,
+          "mean_loss": 30778.76388888889,
+          "total_loss": 26592852,
+          "coverage": 0.42592592592592593,
+          "wrong_accepted": 24,
+          "actions": {
+            "random": 374,
+            "sampled": 380,
+            "full": 25,
+            "sparse": 85
+          }
+        },
+        "stress": {
+          "n": 120,
+          "accuracy": 0,
+          "mean_cost": 16387.85,
+          "mean_loss": 35554.51666666667,
+          "total_loss": 4266542,
+          "coverage": 0.041666666666666664,
+          "wrong_accepted": 5,
+          "actions": {
+            "random": 58,
+            "sampled": 52,
+            "sparse": 10
+          }
+        },
+        "context": {
+          "1/0.02": {
+            "n": 105,
+            "accuracy": 0.4380952380952381,
+            "mean_cost": 5049.571428571428,
+            "mean_loss": 16287.666666666666,
+            "total_loss": 1710205,
+            "coverage": 0.4380952380952381,
+            "wrong_accepted": 0,
+            "actions": {
+              "random": 39,
+              "sampled": 47,
+              "sparse": 19
+            }
+          },
+          "1/0.12": {
+            "n": 327,
+            "accuracy": 0.30275229357798167,
+            "mean_cost": 4100.217125382263,
+            "mean_loss": 17188.902140672784,
+            "total_loss": 5620771,
+            "coverage": 0.345565749235474,
+            "wrong_accepted": 14,
+            "actions": {
+              "sampled": 106,
+              "random": 213,
+              "sparse": 8
+            }
+          },
+          "1000/0.02": {
+            "n": 39,
+            "accuracy": 0.48717948717948717,
+            "mean_cost": 48104.230769230766,
+            "mean_loss": 58360.64102564102,
+            "total_loss": 2276065,
+            "coverage": 0.48717948717948717,
+            "wrong_accepted": 0,
+            "actions": {
+              "sampled": 26,
+              "sparse": 5,
+              "random": 8
+            }
+          },
+          "1000/0.12": {
+            "n": 105,
+            "accuracy": 0.3904761904761905,
+            "mean_cost": 48210.485714285714,
+            "mean_loss": 59067.62857142857,
+            "total_loss": 6202101,
+            "coverage": 0.45714285714285713,
+            "wrong_accepted": 7,
+            "actions": {
+              "sampled": 86,
+              "random": 17,
+              "sparse": 2
+            }
+          }
+        }
+      }
+    },
+    "h8": {
+      "best_fixed": "sampled",
+      "cost_reduction": -0.10258579817525737,
+      "frozen_cost_reduction": -0.003926511893142415,
+      "accuracy_delta": -0.26388888888888884,
+      "frozen_accuracy_delta": -0.001736111111111105,
+      "all_stream_noninferior": false,
+      "pass_gate": false
+    }
+  }
+}

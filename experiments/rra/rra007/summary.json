@@ -1,0 +1,250 @@
+{
+  "protocol": "RRA-007",
+  "seeds": [
+    700,
+    701,
+    702,
+    703,
+    704,
+    705
+  ],
+  "python": "3.12.16",
+  "summary": {
+    "policies": {
+      "passive": {
+        "in_library": {
+          "n": 108,
+          "accuracy": 0.24074074074074073,
+          "coverage": 0.25,
+          "observations": 41.870370370370374,
+          "work": 2386.8333333333335,
+          "accepted_wrong": 1
+        },
+        "stress": {
+          "n": 36,
+          "accuracy": 0,
+          "coverage": 0.027777777777777776,
+          "observations": 42,
+          "work": 2394,
+          "accepted_wrong": 1
+        },
+        "all": {
+          "n": 144,
+          "accuracy": 0.18055555555555555,
+          "coverage": 0.19444444444444445,
+          "observations": 41.90277777777778,
+          "work": 2388.625,
+          "accepted_wrong": 2
+        },
+        "noise": {
+          "0.02": {
+            "n": 72,
+            "accuracy": 0.2361111111111111,
+            "coverage": 0.2361111111111111,
+            "observations": 42,
+            "work": 2394,
+            "accepted_wrong": 0
+          },
+          "0.12": {
+            "n": 72,
+            "accuracy": 0.125,
+            "coverage": 0.1527777777777778,
+            "observations": 41.80555555555556,
+            "work": 2383.25,
+            "accepted_wrong": 2
+          }
+        }
+      },
+      "random": {
+        "in_library": {
+          "n": 108,
+          "accuracy": 0.2037037037037037,
+          "coverage": 0.21296296296296297,
+          "observations": 42,
+          "work": 2394,
+          "accepted_wrong": 1
+        },
+        "stress": {
+          "n": 36,
+          "accuracy": 0,
+          "coverage": 0,
+          "observations": 42,
+          "work": 2394,
+          "accepted_wrong": 0
+        },
+        "all": {
+          "n": 144,
+          "accuracy": 0.1527777777777778,
+          "coverage": 0.1597222222222222,
+          "observations": 42,
+          "work": 2394,
+          "accepted_wrong": 1
+        },
+        "noise": {
+          "0.02": {
+            "n": 72,
+            "accuracy": 0.18055555555555555,
+            "coverage": 0.18055555555555555,
+            "observations": 42,
+            "work": 2394,
+            "accepted_wrong": 0
+          },
+          "0.12": {
+            "n": 72,
+            "accuracy": 0.125,
+            "coverage": 0.1388888888888889,
+            "observations": 42,
+            "work": 2394,
+            "accepted_wrong": 1
+          }
+        }
+      },
+      "sampled": {
+        "in_library": {
+          "n": 108,
+          "accuracy": 0.7314814814814815,
+          "coverage": 0.75,
+          "observations": 40.96296296296296,
+          "work": 7392.666666666667,
+          "accepted_wrong": 2
+        },
+        "stress": {
+          "n": 36,
+          "accuracy": 0,
+          "coverage": 0.2777777777777778,
+          "observations": 42,
+          "work": 7578,
+          "accepted_wrong": 10
+        },
+        "all": {
+          "n": 144,
+          "accuracy": 0.5486111111111112,
+          "coverage": 0.6319444444444444,
+          "observations": 41.22222222222222,
+          "work": 7439,
+          "accepted_wrong": 12
+        },
+        "noise": {
+          "0.02": {
+            "n": 72,
+            "accuracy": 0.6388888888888888,
+            "coverage": 0.6805555555555556,
+            "observations": 41.22222222222222,
+            "work": 7439,
+            "accepted_wrong": 3
+          },
+          "0.12": {
+            "n": 72,
+            "accuracy": 0.4583333333333333,
+            "coverage": 0.5833333333333334,
+            "observations": 41.22222222222222,
+            "work": 7439,
+            "accepted_wrong": 9
+          }
+        }
+      },
+      "full": {
+        "in_library": {
+          "n": 108,
+          "accuracy": 0.7962962962962963,
+          "coverage": 0.8148148148148148,
+          "observations": 40.31481481481482,
+          "work": 27025.833333333332,
+          "accepted_wrong": 2
+        },
+        "stress": {
+          "n": 36,
+          "accuracy": 0,
+          "coverage": 0.19444444444444445,
+          "observations": 41.22222222222222,
+          "work": 27545,
+          "accepted_wrong": 7
+        },
+        "all": {
+          "n": 144,
+          "accuracy": 0.5972222222222222,
+          "coverage": 0.6597222222222222,
+          "observations": 40.541666666666664,
+          "work": 27155.625,
+          "accepted_wrong": 9
+        },
+        "noise": {
+          "0.02": {
+            "n": 72,
+            "accuracy": 0.6944444444444444,
+            "coverage": 0.7083333333333334,
+            "observations": 40.833333333333336,
+            "work": 27322.5,
+            "accepted_wrong": 1
+          },
+          "0.12": {
+            "n": 72,
+            "accuracy": 0.5,
+            "coverage": 0.6111111111111112,
+            "observations": 40.25,
+            "work": 26988.75,
+            "accepted_wrong": 8
+          }
+        }
+      },
+      "sparse": {
+        "in_library": {
+          "n": 108,
+          "accuracy": 0.21296296296296297,
+          "coverage": 0.2222222222222222,
+          "observations": 42,
+          "work": 4338,
+          "accepted_wrong": 1
+        },
+        "stress": {
+          "n": 36,
+          "accuracy": 0,
+          "coverage": 0.027777777777777776,
+          "observations": 42,
+          "work": 4338,
+          "accepted_wrong": 1
+        },
+        "all": {
+          "n": 144,
+          "accuracy": 0.1597222222222222,
+          "coverage": 0.1736111111111111,
+          "observations": 42,
+          "work": 4338,
+          "accepted_wrong": 2
+        },
+        "noise": {
+          "0.02": {
+            "n": 72,
+            "accuracy": 0.18055555555555555,
+            "coverage": 0.19444444444444445,
+            "observations": 42,
+            "work": 4338,
+            "accepted_wrong": 1
+          },
+          "0.12": {
+            "n": 72,
+            "accuracy": 0.1388888888888889,
+            "coverage": 0.1527777777777778,
+            "observations": 42,
+            "work": 4338,
+            "accepted_wrong": 1
+          }
+        }
+      }
+    },
+    "h7": {
+      "delta": 0.5277777777777778,
+      "observation_reduction": 0.024691358024691357,
+      "stress_abstention": 0.7222222222222222,
+      "pass_gate": false
+    },
+    "seed_accuracy_deltas": {
+      "700": 0.6666666666666666,
+      "701": 0.38888888888888884,
+      "702": 0.5555555555555556,
+      "703": 0.6111111111111112,
+      "704": 0.5555555555555556,
+      "705": 0.3888888888888889
+    }
+  }
+}

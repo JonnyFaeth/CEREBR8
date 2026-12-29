@@ -1,0 +1,498 @@
+{
+  "protocol": "RRA-006",
+  "seeds": [
+    600,
+    601,
+    602,
+    603,
+    604,
+    605
+  ],
+  "python": "3.12.16",
+  "summary": {
+    "budgets": {
+      "40000": {
+        "size": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 1,
+            "coverage": 1,
+            "false_accept": 0,
+            "mean_work": 5887.75,
+            "total_work": 282612,
+            "promoted": 0
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.3888888888888889,
+            "coverage": 0.5833333333333334,
+            "false_accept": 0.19444444444444445,
+            "mean_work": 21121.86111111111,
+            "total_work": 1520774,
+            "promoted": 0
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0.5,
+            "coverage": 0.5,
+            "false_accept": 0,
+            "mean_work": 27185.5,
+            "total_work": 652452,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.6111111111111112,
+            "coverage": 0.7083333333333334,
+            "false_accept": 0.09722222222222222,
+            "mean_work": 17054.430555555555,
+            "total_work": 2455838,
+            "promoted": 0
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.3541666666666667,
+              "coverage": 0.5,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 23873.604166666668,
+              "total_work": 1145933,
+              "promoted": 0
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.4583333333333333,
+              "coverage": 0.75,
+              "false_accept": 0.2916666666666667,
+              "mean_work": 15618.375,
+              "total_work": 374841,
+              "promoted": 0
+            }
+          }
+        },
+        "scratch": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 0.9791666666666666,
+            "coverage": 0.9791666666666666,
+            "false_accept": 0,
+            "mean_work": 4882.145833333333,
+            "total_work": 234343,
+            "promoted": 0
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.375,
+            "coverage": 0.5416666666666666,
+            "false_accept": 0.16666666666666666,
+            "mean_work": 19304.25,
+            "total_work": 1389906,
+            "promoted": 0
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0.5,
+            "coverage": 0.5,
+            "false_accept": 0,
+            "mean_work": 21638.583333333332,
+            "total_work": 519326,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.5972222222222222,
+            "coverage": 0.6805555555555556,
+            "false_accept": 0.08333333333333333,
+            "mean_work": 14885.9375,
+            "total_work": 2143575,
+            "promoted": 0
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.3333333333333333,
+              "coverage": 0.4791666666666667,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 21807.583333333332,
+              "total_work": 1046764,
+              "promoted": 0
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.4583333333333333,
+              "coverage": 0.6666666666666666,
+              "false_accept": 0.20833333333333334,
+              "mean_work": 14297.583333333334,
+              "total_work": 343142,
+              "promoted": 0
+            }
+          }
+        },
+        "frozen": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 0.9791666666666666,
+            "coverage": 0.9791666666666666,
+            "false_accept": 0,
+            "mean_work": 4005.125,
+            "total_work": 192246,
+            "promoted": 12
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.3888888888888889,
+            "coverage": 0.5555555555555556,
+            "false_accept": 0.16666666666666666,
+            "mean_work": 23215.51388888889,
+            "total_work": 1671517,
+            "promoted": 0
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0.5,
+            "coverage": 0.5,
+            "false_accept": 0,
+            "mean_work": 29892.833333333332,
+            "total_work": 717428,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.6041666666666666,
+            "coverage": 0.6875,
+            "false_accept": 0.08333333333333333,
+            "mean_work": 17924.9375,
+            "total_work": 2581191,
+            "promoted": 12
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.3333333333333333,
+              "coverage": 0.4791666666666667,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 25982.916666666668,
+              "total_work": 1247180,
+              "promoted": 0
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.5,
+              "coverage": 0.7083333333333334,
+              "false_accept": 0.20833333333333334,
+              "mean_work": 17680.708333333332,
+              "total_work": 424337,
+              "promoted": 0
+            }
+          }
+        },
+        "recursive": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 0.9791666666666666,
+            "coverage": 0.9791666666666666,
+            "false_accept": 0,
+            "mean_work": 4005.125,
+            "total_work": 192246,
+            "promoted": 12
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.375,
+            "coverage": 0.5416666666666666,
+            "false_accept": 0.16666666666666666,
+            "mean_work": 23466.583333333332,
+            "total_work": 1689594,
+            "promoted": 12
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0,
+            "coverage": 0,
+            "false_accept": 0,
+            "mean_work": 39826.333333333336,
+            "total_work": 955832,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.5138888888888888,
+            "coverage": 0.5972222222222222,
+            "false_accept": 0.08333333333333333,
+            "mean_work": 19706.055555555555,
+            "total_work": 2837672,
+            "promoted": 24
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.3125,
+              "coverage": 0.4583333333333333,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 28166.104166666668,
+              "total_work": 1351973,
+              "promoted": 11
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.5,
+              "coverage": 0.7083333333333334,
+              "false_accept": 0.20833333333333334,
+              "mean_work": 14067.541666666666,
+              "total_work": 337621,
+              "promoted": 1
+            }
+          }
+        }
+      },
+      "160000": {
+        "size": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 1,
+            "coverage": 1,
+            "false_accept": 0,
+            "mean_work": 5887.75,
+            "total_work": 282612,
+            "promoted": 0
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.4583333333333333,
+            "coverage": 0.6527777777777778,
+            "false_accept": 0.19444444444444445,
+            "mean_work": 67171.15277777778,
+            "total_work": 4836323,
+            "promoted": 0
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0.5,
+            "coverage": 0.5,
+            "false_accept": 0,
+            "mean_work": 87164,
+            "total_work": 2091936,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.6458333333333334,
+            "coverage": 0.7430555555555556,
+            "false_accept": 0.09722222222222222,
+            "mean_work": 50075.493055555555,
+            "total_work": 7210871,
+            "promoted": 0
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.3541666666666667,
+              "coverage": 0.5,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 83841.41666666667,
+              "total_work": 4024388,
+              "promoted": 0
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.6666666666666666,
+              "coverage": 0.9583333333333334,
+              "false_accept": 0.2916666666666667,
+              "mean_work": 33830.625,
+              "total_work": 811935,
+              "promoted": 0
+            }
+          }
+        },
+        "scratch": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 1,
+            "coverage": 1,
+            "false_accept": 0,
+            "mean_work": 5103.583333333333,
+            "total_work": 244972,
+            "promoted": 0
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.5555555555555556,
+            "coverage": 0.75,
+            "false_accept": 0.19444444444444445,
+            "mean_work": 57189.59722222222,
+            "total_work": 4117651,
+            "promoted": 0
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0.5,
+            "coverage": 0.5,
+            "false_accept": 0,
+            "mean_work": 81617.45833333333,
+            "total_work": 1958819,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.6944444444444444,
+            "coverage": 0.7916666666666666,
+            "false_accept": 0.09722222222222222,
+            "mean_work": 43898.90277777778,
+            "total_work": 6321442,
+            "promoted": 0
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.5625,
+              "coverage": 0.7083333333333334,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 66141.85416666667,
+              "total_work": 3174809,
+              "promoted": 0
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.5416666666666666,
+              "coverage": 0.8333333333333334,
+              "false_accept": 0.2916666666666667,
+              "mean_work": 39285.083333333336,
+              "total_work": 942842,
+              "promoted": 0
+            }
+          }
+        },
+        "frozen": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 0.9791666666666666,
+            "coverage": 1,
+            "false_accept": 0.020833333333333332,
+            "mean_work": 5250.25,
+            "total_work": 252012,
+            "promoted": 12
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.4027777777777778,
+            "coverage": 0.5972222222222222,
+            "false_accept": 0.19444444444444445,
+            "mean_work": 74944.34722222222,
+            "total_work": 5395993,
+            "promoted": 0
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0.5,
+            "coverage": 0.5,
+            "false_accept": 0,
+            "mean_work": 92283.5,
+            "total_work": 2214804,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.6111111111111112,
+            "coverage": 0.7152777777777778,
+            "false_accept": 0.10416666666666667,
+            "mean_work": 54602.84027777778,
+            "total_work": 7862809,
+            "promoted": 12
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.3541666666666667,
+              "coverage": 0.5,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 88053.83333333333,
+              "total_work": 4226584,
+              "promoted": 0
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.5,
+              "coverage": 0.7916666666666666,
+              "false_accept": 0.2916666666666667,
+              "mean_work": 48725.375,
+              "total_work": 1169409,
+              "promoted": 0
+            }
+          }
+        },
+        "recursive": {
+          "calibration": {
+            "n": 48,
+            "accuracy": 0.9791666666666666,
+            "coverage": 1,
+            "false_accept": 0.020833333333333332,
+            "mean_work": 5250.25,
+            "total_work": 252012,
+            "promoted": 12
+          },
+          "novel": {
+            "n": 72,
+            "accuracy": 0.3888888888888889,
+            "coverage": 0.5833333333333334,
+            "false_accept": 0.19444444444444445,
+            "mean_work": 76787.41666666667,
+            "total_work": 5528694,
+            "promoted": 10
+          },
+          "control": {
+            "n": 24,
+            "accuracy": 0.5,
+            "coverage": 0.5,
+            "false_accept": 0,
+            "mean_work": 106595,
+            "total_work": 2558280,
+            "promoted": 0
+          },
+          "all": {
+            "n": 144,
+            "accuracy": 0.6041666666666666,
+            "coverage": 0.7083333333333334,
+            "false_accept": 0.10416666666666667,
+            "mean_work": 57909.625,
+            "total_work": 8338986,
+            "promoted": 22
+          },
+          "strata": {
+            "0": {
+              "n": 48,
+              "accuracy": 0.3333333333333333,
+              "coverage": 0.4791666666666667,
+              "false_accept": 0.14583333333333334,
+              "mean_work": 90625.60416666667,
+              "total_work": 4350029,
+              "promoted": 9
+            },
+            "1": {
+              "n": 24,
+              "accuracy": 0.5,
+              "coverage": 0.7916666666666666,
+              "false_accept": 0.2916666666666667,
+              "mean_work": 49111.041666666664,
+              "total_work": 1178665,
+              "promoted": 1
+            }
+          }
+        }
+      }
+    },
+    "h6": {
+      "delta": -0.013888888888888895,
+      "work_delta": 476177,
+      "false_accept_delta": 0,
+      "pass_gate": false
+    },
+    "seed_deltas": {
+      "600": 0.0,
+      "601": 0.0,
+      "602": 0.0,
+      "603": 0.0,
+      "604": 0.0,
+      "605": -0.08333333333333337
+    }
+  }
+}

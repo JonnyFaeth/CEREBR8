@@ -113,3 +113,30 @@ end-goal alignment, deterministic repeatability checks, limitations and
 proposed next hypotheses. The 4,080 policy-world records are synthetic and
 not independent validation. The project does not claim access to hidden
 reality, altered consciousness, solved complexity classes or clinical benefit.
+
+### RRA v0.6–v0.8 — stronger transfer and continuous noisy discovery
+
+Frozen [research program](docs/rra/RESEARCH_PROGRAM_006_008.md), code,
+all results and [research decisions](docs/rra/RESEARCH_DECISION_006_008.md)
+are public. All three primary gates were missed; sampled active acquisition
+substantially improved verified success under the common gate, but
+recursion was not superior to the benchmarks.
+
+- [v0.6](docs/rra/RESULTS_006.md): scratch beam 55.56% vs recursive 38.89%
+  on novel tasks at the high budget.
+- [v0.7](docs/rra/RESULTS_007.md): sampled active 73.15% vs random 20.37%
+  on simulated continuous in-library systems, with a stress rejection shortfall.
+- [v0.8](docs/rra/RESULTS_008.md): fixed sampled outperformed adaptive on
+  heldout verified accuracy and penalized cost.
+- 7,056 new records, deterministic second local run; no independent replication.
+
+```sh
+python -m cerebr8.cli rra6 --output experiments/rra/my_rra006_run
+python -m cerebr8.cli rra7 --output experiments/rra/my_rra007_run
+python -m cerebr8.cli rra8 --output experiments/rra/my_rra008_run
+python scripts/reproduce_rra678.py
+python -m unittest discover -s tests -v
+```
+
+All use Python standard library only. RRA-008 reference CSV is stored
+losslessly as gzip; replication creates ordinary CSV.

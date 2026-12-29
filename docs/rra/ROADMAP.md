@@ -32,3 +32,12 @@ reference capabilities; do not promote the adaptive strategy as superior.
 The proposed v0.6–v0.8 milestones in the decision record require new frozen
 protocols, stronger comparators, and external replication; no human study
 or neural intervention has been performed.
+
+## Update after RRA-006 through RRA-008
+All three gates missed; see [prospective specification](RESEARCH_PROGRAM_006_008.md)
+and [research decision](RESEARCH_DECISION_006_008.md). Adaptation does not
+currently outperform the scratch/fixed references. Active discovery is
+promising under the shared gate; verification independence, uncertainty and
+safe abstention need further work. Prioritize proposed 009–011 in that
+decision record before neural or human-workflow bridges. Strong external
+comparators and replication remain required.
