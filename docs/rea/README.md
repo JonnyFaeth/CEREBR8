@@ -1,0 +1,25 @@
+# Recursive Epistemic Adapter (REA)
+
+**Experimental branch, 2026-12-29.** CEREBR8 project lead Jonathan Faeth; AI-assisted internal work. The original Recursive Reality Adapter (RRA) series 001–029 stays intact on main (see [previous decision](../rra/RESEARCH_DECISION_027_029.md)). REA is a complementary, explicitly bounded investigation of discovering useful representations, testing competing hypotheses, recognizing unsupported predictions, and revising beliefs. It does not imply subjective consciousness, hidden information, P=NP, or neuroscience/clinical efficacy.
+
+## Why change direction?
+
+027's scout hard router lost to the strong always-memory control; 028 improved support geometry without a qualifying prediction gain and admitted a catastrophic error; 029's evidence-decay memory failed recurrence and contamination gates. We will test separate, inspectable mechanisms before connecting an autonomous loop. The long-term objective is verified artificial and eventually human cognitive extension, not a claim that better representation reveals information absent from observations.
+
+| Stage | Question | Status at protocol freeze |
+|---|---|---|
+| 030 | Can a learned change of coordinates reduce counted work without losing predictive ability? | [Frozen protocol](PROTOCOL_030.md) |
+| 031 | Does actively distinguishing hypotheses reduce label requirements, and does it know when to abstain? | [Frozen protocol](PROTOCOL_031.md) |
+| 032 | Independent benchmark designs, hidden test seeds and external reproduction | Proposed, not run |
+| 033 | Transfer across independently designed domains | Proposed, conditional on 032 |
+| 034 | Human-assisted learning/problem-solving evaluation | Future, separate human research design |
+
+The earlier suggestion to run graded resource allocation as 030 is deferred, not retrospectively relabeled a completed test. The REA pivot is documented here; previous RRA protocols and negative results remain unchanged.
+
+## Existing research, boundaries and comparator choice
+
+- Ellis et al., DreamCoder (PLDI 2021), https://doi.org/10.1145/3453483.3454080 — library acquisition for inductive program synthesis. REA-030 learns a much more constrained projection; no comparison to an implemented DreamCoder or novelty claim.
+- Lieder & Griffiths, Resource-rational analysis, https://doi.org/10.1017/S0140525X1900061X — motivates resource-sensitive cognition; does not establish biological correspondence.
+- Tong & Koller, Active Learning for Structure in Bayesian Networks (IJCAI 2001), https://ijcai.org/proceedings/2001/118 — motivates informative interventions. REA-031 is finite deterministic version-space learning, not their algorithm or a causal graph benchmark. For a uniform noiseless finite hypothesis set, balancing the two possible outcomes maximizes binary predictive entropy; it is classical active learning, not a new discovery.
+
+Publication here means versioned GitHub research artifacts, not peer-reviewed scientific publication. No humans or personal data, external API keys, or lab intervention are involved. All synthetic generators, seeds, and test truth become public; separation is programmatic, not independently blinded. No test-run outcomes were inspected before this source/protocol checkpoint. Prospective internal exploration, not formal external preregistration.

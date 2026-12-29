@@ -292,3 +292,7 @@ All joint gates failed. Routing discriminated related vs unrelated tasks but
 lost to fixed memory after charged scouts; better covariate coverage did not
 qualify prediction or verification; global decay improved recurrence only
 modestly and retained tainted priors. No trusted CORE promotion.
+
+## Recursive Epistemic Adapter (REA) — experimental research branch
+
+[Design, frozen protocols, and boundaries](docs/rea/README.md): an exploratory complement to the Recursive Reality Adapter. REA starts with separately measured representation discovery and observable hypothesis-discriminating experiments. Historical RRA findings, including negative outcomes, are retained. REA does not establish consciousness, access to hidden reality, P=NP, or human/clinical efficacy.
