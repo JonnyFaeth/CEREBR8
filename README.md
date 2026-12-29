@@ -1,0 +1,61 @@
+# CEREBR8 — Open Neuroscience Research Orchestrator (v0.1)
+
+> **Working title / unincorporated project.** Name clearance needed: another UK nonprofit publicly uses CEREBR8 (https://www.cerebr8.com/). This repository is an independent proposed initiative, not that organization.
+
+**Mission:** Unify verifiable neuroscience datasets, models, and reproducible computational benchmarks to accelerate research in brain mapping, neural modeling, and computational efficiency. Human enhancement and persistent cognitive augmentation are long-term research aspirations, **not demonstrated capabilities**.
+
+## The three engines + CORE
+
+1. **MAP** — a versioned source catalog, data/model/claim provenance, reusable mappings across NWB/BIDS/openMINDS, species and brain-region ontologies.
+2. **MODEL** — reproducible simulations, hypotheses, benchmark data and model-to-observation comparisons; never imply a synthetic network is a biological brain.
+3. **OPTIMIZE** — compare time, memory, verified accuracy, and (when meters are available) measured energy per equivalent task.
+4. **CORE** — orchestrate evidence discovery, source validation, hypothesis proposal, reproduction, independent verification and human review.
+
+## Try it with Python 3.10+ (no dependencies)
+
+```sh
+python -m cerebr8.cli sources
+python -m cerebr8.cli model --neurons 64 --steps 200
+python -m cerebr8.cli benchmark --neurons 100 --steps 350
+python -m cerebr8.cli palace-demo
+python -m unittest discover -s tests -v
+```
+
+**Optional network operation** (connects to DANDI's public API; no private records):
+
+```sh
+python -m cerebr8.cli dandi-sync --limit 10
+```
+
+Network operation stores *metadata only*, not datasets or personal neurodata. No automatic crawling, experiments on people, invasive applications, or clinical predictions are included.
+
+## Why this first release matters
+
+- A curated seed catalog of authoritative data standards, archives, simulation software and research indexes.
+- A real (though deliberately elementary) deterministic leaky integrate-and-fire neural-network simulator.
+- A dense vs. sparse simulation benchmark with **identical network and stimuli**, validating equivalent outputs. Elapsed time and process memory are measured; **power is NOT measured**, and speed does not prove energy savings.
+- A toy software-only spatial memory palace illustrating retrievable external memory, **not a brain upload, implant, or memory engram**.
+- Governance and evidence gates needed before multi-agent scientific discovery can be trustworthy.
+
+## Source selection and license policy
+
+All external references are linked, not copied. Every upstream code repository and dataset requires checking the **specific release's license, citation requirements, and human-data access terms** before import, redistribution or model training. 'Public' and 'free to view' are not automatically 'openly redistributable'. The seed catalog uses `license_status: review_required` intentionally.
+
+## Suggested next milestone
+
+Select one **small legally reusable published connectome edge list** (e.g., an excerpt of FlyWire). Record exact snapshot/version and citation. Compare a clearly stated graph statistic against a randomized null model. Use NEST or Brian2 for a separate, validated neural simulation. Keep morphology, synaptic graph, activity, and cognition claims distinct.
+
+## Repository layout
+
+- `cerebr8/registry.py` — source catalog and provenance
+- `cerebr8/simulator.py` — deterministic reference neural simulator
+- `cerebr8/benchmark.py` — equivalent-task correctness and performance
+- `cerebr8/palace.py` — external spatial memory demo
+- `cerebr8/dandi.py` — optional public DANDI metadata connector
+- `data/sources.json` — reviewed starter source map
+- `docs/` — design, roadmap, governance, and measurement rules
+- `tests/` — reproducibility and correctness checks
+
+## Development
+
+Issues and pull requests welcome once published. The code is MIT-licensed (see LICENSE). External resources retain their own licenses. Any human research requires independent ethics review and proper consent; do not upload patient data or identifiable brain measurements into public issues or this repo.
