@@ -145,3 +145,18 @@ bridge would test user-controlled memory and learning against conventional
 tools in separately consented research. None of these tasks measures
 a brain, a person's learning, or AI phenomenology. Repeat non-timing
 records locally; document all negative outcomes. No self-modifying code.
+
+### Implementation clarifications (before evaluation)
+RRA-006 uses a global top-16 beam over evaluated candidates rather than
+separate depth layers. Candidates are generated lazily and duplicate attempts
+are charged; size-prioritized ordering is the size baseline. Program tree
+construction, sorting and Python overhead are not captured by work units
+and are reflected imperfectly in elapsed time. Calibration roots are
+promoted on the validation gate only; no control truth is supplied.
+RRA-007 charges validation leverage calculations as scores and each
+sparse refit rank-one update at full dimension; validation labels not yet
+queried are inaccessible. RRA-008 freezes calibration estimates at the
+boundary and discards late calibration updates for the frozen policy;
+the adaptive policy receives them when due. Selection counts pending
+actions when identifying untried actions, then uses delivered counts for
+the confidence bound. No pending outcomes are used as observed losses.

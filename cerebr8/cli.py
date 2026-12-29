@@ -10,6 +10,9 @@ from .rra_benchmark2 import experiment2
 from .rra_abstraction import experiment3
 from .rra_active import experiment4
 from .rra_meta import experiment5
+from .rra_transfer import experiment6
+from .rra_continuous import experiment7
+from .rra_delayed import experiment8
 
 def main():
     p=argparse.ArgumentParser(prog='cerebr8',description='CEREBR8 open research starter')
@@ -35,6 +38,9 @@ def main():
     rra4.add_argument('--output',default='experiments/rra/rra004_run')
     rra5=sub.add_parser('rra5')
     rra5.add_argument('--output',default='experiments/rra/rra005_run')
+    for k in (6,7,8):
+        parser=sub.add_parser(f"rra{k}")
+        parser.add_argument("--output",default=f"experiments/rra/rra00{k}_run")
     args=p.parse_args()
     if args.command=='sources':
         values=sources();validate_sources(values)
@@ -51,6 +57,9 @@ def main():
     elif args.command=='rra3': result=experiment3(args.output)
     elif args.command=='rra4': result=experiment4(args.output)
     elif args.command=='rra5': result=experiment5(args.output)
+    elif args.command=='rra6': result=experiment6(args.output)
+    elif args.command=='rra7': result=experiment7(args.output)
+    elif args.command=='rra8': result=experiment8(args.output)
     else:
         result={'saved_public_metadata_records':sync_to(args.output,args.limit),'path':args.output}
     print(json.dumps(result,indent=2))
