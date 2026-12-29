@@ -1,0 +1,465 @@
+{
+  "protocol": "RRA-003",
+  "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305
+  ],
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "status": "synthetic; not independently validated",
+  "summary": {
+    "phases": {
+      "foundation": {
+        "plain": {
+          "worlds": 48,
+          "accuracy": 1,
+          "accept": 48,
+          "mean_ops": 31983,
+          "mean_attempts": 1143.25,
+          "mean_ms": 6.606510979177453,
+          "macro_generated": 0
+        },
+        "archive": {
+          "worlds": 48,
+          "accuracy": 1,
+          "accept": 48,
+          "mean_ops": 31983,
+          "mean_attempts": 1143.25,
+          "mean_ms": 6.606510979177453,
+          "macro_generated": 0
+        },
+        "frozen": {
+          "worlds": 48,
+          "accuracy": 1,
+          "accept": 48,
+          "mean_ops": 31983,
+          "mean_attempts": 1143.25,
+          "mean_ms": 6.606510979177453,
+          "macro_generated": 0
+        },
+        "recursive": {
+          "worlds": 48,
+          "accuracy": 1,
+          "accept": 48,
+          "mean_ops": 31983,
+          "mean_attempts": 1143.25,
+          "mean_ms": 6.606510979177453,
+          "macro_generated": 0
+        }
+      },
+      "first": {
+        "plain": {
+          "worlds": 48,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 29.195572604152176,
+          "macro_generated": 0
+        },
+        "archive": {
+          "worlds": 48,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 29.78293710413027,
+          "macro_generated": 0
+        },
+        "frozen": {
+          "worlds": 48,
+          "accuracy": 0.75,
+          "accept": 36,
+          "mean_ops": 32370.916666666668,
+          "mean_attempts": 689.0416666666666,
+          "mean_ms": 14.79061860419506,
+          "macro_generated": 36
+        },
+        "recursive": {
+          "worlds": 48,
+          "accuracy": 0.75,
+          "accept": 36,
+          "mean_ops": 32370.916666666668,
+          "mean_attempts": 689.0416666666666,
+          "mean_ms": 15.90152052080877,
+          "macro_generated": 36
+        }
+      },
+      "repeat": {
+        "plain": {
+          "worlds": 48,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 29.051879937526337,
+          "macro_generated": 0
+        },
+        "archive": {
+          "worlds": 48,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 29.723482583364103,
+          "macro_generated": 0
+        },
+        "frozen": {
+          "worlds": 48,
+          "accuracy": 0.75,
+          "accept": 36,
+          "mean_ops": 28030.333333333332,
+          "mean_attempts": 603.7708333333334,
+          "mean_ms": 14.060954208379902,
+          "macro_generated": 0
+        },
+        "recursive": {
+          "worlds": 48,
+          "accuracy": 0.75,
+          "accept": 36,
+          "mean_ops": 25222.166666666668,
+          "mean_attempts": 603.7708333333334,
+          "mean_ms": 16.547422875002365,
+          "macro_generated": 0
+        }
+      },
+      "second": {
+        "plain": {
+          "worlds": 24,
+          "accuracy": 0.25,
+          "accept": 6,
+          "mean_ops": 56581,
+          "mean_attempts": 2021.75,
+          "mean_ms": 21.75926787500278,
+          "macro_generated": 0
+        },
+        "archive": {
+          "worlds": 24,
+          "accuracy": 0.25,
+          "accept": 6,
+          "mean_ops": 56595,
+          "mean_attempts": 2022.25,
+          "mean_ms": 21.815641666648844,
+          "macro_generated": 0
+        },
+        "frozen": {
+          "worlds": 24,
+          "accuracy": 0.5,
+          "accept": 12,
+          "mean_ops": 62024.666666666664,
+          "mean_attempts": 1337.6666666666667,
+          "mean_ms": 30.080538333322693,
+          "macro_generated": 12
+        },
+        "recursive": {
+          "worlds": 24,
+          "accuracy": 0.5,
+          "accept": 12,
+          "mean_ops": 46898.833333333336,
+          "mean_attempts": 1276.5,
+          "mean_ms": 29.917801583337678,
+          "macro_generated": 12
+        }
+      },
+      "noise": {
+        "plain": {
+          "worlds": 24,
+          "accuracy": 0.041666666666666664,
+          "accept": 3,
+          "mean_ops": 61024.833333333336,
+          "mean_attempts": 2180.4583333333335,
+          "mean_ms": 150.8507877084071,
+          "macro_generated": 0
+        },
+        "archive": {
+          "worlds": 24,
+          "accuracy": 0.041666666666666664,
+          "accept": 3,
+          "mean_ops": 61043.5,
+          "mean_attempts": 2180.9583333333335,
+          "mean_ms": 137.02873124994616,
+          "macro_generated": 0
+        },
+        "frozen": {
+          "worlds": 24,
+          "accuracy": 0.6666666666666666,
+          "accept": 18,
+          "mean_ops": 27226.5,
+          "mean_attempts": 604.375,
+          "mean_ms": 47.98560304171436,
+          "macro_generated": 0
+        },
+        "recursive": {
+          "worlds": 24,
+          "accuracy": 0.6666666666666666,
+          "accept": 18,
+          "mean_ops": 22183,
+          "mean_attempts": 604.375,
+          "mean_ms": 47.86250824999646,
+          "macro_generated": 0
+        }
+      },
+      "random": {
+        "plain": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 30.861162375060758,
+          "macro_generated": 0
+        },
+        "archive": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 26.282139541668432,
+          "macro_generated": 0
+        },
+        "frozen": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 110786.66666666667,
+          "mean_attempts": 2400,
+          "mean_ms": 56.40223800003241,
+          "macro_generated": 0
+        },
+        "recursive": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 85568,
+          "mean_attempts": 2400,
+          "mean_ms": 55.25169104170876,
+          "macro_generated": 0
+        }
+      },
+      "ood": {
+        "plain": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 28.261159041638468,
+          "macro_generated": 0
+        },
+        "archive": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 67172,
+          "mean_attempts": 2400,
+          "mean_ms": 28.38304541675522,
+          "macro_generated": 0
+        },
+        "frozen": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 110786.66666666667,
+          "mean_attempts": 2400,
+          "mean_ms": 56.39580766669875,
+          "macro_generated": 0
+        },
+        "recursive": {
+          "worlds": 24,
+          "accuracy": 0,
+          "accept": 0,
+          "mean_ops": 85568,
+          "mean_attempts": 2400,
+          "mean_ms": 58.11946854165247,
+          "macro_generated": 0
+        }
+      }
+    },
+    "h3": {
+      "accuracy": 0.75,
+      "gain": 0.75,
+      "pass_gate": false
+    }
+  },
+  "macro_inventories": [
+    {
+      "seed": 300,
+      "foundation": [
+        "sub(square(x),div3(x))",
+        "add(square(x),x)",
+        "add(mod7(x),popcount(x))",
+        "mul(mod5(x),x)"
+      ],
+      "final": {
+        "plain": [],
+        "archive": [],
+        "frozen": [
+          "sub(square(x),div3(x))",
+          "add(square(x),x)",
+          "add(mod7(x),popcount(x))",
+          "mul(mod5(x),x)"
+        ],
+        "recursive": [
+          "sub(square(x),div3(x))",
+          "add(square(x),x)",
+          "add(mod7(x),popcount(x))",
+          "mul(mod5(x),x)",
+          "square(add(div3(x),square(div3(x))))",
+          "sub(square(mod7(x)),div3(mod7(x)))",
+          "add(div3(x),square(div3(x)))",
+          "mul(div3(x),mod5(div3(x)))"
+        ]
+      }
+    },
+    {
+      "seed": 301,
+      "foundation": [
+        "add(square(x),x)",
+        "sub(square(x),div3(x))",
+        "mul(mod5(x),x)",
+        "add(mod7(x),popcount(x))"
+      ],
+      "final": {
+        "plain": [],
+        "archive": [],
+        "frozen": [
+          "add(square(x),x)",
+          "sub(square(x),div3(x))",
+          "mul(mod5(x),x)",
+          "add(mod7(x),popcount(x))"
+        ],
+        "recursive": [
+          "add(square(x),x)",
+          "sub(square(x),div3(x))",
+          "mul(mod5(x),x)",
+          "add(mod7(x),popcount(x))",
+          "add(mul(mod5(x),x),square(mul(mod5(x),x)))",
+          "sub(square(mod7(x)),div3(mod7(x)))",
+          "add(mod7(square(x)),popcount(square(x)))",
+          "add(div3(x),square(div3(x)))"
+        ]
+      }
+    },
+    {
+      "seed": 302,
+      "foundation": [
+        "add(square(x),x)",
+        "mul(mod5(x),x)",
+        "sub(square(x),div3(x))",
+        "add(mod7(x),popcount(x))"
+      ],
+      "final": {
+        "plain": [],
+        "archive": [],
+        "frozen": [
+          "add(square(x),x)",
+          "mul(mod5(x),x)",
+          "sub(square(x),div3(x))",
+          "add(mod7(x),popcount(x))"
+        ],
+        "recursive": [
+          "add(square(x),x)",
+          "mul(mod5(x),x)",
+          "sub(square(x),div3(x))",
+          "add(mod7(x),popcount(x))",
+          "add(mod7(square(x)),popcount(square(x)))",
+          "add(mul(mod5(x),x),square(mul(mod5(x),x)))",
+          "mul(div3(x),mod5(div3(x)))",
+          "sub(square(mod7(x)),div3(mod7(x)))"
+        ]
+      }
+    },
+    {
+      "seed": 303,
+      "foundation": [
+        "sub(square(x),div3(x))",
+        "add(mod7(x),popcount(x))",
+        "mul(mod5(x),x)",
+        "add(square(x),x)"
+      ],
+      "final": {
+        "plain": [],
+        "archive": [],
+        "frozen": [
+          "sub(square(x),div3(x))",
+          "add(mod7(x),popcount(x))",
+          "mul(mod5(x),x)",
+          "add(square(x),x)"
+        ],
+        "recursive": [
+          "sub(square(x),div3(x))",
+          "add(mod7(x),popcount(x))",
+          "mul(mod5(x),x)",
+          "add(square(x),x)",
+          "square(add(div3(x),square(div3(x))))",
+          "mul(div3(x),mod5(div3(x)))",
+          "add(mul(mod5(x),x),square(mul(mod5(x),x)))",
+          "add(mod7(square(x)),popcount(square(x)))"
+        ]
+      }
+    },
+    {
+      "seed": 304,
+      "foundation": [
+        "add(square(x),x)",
+        "sub(square(x),div3(x))",
+        "mul(mod5(x),x)",
+        "add(mod7(x),popcount(x))"
+      ],
+      "final": {
+        "plain": [],
+        "archive": [],
+        "frozen": [
+          "add(square(x),x)",
+          "sub(square(x),div3(x))",
+          "mul(mod5(x),x)",
+          "add(mod7(x),popcount(x))"
+        ],
+        "recursive": [
+          "add(square(x),x)",
+          "sub(square(x),div3(x))",
+          "mul(mod5(x),x)",
+          "add(mod7(x),popcount(x))",
+          "add(mul(mod5(x),x),square(mul(mod5(x),x)))",
+          "mul(div3(x),mod5(div3(x)))",
+          "add(div3(x),square(div3(x)))",
+          "square(add(div3(x),square(div3(x))))"
+        ]
+      }
+    },
+    {
+      "seed": 305,
+      "foundation": [
+        "mul(mod5(x),x)",
+        "sub(square(x),div3(x))",
+        "add(square(x),x)",
+        "add(mod7(x),popcount(x))"
+      ],
+      "final": {
+        "plain": [],
+        "archive": [],
+        "frozen": [
+          "mul(mod5(x),x)",
+          "sub(square(x),div3(x))",
+          "add(square(x),x)",
+          "add(mod7(x),popcount(x))"
+        ],
+        "recursive": [
+          "mul(mod5(x),x)",
+          "sub(square(x),div3(x))",
+          "add(square(x),x)",
+          "add(mod7(x),popcount(x))",
+          "add(mul(mod5(x),x),square(mul(mod5(x),x)))",
+          "square(add(div3(x),square(div3(x))))",
+          "add(div3(x),square(div3(x)))",
+          "sub(square(mod7(x)),div3(mod7(x)))"
+        ]
+      }
+    }
+  ]
+}
