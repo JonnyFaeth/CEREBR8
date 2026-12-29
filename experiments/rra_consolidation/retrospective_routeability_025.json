@@ -1,0 +1,265 @@
+{
+  "status": "retrospective double-model diagnostic; no new fitting, no equal-budget router, no causal claims",
+  "resource_note": "Both full 025 searches already exist (nominal combined budgets 252 labels/128 fits per target at fixed horizon, possible shared observations not reconciled). Oracle uses hidden evaluator truth and is unattainable. Observed score choices use separately acquired selection/gate observations, so diagnostic and not identical acquisition sets.",
+  "data_sha256": "895c454d7bfdb2aa7722e37c7cade05baf21a161b7e0fd0d0866c03e39c2bf6c",
+  "groups": {
+    "all": {
+      "n": 256,
+      "actual_memory_better": 116,
+      "ties": 0,
+      "policies": {
+        "empty": {
+          "mean_nrmse": 0.9373724125491123,
+          "memory_choices": 0,
+          "regret_vs_unattainable_oracle": 0.17838553979365998,
+          "agreements_with_oracle": 140
+        },
+        "memory": {
+          "mean_nrmse": 0.8847378772997266,
+          "memory_choices": 256,
+          "regret_vs_unattainable_oracle": 0.12575100454427432,
+          "agreements_with_oracle": 116
+        },
+        "oracle": {
+          "mean_nrmse": 0.7589868727554523,
+          "memory_choices": 116,
+          "regret_vs_unattainable_oracle": 0.0,
+          "agreements_with_oracle": 256
+        },
+        "selection": {
+          "mean_nrmse": 0.7918058065479358,
+          "memory_choices": 91,
+          "regret_vs_unattainable_oracle": 0.03281893379248347,
+          "agreements_with_oracle": 199
+        },
+        "challenge": {
+          "mean_nrmse": 0.7881721070315245,
+          "memory_choices": 136,
+          "regret_vs_unattainable_oracle": 0.029185234276072156,
+          "agreements_with_oracle": 194
+        },
+        "gate": {
+          "mean_nrmse": 0.7770562146792646,
+          "memory_choices": 128,
+          "regret_vs_unattainable_oracle": 0.018069341923812227,
+          "agreements_with_oracle": 210
+        }
+      }
+    },
+    "related": {
+      "n": 128,
+      "actual_memory_better": 76,
+      "ties": 0,
+      "policies": {
+        "empty": {
+          "mean_nrmse": 0.7903916605343699,
+          "memory_choices": 0,
+          "regret_vs_unattainable_oracle": 0.30108983988781646,
+          "agreements_with_oracle": 52
+        },
+        "memory": {
+          "mean_nrmse": 0.5740183770445352,
+          "memory_choices": 128,
+          "regret_vs_unattainable_oracle": 0.08471655639798176,
+          "agreements_with_oracle": 76
+        },
+        "oracle": {
+          "mean_nrmse": 0.4893018206465534,
+          "memory_choices": 76,
+          "regret_vs_unattainable_oracle": 0.0,
+          "agreements_with_oracle": 128
+        },
+        "selection": {
+          "mean_nrmse": 0.5197961856577769,
+          "memory_choices": 70,
+          "regret_vs_unattainable_oracle": 0.030494365011223382,
+          "agreements_with_oracle": 106
+        },
+        "challenge": {
+          "mean_nrmse": 0.5113386368225737,
+          "memory_choices": 81,
+          "regret_vs_unattainable_oracle": 0.0220368161760203,
+          "agreements_with_oracle": 105
+        },
+        "gate": {
+          "mean_nrmse": 0.5016086702089331,
+          "memory_choices": 76,
+          "regret_vs_unattainable_oracle": 0.012306849562379672,
+          "agreements_with_oracle": 114
+        }
+      }
+    },
+    "rational_stress": {
+      "n": 64,
+      "actual_memory_better": 28,
+      "ties": 0,
+      "policies": {
+        "empty": {
+          "mean_nrmse": 1.107372591175466,
+          "memory_choices": 0,
+          "regret_vs_unattainable_oracle": 0.08723500887078825,
+          "agreements_with_oracle": 36
+        },
+        "memory": {
+          "mean_nrmse": 1.0927036379695847,
+          "memory_choices": 64,
+          "regret_vs_unattainable_oracle": 0.07256605566490704,
+          "agreements_with_oracle": 28
+        },
+        "oracle": {
+          "mean_nrmse": 1.0201375823046777,
+          "memory_choices": 28,
+          "regret_vs_unattainable_oracle": 0.0,
+          "agreements_with_oracle": 64
+        },
+        "selection": {
+          "mean_nrmse": 1.0669328689208657,
+          "memory_choices": 13,
+          "regret_vs_unattainable_oracle": 0.04679528661618813,
+          "agreements_with_oracle": 43
+        },
+        "challenge": {
+          "mean_nrmse": 1.050309442391991,
+          "memory_choices": 38,
+          "regret_vs_unattainable_oracle": 0.030171860087313374,
+          "agreements_with_oracle": 42
+        },
+        "gate": {
+          "mean_nrmse": 1.0441400318442449,
+          "memory_choices": 38,
+          "regret_vs_unattainable_oracle": 0.02400244953956725,
+          "agreements_with_oracle": 46
+        }
+      }
+    },
+    "related_sin": {
+      "n": 64,
+      "actual_memory_better": 26,
+      "ties": 0,
+      "policies": {
+        "empty": {
+          "mean_nrmse": 0.5800278989021624,
+          "memory_choices": 0,
+          "regret_vs_unattainable_oracle": 0.14671554149960953,
+          "agreements_with_oracle": 38
+        },
+        "memory": {
+          "mean_nrmse": 0.5697992183434072,
+          "memory_choices": 64,
+          "regret_vs_unattainable_oracle": 0.13648686094085435,
+          "agreements_with_oracle": 26
+        },
+        "oracle": {
+          "mean_nrmse": 0.43331235740255286,
+          "memory_choices": 26,
+          "regret_vs_unattainable_oracle": 0.0,
+          "agreements_with_oracle": 64
+        },
+        "selection": {
+          "mean_nrmse": 0.4546987152453239,
+          "memory_choices": 27,
+          "regret_vs_unattainable_oracle": 0.021386357842771025,
+          "agreements_with_oracle": 53
+        },
+        "challenge": {
+          "mean_nrmse": 0.4606742400723763,
+          "memory_choices": 32,
+          "regret_vs_unattainable_oracle": 0.02736188266982343,
+          "agreements_with_oracle": 48
+        },
+        "gate": {
+          "mean_nrmse": 0.44534913617057315,
+          "memory_choices": 26,
+          "regret_vs_unattainable_oracle": 0.01203677876802025,
+          "agreements_with_oracle": 58
+        }
+      }
+    },
+    "related_tanh": {
+      "n": 64,
+      "actual_memory_better": 50,
+      "ties": 0,
+      "policies": {
+        "empty": {
+          "mean_nrmse": 1.0007554221665773,
+          "memory_choices": 0,
+          "regret_vs_unattainable_oracle": 0.4554641382760234,
+          "agreements_with_oracle": 14
+        },
+        "memory": {
+          "mean_nrmse": 0.5782375357456632,
+          "memory_choices": 64,
+          "regret_vs_unattainable_oracle": 0.03294625185510916,
+          "agreements_with_oracle": 50
+        },
+        "oracle": {
+          "mean_nrmse": 0.545291283890554,
+          "memory_choices": 50,
+          "regret_vs_unattainable_oracle": 0.0,
+          "agreements_with_oracle": 64
+        },
+        "selection": {
+          "mean_nrmse": 0.5848936560702298,
+          "memory_choices": 43,
+          "regret_vs_unattainable_oracle": 0.03960237217967574,
+          "agreements_with_oracle": 53
+        },
+        "challenge": {
+          "mean_nrmse": 0.5620030335727711,
+          "memory_choices": 49,
+          "regret_vs_unattainable_oracle": 0.016711749682217166,
+          "agreements_with_oracle": 57
+        },
+        "gate": {
+          "mean_nrmse": 0.5578682042472931,
+          "memory_choices": 50,
+          "regret_vs_unattainable_oracle": 0.012576920356739093,
+          "agreements_with_oracle": 56
+        }
+      }
+    },
+    "unrelated": {
+      "n": 64,
+      "actual_memory_better": 12,
+      "ties": 0,
+      "policies": {
+        "empty": {
+          "mean_nrmse": 1.0613337379522436,
+          "memory_choices": 0,
+          "regret_vs_unattainable_oracle": 0.024127470528218835,
+          "agreements_with_oracle": 52
+        },
+        "memory": {
+          "mean_nrmse": 1.2982111171402515,
+          "memory_choices": 64,
+          "regret_vs_unattainable_oracle": 0.2610048497162268,
+          "agreements_with_oracle": 12
+        },
+        "oracle": {
+          "mean_nrmse": 1.0372062674240248,
+          "memory_choices": 12,
+          "regret_vs_unattainable_oracle": 0.0,
+          "agreements_with_oracle": 64
+        },
+        "selection": {
+          "mean_nrmse": 1.0606979859553238,
+          "memory_choices": 8,
+          "regret_vs_unattainable_oracle": 0.023491718531298972,
+          "agreements_with_oracle": 50
+        },
+        "challenge": {
+          "mean_nrmse": 1.0797017120889594,
+          "memory_choices": 17,
+          "regret_vs_unattainable_oracle": 0.042495444664934656,
+          "agreements_with_oracle": 47
+        },
+        "gate": {
+          "mean_nrmse": 1.060867486454947,
+          "memory_choices": 14,
+          "regret_vs_unattainable_oracle": 0.02366121903092231,
+          "agreements_with_oracle": 50
+        }
+      }
+    }
+  }
+}
