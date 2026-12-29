@@ -50,3 +50,13 @@ but uncertainty under shift remains inadequate; audit-aware strategy
 selection is only a pilot. Prioritize independently heldout stress-aware
 verification, resource/risk Pareto testing and external benchmark
 portability (proposed 012–014). No human/AI consciousness evidence.
+
+## Update after RRA-012 through RRA-014
+012 met its frozen synthetic risk/coverage gate; 013 variable stopping
+and 014 measured-data benchmark missed joint hypotheses. See
+[prospective specification](RESEARCH_PROGRAM_012_014.md) and
+[decision log](RESEARCH_DECISION_012_014.md). Qualify verification
+under wider task/model shifts and external chronological uncertainty
+before promoting adaptive policies. External system-identification and
+symbolic-regression benchmarks, independent replication, and any
+human/neural study remain future work.

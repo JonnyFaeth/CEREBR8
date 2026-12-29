@@ -167,3 +167,30 @@ python -m unittest discover -s tests -v
 implementation. 011 raw CSV stored losslessly as gzip. Deterministic
 replay excludes wall time and traced allocation fields. See the decision
 record for prospective 012–014 and why no adaptive policy is promoted.
+
+### RRA v0.12–v0.14 — challenge verification, stopping and real measurements
+
+[Prospective protocol](docs/rra/RESEARCH_PROGRAM_012_014.md) and
+[decision record](docs/rra/RESEARCH_DECISION_012_014.md).
+012 passes the predeclared three-split risk/coverage criterion on
+synthetic data. 013 and 014 miss joint gates. 10,632 new deterministic
+records reproduced, 48 tests.
+- [012](docs/rra/RESULTS_012.md): challenge verifier 0.80% accepted-case
+  risk, 97.66% in-library coverage, 100% stress rejection, evaluation.
+- [013](docs/rra/RESULTS_013.md): variable budget 0% observed evaluation
+  accepted-case risk but misses resource and development thresholds.
+- [014](docs/rra/RESULTS_014.md): public-domain sunspot and Nile observations;
+  active sampled beats random but not best fixed comparator on both;
+  012/013 replay exact in CPython 3.13.5 on the primary host.
+
+```sh
+python -m pip install -r requirements-rra-010.txt  # external ridge/Lasso
+python -m cerebr8.cli rra12 --output experiments/rra/my_rra012_run
+python -m cerebr8.cli rra13 --prior-summary experiments/rra/my_rra012_run/summary.json --output experiments/rra/my_rra013_run
+python -m cerebr8.cli rra14 --output experiments/rra/my_rra014_run
+python scripts/reproduce_rra1214.py --alternate-python /usr/bin/python3.13
+python -m unittest discover -s tests -v
+```
+Alternate runtime argument optional; reference CSVs losslessly gzip-compressed.
+No evidence of consciousness or clinical/cognitive benefit. No automatic
+promotion of unconstrained adaptive policy.
