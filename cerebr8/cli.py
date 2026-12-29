@@ -6,6 +6,7 @@ from .simulator import make_network,simulate
 from .palace import demo
 from .dandi import sync_to
 from .rra import experiment
+from .rra_benchmark2 import experiment2
 
 def main():
     p=argparse.ArgumentParser(prog='cerebr8',description='CEREBR8 open research starter')
@@ -23,6 +24,8 @@ def main():
     sync.add_argument('--output',default='data/dandi_public_catalog.json')
     rra=sub.add_parser('rra')
     rra.add_argument('--output',default='experiments/rra/run')
+    rra2=sub.add_parser('rra2')
+    rra2.add_argument('--output',default='experiments/rra/rra002_run')
     args=p.parse_args()
     if args.command=='sources':
         values=sources();validate_sources(values)
@@ -35,6 +38,7 @@ def main():
     elif args.command=='benchmark': result=benchmark(args.neurons,args.steps)
     elif args.command=='palace-demo': result=demo()
     elif args.command=='rra': result=experiment(args.output)
+    elif args.command=='rra2': result=experiment2(args.output)
     else:
         result={'saved_public_metadata_records':sync_to(args.output,args.limit),'path':args.output}
     print(json.dumps(result,indent=2))

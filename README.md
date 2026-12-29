@@ -75,3 +75,15 @@ python -m unittest discover -s tests -v
 See [the protocol](docs/rra/PROTOCOL.md), [experiment results](docs/rra/RESULTS.md)
 and [RRA roadmap](docs/rra/ROADMAP.md). No API keys, network access, GPU or
 third-party Python dependencies required.
+
+### RRA v0.2 — symbolic representation synthesis
+
+```sh
+python -m cerebr8.cli rra2 --output experiments/rra/my_rra002_run
+```
+
+RRA-002 constructs expression trees using a bounded mathematical DSL, reuses
+verified subprograms, and compares against both the old fixed menu and a
+from-scratch synthesizer. See [protocol](docs/rra/PROTOCOL_002.md) and
+[results](docs/rra/RESULTS_002.md). Synthesis is constrained and evidence-gated;
+no claim of unbounded invention, conscious experience or general self-modification.
