@@ -194,3 +194,23 @@ python -m unittest discover -s tests -v
 Alternate runtime argument optional; reference CSVs losslessly gzip-compressed.
 No evidence of consciousness or clinical/cognitive benefit. No automatic
 promotion of unconstrained adaptive policy.
+
+### RRA v0.15–v0.17 — novel classes, prequential uncertainty and external dynamics
+
+[Prospective protocol](docs/rra/RESEARCH_PROGRAM_015_017.md) and
+[decision record](docs/rra/RESEARCH_DECISION_015_017.md).
+All three joint hypotheses missed. See [015](docs/rra/RESULTS_015.md),
+[016](docs/rra/RESULTS_016.md) and [017](docs/rra/RESULTS_017.md).
+Frozen 012 gate did not transfer; rolling intervals increased coverage
+but missed width bound on CO2; external system identification shows
+active sparse methods promising but unstable recursive prediction.
+
+```sh
+python -m pip install -r requirements-rra-015.txt
+PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/run_rra_015_017.py --output /tmp/rra1517
+python scripts/reproduce_rra1517.py --output /tmp/rra1517
+python -m unittest discover -s tests -v
+```
+
+Source data, raw lossless gzip records, summaries and unsuccessful
+hypotheses retained. Independent external replication remains open.

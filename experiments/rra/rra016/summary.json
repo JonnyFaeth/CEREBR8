@@ -1,0 +1,117 @@
+{
+  "protocol": "RRA-016",
+  "python": "3.12.16",
+  "summary": {
+    "datasets": {
+      "elnino": {
+        "dates": {
+          "train": [
+            "1951-01",
+            "1986-07"
+          ],
+          "calibration": [
+            "1986-08",
+            "1998-09"
+          ],
+          "test": [
+            "1998-10",
+            "2010-12"
+          ],
+          "n_train": 427,
+          "n_cal": 146,
+          "n_test": 147
+        },
+        "methods": {
+          "fixed": {
+            "n": 147,
+            "rmse": 0.5271190316059987,
+            "coverage": 0.9115646258503401,
+            "width": 1.785061746109406,
+            "half1": 0.9315068493150684,
+            "half2": 0.8918918918918919
+          },
+          "rolling": {
+            "n": 147,
+            "rmse": 0.5271190316059987,
+            "coverage": 0.9251700680272109,
+            "width": 1.8560376135350263,
+            "half1": 0.9452054794520548,
+            "half2": 0.9054054054054054
+          },
+          "seasonal": {
+            "n": 147,
+            "rmse": 1.438292875098053,
+            "coverage": null,
+            "width": null,
+            "half1": null,
+            "half2": null
+          },
+          "last": {
+            "n": 147,
+            "rmse": 1.164122980155091,
+            "coverage": null,
+            "width": null,
+            "half1": null,
+            "half2": null
+          }
+        },
+        "pass_gate": true
+      },
+      "co2": {
+        "dates": {
+          "train": [
+            "1959-11",
+            "1984-03"
+          ],
+          "calibration": [
+            "1985-05",
+            "1993-02"
+          ],
+          "test": [
+            "1993-03",
+            "2001-12"
+          ],
+          "n_train": 277,
+          "n_cal": 94,
+          "n_test": 106
+        },
+        "methods": {
+          "fixed": {
+            "n": 106,
+            "rmse": 0.6136882425089898,
+            "coverage": 0.839622641509434,
+            "width": 1.7605065138199052,
+            "half1": 0.8301886792452831,
+            "half2": 0.8490566037735849
+          },
+          "rolling": {
+            "n": 106,
+            "rmse": 0.6136882425089898,
+            "coverage": 0.8679245283018868,
+            "width": 1.9414491113180457,
+            "half1": 0.8301886792452831,
+            "half2": 0.9056603773584906
+          },
+          "seasonal": {
+            "n": 106,
+            "rmse": 1.7873857662403196,
+            "coverage": null,
+            "width": null,
+            "half1": null,
+            "half2": null
+          },
+          "last": {
+            "n": 106,
+            "rmse": 1.2683114424676387,
+            "coverage": null,
+            "width": null,
+            "half1": null,
+            "half2": null
+          }
+        },
+        "pass_gate": false
+      }
+    },
+    "h16": false
+  }
+}

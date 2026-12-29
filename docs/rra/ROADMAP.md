@@ -60,3 +60,12 @@ under wider task/model shifts and external chronological uncertainty
 before promoting adaptive policies. External system-identification and
 symbolic-regression benchmarks, independent replication, and any
 human/neural study remain future work.
+
+## Update after RRA-015 through RRA-017
+All three joint gates missed. [Frozen protocol](RESEARCH_PROGRAM_015_017.md)
+and [decision record](RESEARCH_DECISION_015_017.md).
+New proposed 018 representation-aware verification, 019 stability-qualified
+active sparse discovery, 020 budgeted representation invention. No
+promotion until verification and rollout requirements hold separately.
+An independent team must replicate externally; neural or human cognition
+protocols remain separate from these results.
