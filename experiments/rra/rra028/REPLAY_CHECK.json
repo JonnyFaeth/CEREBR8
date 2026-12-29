@@ -1,0 +1,26 @@
+{
+  "status": "same-host replay and raw-row checks; not independent external replication",
+  "initial_prefit_commit": "9c4ff86d931ccb5692332066907577d09315b34d",
+  "replay_rows": 540,
+  "non_timing_fields": 38,
+  "exact_non_timing_fields_match": true,
+  "splits_byte_identical": true,
+  "summary_exact_excluding_timing": true,
+  "fixed_paid_labels_all": 128,
+  "completed_total_method_fits": 7200,
+  "checked_splits": 60,
+  "checked_query_lists": 180,
+  "target_label_ids_disjoint_same_record": true,
+  "eligible_pool_membership_verified": true,
+  "raw_gates_recomputed": true,
+  "sha256": {
+    "runs.csv": "c9cdb0c4a9accc51522a12e86baeec41ae43d0678227e07059f1a9676ab0bf98",
+    "splits.json": "d4b160256b61778dc21e8163053cc043892993fbdf38844f3c3765c09a0ea200",
+    "summary.json": "9ec24a8315feb1eb19b066641187177ee284e96047d4513cce80c079d49b93a5"
+  },
+  "replay_sha256": {
+    "runs.csv": "878005bd1306e8aa4bca075e32e21ba270d8a988513adad18f66c6778b0b8b65",
+    "splits.json": "d4b160256b61778dc21e8163053cc043892993fbdf38844f3c3765c09a0ea200",
+    "summary.json": "e4ff8a49a2cb15e6e0f7a173ecdea04c36e5dbca70090edd199e110101836812"
+  }
+}

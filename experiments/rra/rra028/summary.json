@@ -1,0 +1,1272 @@
+{
+  "protocol": "RRA-028",
+  "development_selected_query": "random",
+  "development_selected_simple_pair": [
+    "random",
+    "kernel"
+  ],
+  "criteria": {
+    "primary_10pct_better_vs_dev_selected_query": false,
+    "no_worse_than_both_query_policies": true,
+    "no_worse_than_dev_selected_simple_pair": true,
+    "distance_10pct_lower_vs_dev_selected_query": true,
+    "no_family_10pct_degradation": true,
+    "catastrophic_count_no_increase": true,
+    "accepted_risk_le_5pct": false,
+    "coverage_ge_70pct": false,
+    "matched_70pct_risk_no_increase": true,
+    "zero_catastrophic_accepted": false,
+    "zero_failures": true
+  },
+  "joint_pass": false,
+  "groups": {
+    "development": {
+      "random": {
+        "kernel": {
+          "n": 40,
+          "macro_nrmse": 10.871840700516271,
+          "mean_nrmse": 8.24503525580219,
+          "median_nrmse": 0.9223995625267123,
+          "max_nrmse": 181.22420383841214,
+          "family_nrmse": {
+            "bacres": 3.0054638710118837,
+            "barmag": 3.95949403827935,
+            "glider": 1.5918341640474876,
+            "lv": 62.2313681612501,
+            "predprey": 2.316704329899084,
+            "shearflow": 1.0252994534970556,
+            "vdp": 1.9727208856289256
+          },
+          "mean_test_d90": 3.2473046388615723,
+          "supported": 11,
+          "support_ceiling": 0.35,
+          "accepted": 9,
+          "coverage": 0.225,
+          "accepted_bad": 1,
+          "accepted_risk": 0.1111111111111111,
+          "bad": 25,
+          "catastrophic": 9,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.45,
+              "catastrophic": 2
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.5,
+              "catastrophic": 4
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 160,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.004287751999999756,
+          "fit_cpu_s": 0.12832472100000003
+        },
+        "polynomial": {
+          "n": 40,
+          "macro_nrmse": 26.674829383381457,
+          "mean_nrmse": 32.176702704556305,
+          "median_nrmse": 1.0375073865196072,
+          "max_nrmse": 887.80595040468,
+          "family_nrmse": {
+            "bacres": 1.5896531181508655,
+            "barmag": 42.818211751489045,
+            "glider": 1.6646990074368626,
+            "lv": 3.8029027502554227,
+            "predprey": 2.5295317564540243,
+            "shearflow": 130.92403648728805,
+            "vdp": 3.394770812595924
+          },
+          "mean_test_d90": 3.2473046388615723,
+          "supported": 11,
+          "support_ceiling": 0.35,
+          "accepted": 8,
+          "coverage": 0.2,
+          "accepted_bad": 1,
+          "accepted_risk": 0.125,
+          "bad": 26,
+          "catastrophic": 17,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.45,
+              "catastrophic": 5
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.5357142857142857,
+              "catastrophic": 9
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 160,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.004287751999999756,
+          "fit_cpu_s": 0.10294555099999991
+        },
+        "robust_rra": {
+          "n": 40,
+          "macro_nrmse": 4.204032603675296,
+          "mean_nrmse": 3.6817350877572297,
+          "median_nrmse": 0.9955688403966221,
+          "max_nrmse": 54.349685598852176,
+          "family_nrmse": {
+            "bacres": 0.815054711008873,
+            "barmag": 3.4329332983358802,
+            "glider": 1.3857690059622558,
+            "lv": 14.768374230097036,
+            "predprey": 2.0660468676804795,
+            "shearflow": 4.508021073155868,
+            "vdp": 2.4520290394866784
+          },
+          "mean_test_d90": 3.2473046388615723,
+          "supported": 11,
+          "support_ceiling": 0.35,
+          "accepted": 10,
+          "coverage": 0.25,
+          "accepted_bad": 2,
+          "accepted_risk": 0.2,
+          "bad": 27,
+          "catastrophic": 16,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.45,
+              "catastrophic": 4
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.6071428571428571,
+              "catastrophic": 8
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 1280,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.004287751999999756,
+          "fit_cpu_s": 0.09909341500000046
+        }
+      },
+      "spacefill": {
+        "kernel": {
+          "n": 40,
+          "macro_nrmse": 10.906895911158482,
+          "mean_nrmse": 8.288215413899078,
+          "median_nrmse": 1.126883924364085,
+          "max_nrmse": 181.22322767715133,
+          "family_nrmse": {
+            "bacres": 3.1776345159419224,
+            "barmag": 3.9527197100115274,
+            "glider": 1.7547779889256179,
+            "lv": 62.21555639242898,
+            "predprey": 2.366355303472426,
+            "shearflow": 0.9898929414670714,
+            "vdp": 1.8913345258618235
+          },
+          "mean_test_d90": 3.0900312416244757,
+          "supported": 6,
+          "support_ceiling": 0.35,
+          "accepted": 5,
+          "coverage": 0.125,
+          "accepted_bad": 1,
+          "accepted_risk": 0.2,
+          "bad": 26,
+          "catastrophic": 11,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.45,
+              "catastrophic": 4
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.5357142857142857,
+              "catastrophic": 6
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 160,
+          "query_distance_pairs": 522240,
+          "query_score_cells": 261120,
+          "query_cpu_s": 0.02275071600000067,
+          "fit_cpu_s": 0.12067692800000085
+        },
+        "polynomial": {
+          "n": 40,
+          "macro_nrmse": 63.81233851260598,
+          "mean_nrmse": 72.53862309481549,
+          "median_nrmse": 0.8771865379789956,
+          "max_nrmse": 1308.0366276628738,
+          "family_nrmse": {
+            "bacres": 3.9592285101303775,
+            "barmag": 163.4604090371193,
+            "glider": 1.5741067850219381,
+            "lv": 0.5470641601539057,
+            "predprey": 4.0561584385488505,
+            "shearflow": 270.68447441123385,
+            "vdp": 2.404928246033647
+          },
+          "mean_test_d90": 3.0900312416244757,
+          "supported": 6,
+          "support_ceiling": 0.35,
+          "accepted": 6,
+          "coverage": 0.15,
+          "accepted_bad": 1,
+          "accepted_risk": 0.16666666666666666,
+          "bad": 21,
+          "catastrophic": 17,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.35,
+              "catastrophic": 4
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.4642857142857143,
+              "catastrophic": 9
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 160,
+          "query_distance_pairs": 522240,
+          "query_score_cells": 261120,
+          "query_cpu_s": 0.02275071600000067,
+          "fit_cpu_s": 0.098113275
+        },
+        "robust_rra": {
+          "n": 40,
+          "macro_nrmse": 2.6289444468119005,
+          "mean_nrmse": 2.629425010821343,
+          "median_nrmse": 1.0651133069162761,
+          "max_nrmse": 18.533598171261584,
+          "family_nrmse": {
+            "bacres": 0.788993284299436,
+            "barmag": 4.324566304461951,
+            "glider": 1.2930615822158025,
+            "lv": 0.9640778591689023,
+            "predprey": 1.8066937779538221,
+            "shearflow": 5.295951918276867,
+            "vdp": 3.9292664013065233
+          },
+          "mean_test_d90": 3.0900312416244757,
+          "supported": 6,
+          "support_ceiling": 0.35,
+          "accepted": 6,
+          "coverage": 0.15,
+          "accepted_bad": 0,
+          "accepted_risk": 0.0,
+          "bad": 25,
+          "catastrophic": 17,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.4,
+              "catastrophic": 4
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.5357142857142857,
+              "catastrophic": 9
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 1280,
+          "query_distance_pairs": 522240,
+          "query_score_cells": 261120,
+          "query_cpu_s": 0.02275071600000067,
+          "fit_cpu_s": 0.10324403999999943
+        }
+      },
+      "target": {
+        "kernel": {
+          "n": 40,
+          "macro_nrmse": 10.779340146834112,
+          "mean_nrmse": 8.158362879189744,
+          "median_nrmse": 0.7454818701604733,
+          "max_nrmse": 181.21921637946164,
+          "family_nrmse": {
+            "bacres": 3.0559589459427268,
+            "barmag": 3.943461944628253,
+            "glider": 1.1648079473587916,
+            "lv": 62.226570447455195,
+            "predprey": 2.228308820785993,
+            "shearflow": 0.8439799973299419,
+            "vdp": 1.9922929243378804
+          },
+          "mean_test_d90": 3.0783994312628424,
+          "supported": 9,
+          "support_ceiling": 0.35,
+          "accepted": 8,
+          "coverage": 0.2,
+          "accepted_bad": 1,
+          "accepted_risk": 0.125,
+          "bad": 27,
+          "catastrophic": 9,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.45,
+              "catastrophic": 2
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.5714285714285714,
+              "catastrophic": 4
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 160,
+          "query_distance_pairs": 944000,
+          "query_score_cells": 26112000,
+          "query_cpu_s": 0.06441354999999938,
+          "fit_cpu_s": 0.11875261099999834
+        },
+        "polynomial": {
+          "n": 40,
+          "macro_nrmse": 32.903320632552656,
+          "mean_nrmse": 35.32546504773631,
+          "median_nrmse": 1.056595538467358,
+          "max_nrmse": 656.148305315142,
+          "family_nrmse": {
+            "bacres": 3.5361672137723392,
+            "barmag": 100.21059881342009,
+            "glider": 1.0618557429790612,
+            "lv": 1.8508177226272564,
+            "predprey": 3.951290763607626,
+            "shearflow": 115.4439480721145,
+            "vdp": 4.268566099347745
+          },
+          "mean_test_d90": 3.0783994312628424,
+          "supported": 9,
+          "support_ceiling": 0.35,
+          "accepted": 8,
+          "coverage": 0.2,
+          "accepted_bad": 1,
+          "accepted_risk": 0.125,
+          "bad": 26,
+          "catastrophic": 16,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.4,
+              "catastrophic": 4
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.5,
+              "catastrophic": 6
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 160,
+          "query_distance_pairs": 944000,
+          "query_score_cells": 26112000,
+          "query_cpu_s": 0.06441354999999938,
+          "fit_cpu_s": 0.09961320099999793
+        },
+        "robust_rra": {
+          "n": 40,
+          "macro_nrmse": 2.692167015184728,
+          "mean_nrmse": 2.4281969589924675,
+          "median_nrmse": 0.979910614036817,
+          "max_nrmse": 23.917436890884282,
+          "family_nrmse": {
+            "bacres": 0.6338617182039474,
+            "barmag": 7.7568729702291,
+            "glider": 1.2525392088654337,
+            "lv": 0.8119742428025004,
+            "predprey": 1.578405944098105,
+            "shearflow": 3.224532821329524,
+            "vdp": 3.5869822007644863
+          },
+          "mean_test_d90": 3.0783994312628424,
+          "supported": 9,
+          "support_ceiling": 0.35,
+          "accepted": 9,
+          "coverage": 0.225,
+          "accepted_bad": 0,
+          "accepted_risk": 0.0,
+          "bad": 26,
+          "catastrophic": 15,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 20,
+              "coverage": 0.5,
+              "risk": 0.4,
+              "catastrophic": 4
+            },
+            "0.7": {
+              "n": 28,
+              "coverage": 0.7,
+              "risk": 0.5357142857142857,
+              "catastrophic": 7
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 5120,
+          "fit_count": 1280,
+          "query_distance_pairs": 944000,
+          "query_score_cells": 26112000,
+          "query_cpu_s": 0.06441354999999938,
+          "fit_cpu_s": 0.10188431499999906
+        }
+      }
+    },
+    "new_derivative": {
+      "random": {
+        "kernel": {
+          "n": 16,
+          "macro_nrmse": 2.447245666840736,
+          "mean_nrmse": 2.447245666840736,
+          "median_nrmse": 1.5048421328768204,
+          "max_nrmse": 12.50929746025441,
+          "family_nrmse": {
+            "barmag": 2.4993064698059593,
+            "glider": 1.4102817151359894,
+            "lv": 4.637495641031005,
+            "vdp": 1.241898841389991
+          },
+          "mean_test_d90": 6.31502339462739,
+          "supported": 4,
+          "support_ceiling": 0.375,
+          "accepted": 2,
+          "coverage": 0.125,
+          "accepted_bad": 0,
+          "accepted_risk": 0.0,
+          "bad": 12,
+          "catastrophic": 7,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.5,
+              "catastrophic": 2
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.6666666666666666,
+              "catastrophic": 4
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 64,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.0012634839999994263,
+          "fit_cpu_s": 0.04746251499999943
+        },
+        "polynomial": {
+          "n": 16,
+          "macro_nrmse": 7.54639507333088,
+          "mean_nrmse": 7.5463950733308796,
+          "median_nrmse": 0.32800092564695094,
+          "max_nrmse": 54.450178861569526,
+          "family_nrmse": {
+            "barmag": 13.280693723533679,
+            "glider": 14.218814860829655,
+            "lv": 2.6836841620562364,
+            "vdp": 0.002387546903949758
+          },
+          "mean_test_d90": 6.31502339462739,
+          "supported": 4,
+          "support_ceiling": 0.375,
+          "accepted": 4,
+          "coverage": 0.25,
+          "accepted_bad": 1,
+          "accepted_risk": 0.25,
+          "bad": 7,
+          "catastrophic": 4,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.375,
+              "catastrophic": 1
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.4166666666666667,
+              "catastrophic": 3
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 64,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.0012634839999994263,
+          "fit_cpu_s": 0.031355342999999536
+        },
+        "robust_rra": {
+          "n": 16,
+          "macro_nrmse": 3.0897598240167996,
+          "mean_nrmse": 3.0897598240167996,
+          "median_nrmse": 0.827278667633877,
+          "max_nrmse": 31.456743294831057,
+          "family_nrmse": {
+            "barmag": 9.389080492991512,
+            "glider": 1.5578042027286452,
+            "lv": 1.4086296857546365,
+            "vdp": 0.0035249145924039936
+          },
+          "mean_test_d90": 6.31502339462739,
+          "supported": 4,
+          "support_ceiling": 0.375,
+          "accepted": 2,
+          "coverage": 0.125,
+          "accepted_bad": 1,
+          "accepted_risk": 0.5,
+          "bad": 10,
+          "catastrophic": 4,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.625,
+              "catastrophic": 1
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.5833333333333334,
+              "catastrophic": 3
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 512,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.0012634839999994263,
+          "fit_cpu_s": 0.03524540099999918
+        }
+      },
+      "spacefill": {
+        "kernel": {
+          "n": 16,
+          "macro_nrmse": 2.5605643801830578,
+          "mean_nrmse": 2.5605643801830578,
+          "median_nrmse": 1.5201422460661485,
+          "max_nrmse": 13.064178038909688,
+          "family_nrmse": {
+            "barmag": 2.393198512981007,
+            "glider": 1.4171302256250584,
+            "lv": 4.74203494896565,
+            "vdp": 1.689893833160515
+          },
+          "mean_test_d90": 5.234890250130492,
+          "supported": 3,
+          "support_ceiling": 0.375,
+          "accepted": 3,
+          "coverage": 0.1875,
+          "accepted_bad": 2,
+          "accepted_risk": 0.6666666666666666,
+          "bad": 13,
+          "catastrophic": 7,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.625,
+              "catastrophic": 2
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.75,
+              "catastrophic": 4
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 64,
+          "query_distance_pairs": 208896,
+          "query_score_cells": 104448,
+          "query_cpu_s": 0.0076096540000012425,
+          "fit_cpu_s": 0.04428923599999912
+        },
+        "polynomial": {
+          "n": 16,
+          "macro_nrmse": 156.23710606648436,
+          "mean_nrmse": 156.2371060664844,
+          "median_nrmse": 0.2348805061881139,
+          "max_nrmse": 2369.7853202922065,
+          "family_nrmse": {
+            "barmag": 601.2006393054446,
+            "glider": 17.79602448708643,
+            "lv": 5.950428252443706,
+            "vdp": 0.0013322209627514825
+          },
+          "mean_test_d90": 5.234890250130492,
+          "supported": 3,
+          "support_ceiling": 0.375,
+          "accepted": 3,
+          "coverage": 0.1875,
+          "accepted_bad": 1,
+          "accepted_risk": 0.3333333333333333,
+          "bad": 7,
+          "catastrophic": 6,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.5,
+              "catastrophic": 3
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.4166666666666667,
+              "catastrophic": 4
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 64,
+          "query_distance_pairs": 208896,
+          "query_score_cells": 104448,
+          "query_cpu_s": 0.0076096540000012425,
+          "fit_cpu_s": 0.035771316999999136
+        },
+        "robust_rra": {
+          "n": 16,
+          "macro_nrmse": 7.198538981901457,
+          "mean_nrmse": 7.198538981901456,
+          "median_nrmse": 0.6544777918925848,
+          "max_nrmse": 99.44269966482156,
+          "family_nrmse": {
+            "barmag": 25.967216279026804,
+            "glider": 0.968555647069731,
+            "lv": 1.8565922212062742,
+            "vdp": 0.0017917803030190456
+          },
+          "mean_test_d90": 5.234890250130492,
+          "supported": 3,
+          "support_ceiling": 0.375,
+          "accepted": 1,
+          "coverage": 0.0625,
+          "accepted_bad": 0,
+          "accepted_risk": 0.0,
+          "bad": 10,
+          "catastrophic": 3,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.75,
+              "catastrophic": 1
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.6666666666666666,
+              "catastrophic": 1
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 512,
+          "query_distance_pairs": 208896,
+          "query_score_cells": 104448,
+          "query_cpu_s": 0.0076096540000012425,
+          "fit_cpu_s": 0.03534221600000009
+        }
+      },
+      "target": {
+        "kernel": {
+          "n": 16,
+          "macro_nrmse": 2.3949232369001403,
+          "mean_nrmse": 2.3949232369001408,
+          "median_nrmse": 1.5170702454436262,
+          "max_nrmse": 13.06334068831085,
+          "family_nrmse": {
+            "barmag": 2.394509467551136,
+            "glider": 1.3242907984826655,
+            "lv": 4.756341633773814,
+            "vdp": 1.1045510477929468
+          },
+          "mean_test_d90": 5.219966682633041,
+          "supported": 5,
+          "support_ceiling": 0.375,
+          "accepted": 3,
+          "coverage": 0.1875,
+          "accepted_bad": 2,
+          "accepted_risk": 0.6666666666666666,
+          "bad": 12,
+          "catastrophic": 7,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.5,
+              "catastrophic": 1
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.6666666666666666,
+              "catastrophic": 4
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 64,
+          "query_distance_pairs": 377600,
+          "query_score_cells": 10444800,
+          "query_cpu_s": 0.02252547199999988,
+          "fit_cpu_s": 0.050038994000000336
+        },
+        "polynomial": {
+          "n": 16,
+          "macro_nrmse": 19.559103235108893,
+          "mean_nrmse": 19.559103235108893,
+          "median_nrmse": 0.19277695400894554,
+          "max_nrmse": 261.2690561247593,
+          "family_nrmse": {
+            "barmag": 71.68875616091329,
+            "glider": 1.7245004956205399,
+            "lv": 4.821371001335809,
+            "vdp": 0.001785282565929359
+          },
+          "mean_test_d90": 5.219966682633041,
+          "supported": 5,
+          "support_ceiling": 0.375,
+          "accepted": 4,
+          "coverage": 0.25,
+          "accepted_bad": 1,
+          "accepted_risk": 0.25,
+          "bad": 7,
+          "catastrophic": 4,
+          "accepted_catastrophic": 1,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.375,
+              "catastrophic": 2
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.4166666666666667,
+              "catastrophic": 2
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 64,
+          "query_distance_pairs": 377600,
+          "query_score_cells": 10444800,
+          "query_cpu_s": 0.02252547199999988,
+          "fit_cpu_s": 0.03649249100000018
+        },
+        "robust_rra": {
+          "n": 16,
+          "macro_nrmse": 5.801715937375029,
+          "mean_nrmse": 5.801715937375027,
+          "median_nrmse": 0.46322460539489146,
+          "max_nrmse": 76.29430543859367,
+          "family_nrmse": {
+            "barmag": 20.182707721227313,
+            "glider": 1.3143946571953213,
+            "lv": 1.7069466862713991,
+            "vdp": 0.0028146848060814638
+          },
+          "mean_test_d90": 5.219966682633041,
+          "supported": 5,
+          "support_ceiling": 0.375,
+          "accepted": 2,
+          "coverage": 0.125,
+          "accepted_bad": 1,
+          "accepted_risk": 0.5,
+          "bad": 7,
+          "catastrophic": 4,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 8,
+              "coverage": 0.5,
+              "risk": 0.5,
+              "catastrophic": 2
+            },
+            "0.7": {
+              "n": 12,
+              "coverage": 0.75,
+              "risk": 0.4166666666666667,
+              "catastrophic": 2
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 2048,
+          "fit_count": 512,
+          "query_distance_pairs": 377600,
+          "query_score_cells": 10444800,
+          "query_cpu_s": 0.02252547199999988,
+          "fit_cpu_s": 0.035280565999999514
+        }
+      }
+    },
+    "measured": {
+      "random": {
+        "kernel": {
+          "n": 4,
+          "macro_nrmse": 0.21617561113621367,
+          "mean_nrmse": 0.21617561113621367,
+          "median_nrmse": 0.1626092079090919,
+          "max_nrmse": 0.4133786468967746,
+          "family_nrmse": {
+            "buck": 0.21617561113621367
+          },
+          "mean_test_d90": 0.6299292390296438,
+          "supported": 0,
+          "support_ceiling": 1.0,
+          "accepted": 0,
+          "coverage": 0.0,
+          "accepted_bad": 0,
+          "accepted_risk": null,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 16,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.0006793130000000147,
+          "fit_cpu_s": 0.011215049000000032
+        },
+        "polynomial": {
+          "n": 4,
+          "macro_nrmse": 0.1352270991421683,
+          "mean_nrmse": 0.1352270991421683,
+          "median_nrmse": 0.13321545725548395,
+          "max_nrmse": 0.17918008877884706,
+          "family_nrmse": {
+            "buck": 0.1352270991421683
+          },
+          "mean_test_d90": 0.6299292390296438,
+          "supported": 0,
+          "support_ceiling": 1.0,
+          "accepted": 0,
+          "coverage": 0.0,
+          "accepted_bad": 0,
+          "accepted_risk": null,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 16,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.0006793130000000147,
+          "fit_cpu_s": 0.008749063000000223
+        },
+        "robust_rra": {
+          "n": 4,
+          "macro_nrmse": 0.1366767651560214,
+          "mean_nrmse": 0.1366767651560214,
+          "median_nrmse": 0.12873768115927134,
+          "max_nrmse": 0.1780662591859491,
+          "family_nrmse": {
+            "buck": 0.1366767651560214
+          },
+          "mean_test_d90": 0.6299292390296438,
+          "supported": 0,
+          "support_ceiling": 1.0,
+          "accepted": 0,
+          "coverage": 0.0,
+          "accepted_bad": 0,
+          "accepted_risk": null,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 128,
+          "query_distance_pairs": 0,
+          "query_score_cells": 0,
+          "query_cpu_s": 0.0006793130000000147,
+          "fit_cpu_s": 0.009402766000000007
+        }
+      },
+      "spacefill": {
+        "kernel": {
+          "n": 4,
+          "macro_nrmse": 0.27860681262980935,
+          "mean_nrmse": 0.27860681262980935,
+          "median_nrmse": 0.2631075030638177,
+          "max_nrmse": 0.40773710440082883,
+          "family_nrmse": {
+            "buck": 0.27860681262980935
+          },
+          "mean_test_d90": 0.22789697128941014,
+          "supported": 0,
+          "support_ceiling": 1.0,
+          "accepted": 0,
+          "coverage": 0.0,
+          "accepted_bad": 0,
+          "accepted_risk": null,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 16,
+          "query_distance_pairs": 231424,
+          "query_score_cells": 115712,
+          "query_cpu_s": 0.005490855000000128,
+          "fit_cpu_s": 0.010765909999999934
+        },
+        "polynomial": {
+          "n": 4,
+          "macro_nrmse": 0.17954386245548862,
+          "mean_nrmse": 0.17954386245548862,
+          "median_nrmse": 0.16513921191907793,
+          "max_nrmse": 0.30801005571468526,
+          "family_nrmse": {
+            "buck": 0.17954386245548862
+          },
+          "mean_test_d90": 0.22789697128941014,
+          "supported": 0,
+          "support_ceiling": 1.0,
+          "accepted": 0,
+          "coverage": 0.0,
+          "accepted_bad": 0,
+          "accepted_risk": null,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 16,
+          "query_distance_pairs": 231424,
+          "query_score_cells": 115712,
+          "query_cpu_s": 0.005490855000000128,
+          "fit_cpu_s": 0.00797807400000039
+        },
+        "robust_rra": {
+          "n": 4,
+          "macro_nrmse": 0.1393366572282712,
+          "mean_nrmse": 0.1393366572282712,
+          "median_nrmse": 0.1404722135254784,
+          "max_nrmse": 0.19618185150697814,
+          "family_nrmse": {
+            "buck": 0.1393366572282712
+          },
+          "mean_test_d90": 0.22789697128941014,
+          "supported": 0,
+          "support_ceiling": 1.0,
+          "accepted": 0,
+          "coverage": 0.0,
+          "accepted_bad": 0,
+          "accepted_risk": null,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 128,
+          "query_distance_pairs": 231424,
+          "query_score_cells": 115712,
+          "query_cpu_s": 0.005490855000000128,
+          "fit_cpu_s": 0.009297770000000316
+        }
+      },
+      "target": {
+        "kernel": {
+          "n": 4,
+          "macro_nrmse": 0.22642360631750835,
+          "mean_nrmse": 0.22642360631750835,
+          "median_nrmse": 0.22761656660764235,
+          "max_nrmse": 0.36251344710133787,
+          "family_nrmse": {
+            "buck": 0.22642360631750835
+          },
+          "mean_test_d90": 0.17217773882914578,
+          "supported": 1,
+          "support_ceiling": 1.0,
+          "accepted": 1,
+          "coverage": 0.25,
+          "accepted_bad": 0,
+          "accepted_risk": 0.0,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 16,
+          "query_distance_pairs": 748800,
+          "query_score_cells": 23142400,
+          "query_cpu_s": 0.05929994599999988,
+          "fit_cpu_s": 0.011902163999999882
+        },
+        "polynomial": {
+          "n": 4,
+          "macro_nrmse": 0.12629637815645595,
+          "mean_nrmse": 0.12629637815645595,
+          "median_nrmse": 0.12744939515771445,
+          "max_nrmse": 0.18115873284735712,
+          "family_nrmse": {
+            "buck": 0.12629637815645595
+          },
+          "mean_test_d90": 0.17217773882914578,
+          "supported": 1,
+          "support_ceiling": 1.0,
+          "accepted": 1,
+          "coverage": 0.25,
+          "accepted_bad": 0,
+          "accepted_risk": 0.0,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 16,
+          "query_distance_pairs": 748800,
+          "query_score_cells": 23142400,
+          "query_cpu_s": 0.05929994599999988,
+          "fit_cpu_s": 0.008105905000000302
+        },
+        "robust_rra": {
+          "n": 4,
+          "macro_nrmse": 0.1262186498851809,
+          "mean_nrmse": 0.1262186498851809,
+          "median_nrmse": 0.12612468550531153,
+          "max_nrmse": 0.18150183021779956,
+          "family_nrmse": {
+            "buck": 0.1262186498851809
+          },
+          "mean_test_d90": 0.17217773882914578,
+          "supported": 1,
+          "support_ceiling": 1.0,
+          "accepted": 1,
+          "coverage": 0.25,
+          "accepted_bad": 0,
+          "accepted_risk": 0.0,
+          "bad": 0,
+          "catastrophic": 0,
+          "accepted_catastrophic": 0,
+          "matched_coverage": {
+            "0.5": {
+              "n": 2,
+              "coverage": 0.5,
+              "risk": 0.0,
+              "catastrophic": 0
+            },
+            "0.7": {
+              "n": 3,
+              "coverage": 0.75,
+              "risk": 0.0,
+              "catastrophic": 0
+            }
+          },
+          "failed": 0,
+          "warnings": 0,
+          "paid_labels": 512,
+          "fit_count": 128,
+          "query_distance_pairs": 748800,
+          "query_score_cells": 23142400,
+          "query_cpu_s": 0.05929994599999988,
+          "fit_cpu_s": 0.011493816000000656
+        }
+      }
+    }
+  },
+  "record_count": 540,
+  "source_manifest_sha256": "3f81da8ff550cea8790d2d52dbae98cb18709aa58554aaf8ddbc1c2a67346e3e",
+  "protocol_sha256": "0761cff447c73c5b82678d96b89e70117b24c1a93def735f5234fae375b9395f",
+  "runner_sha256": "be37331ff8f110d4b14488e12fc2e992cf511d349196d194ed55229eb6a0b32c",
+  "rra024_dependency_sha256": "81ae3485fcd1bed9783d52af7a38f1bd2330c25a5768912fa7048b2e9494cf75",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "gplearn": "0.4.3"
+}
