@@ -23,3 +23,11 @@ The earlier suggestion to run graded resource allocation as 030 is deferred, not
 - Tong & Koller, Active Learning for Structure in Bayesian Networks (IJCAI 2001), https://ijcai.org/proceedings/2001/118 — motivates informative interventions. REA-031 is finite deterministic version-space learning, not their algorithm or a causal graph benchmark. For a uniform noiseless finite hypothesis set, balancing the two possible outcomes maximizes binary predictive entropy; it is classical active learning, not a new discovery.
 
 Publication here means versioned GitHub research artifacts, not peer-reviewed scientific publication. No humans or personal data, external API keys, or lab intervention are involved. All synthetic generators, seeds, and test truth become public; separation is programmatic, not independently blinded. No test-run outcomes were inspected before this source/protocol checkpoint. Prospective internal exploration, not formal external preregistration.
+
+## Results and reproducibility (post-evaluation)
+
+- [REA-030 results](RESULTS_030.md): clean low-rank proxy savings with matched identifiable coverage; full-rank and noise gates failed.
+- [REA-031 results](RESULTS_031.md): later clean secondary checkpoints improved, but primary and misspecification/noise gates failed.
+- [Research decision and 032 independent confirmation / model-inadequacy plan](RESEARCH_DECISION_030_031.md).
+- [Working manuscript extension](MANUSCRIPT_REA_030_031.md).
+- [Archive audit](../../experiments/rea/audit.json) and [replay](../../experiments/rea/replay.json). Both protocols remain as frozen, along with all outcomes.

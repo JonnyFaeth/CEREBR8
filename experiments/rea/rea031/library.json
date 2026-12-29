@@ -1,0 +1,5666 @@
+[
+  {
+    "mask": "0x0",
+    "name": "false"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffffffffffff",
+    "name": "true"
+  },
+  {
+    "mask": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "name": "lit(0, 0)"
+  },
+  {
+    "mask": "0x55555555555555555555555555555555",
+    "name": "lit(0, 1)"
+  },
+  {
+    "mask": "0xcccccccccccccccccccccccccccccccc",
+    "name": "lit(1, 0)"
+  },
+  {
+    "mask": "0x33333333333333333333333333333333",
+    "name": "lit(1, 1)"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0",
+    "name": "lit(2, 0)"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f",
+    "name": "lit(2, 1)"
+  },
+  {
+    "mask": "0xff00ff00ff00ff00ff00ff00ff00ff00",
+    "name": "lit(3, 0)"
+  },
+  {
+    "mask": "0xff00ff00ff00ff00ff00ff00ff00ff",
+    "name": "lit(3, 1)"
+  },
+  {
+    "mask": "0xffff0000ffff0000ffff0000ffff0000",
+    "name": "lit(4, 0)"
+  },
+  {
+    "mask": "0xffff0000ffff0000ffff0000ffff",
+    "name": "lit(4, 1)"
+  },
+  {
+    "mask": "0xffffffff00000000ffffffff00000000",
+    "name": "lit(5, 0)"
+  },
+  {
+    "mask": "0xffffffff00000000ffffffff",
+    "name": "lit(5, 1)"
+  },
+  {
+    "mask": "0xffffffffffffffff0000000000000000",
+    "name": "lit(6, 0)"
+  },
+  {
+    "mask": "0xffffffffffffffff",
+    "name": "lit(6, 1)"
+  },
+  {
+    "mask": "0x88888888888888888888888888888888",
+    "name": "and((0, 0), (1, 0))"
+  },
+  {
+    "mask": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "name": "or((0, 0), (1, 0))"
+  },
+  {
+    "mask": "0x66666666666666666666666666666666",
+    "name": "parity((0, 0), (1, 0))"
+  },
+  {
+    "mask": "0x22222222222222222222222222222222",
+    "name": "and((0, 0), (1, 1))"
+  },
+  {
+    "mask": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "name": "or((0, 0), (1, 1))"
+  },
+  {
+    "mask": "0x99999999999999999999999999999999",
+    "name": "parity((0, 0), (1, 1))"
+  },
+  {
+    "mask": "0x44444444444444444444444444444444",
+    "name": "and((0, 1), (1, 0))"
+  },
+  {
+    "mask": "0xdddddddddddddddddddddddddddddddd",
+    "name": "or((0, 1), (1, 0))"
+  },
+  {
+    "mask": "0x11111111111111111111111111111111",
+    "name": "and((0, 1), (1, 1))"
+  },
+  {
+    "mask": "0x77777777777777777777777777777777",
+    "name": "or((0, 1), (1, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+    "name": "and((0, 0), (2, 0))"
+  },
+  {
+    "mask": "0xfafafafafafafafafafafafafafafafa",
+    "name": "or((0, 0), (2, 0))"
+  },
+  {
+    "mask": "0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+    "name": "parity((0, 0), (2, 0))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a",
+    "name": "and((0, 0), (2, 1))"
+  },
+  {
+    "mask": "0xafafafafafafafafafafafafafafafaf",
+    "name": "or((0, 0), (2, 1))"
+  },
+  {
+    "mask": "0xa5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+    "name": "parity((0, 0), (2, 1))"
+  },
+  {
+    "mask": "0x50505050505050505050505050505050",
+    "name": "and((0, 1), (2, 0))"
+  },
+  {
+    "mask": "0xf5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5",
+    "name": "or((0, 1), (2, 0))"
+  },
+  {
+    "mask": "0x5050505050505050505050505050505",
+    "name": "and((0, 1), (2, 1))"
+  },
+  {
+    "mask": "0x5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f",
+    "name": "or((0, 1), (2, 1))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa00aa00aa00aa00aa00",
+    "name": "and((0, 0), (3, 0))"
+  },
+  {
+    "mask": "0xffaaffaaffaaffaaffaaffaaffaaffaa",
+    "name": "or((0, 0), (3, 0))"
+  },
+  {
+    "mask": "0x55aa55aa55aa55aa55aa55aa55aa55aa",
+    "name": "parity((0, 0), (3, 0))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa00aa00aa00aa00aa",
+    "name": "and((0, 0), (3, 1))"
+  },
+  {
+    "mask": "0xaaffaaffaaffaaffaaffaaffaaffaaff",
+    "name": "or((0, 0), (3, 1))"
+  },
+  {
+    "mask": "0xaa55aa55aa55aa55aa55aa55aa55aa55",
+    "name": "parity((0, 0), (3, 1))"
+  },
+  {
+    "mask": "0x55005500550055005500550055005500",
+    "name": "and((0, 1), (3, 0))"
+  },
+  {
+    "mask": "0xff55ff55ff55ff55ff55ff55ff55ff55",
+    "name": "or((0, 1), (3, 0))"
+  },
+  {
+    "mask": "0x550055005500550055005500550055",
+    "name": "and((0, 1), (3, 1))"
+  },
+  {
+    "mask": "0x55ff55ff55ff55ff55ff55ff55ff55ff",
+    "name": "or((0, 1), (3, 1))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa0000aaaa0000aaaa0000",
+    "name": "and((0, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffaaaaffffaaaaffffaaaaffffaaaa",
+    "name": "or((0, 0), (4, 0))"
+  },
+  {
+    "mask": "0x5555aaaa5555aaaa5555aaaa5555aaaa",
+    "name": "parity((0, 0), (4, 0))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa0000aaaa0000aaaa",
+    "name": "and((0, 0), (4, 1))"
+  },
+  {
+    "mask": "0xaaaaffffaaaaffffaaaaffffaaaaffff",
+    "name": "or((0, 0), (4, 1))"
+  },
+  {
+    "mask": "0xaaaa5555aaaa5555aaaa5555aaaa5555",
+    "name": "parity((0, 0), (4, 1))"
+  },
+  {
+    "mask": "0x55550000555500005555000055550000",
+    "name": "and((0, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff5555ffff5555ffff5555ffff5555",
+    "name": "or((0, 1), (4, 0))"
+  },
+  {
+    "mask": "0x5555000055550000555500005555",
+    "name": "and((0, 1), (4, 1))"
+  },
+  {
+    "mask": "0x5555ffff5555ffff5555ffff5555ffff",
+    "name": "or((0, 1), (4, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaa00000000aaaaaaaa00000000",
+    "name": "and((0, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffaaaaaaaaffffffffaaaaaaaa",
+    "name": "or((0, 0), (5, 0))"
+  },
+  {
+    "mask": "0x55555555aaaaaaaa55555555aaaaaaaa",
+    "name": "parity((0, 0), (5, 0))"
+  },
+  {
+    "mask": "0xaaaaaaaa00000000aaaaaaaa",
+    "name": "and((0, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaaffffffffaaaaaaaaffffffff",
+    "name": "or((0, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaa55555555aaaaaaaa55555555",
+    "name": "parity((0, 0), (5, 1))"
+  },
+  {
+    "mask": "0x55555555000000005555555500000000",
+    "name": "and((0, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff55555555ffffffff55555555",
+    "name": "or((0, 1), (5, 0))"
+  },
+  {
+    "mask": "0x555555550000000055555555",
+    "name": "and((0, 1), (5, 1))"
+  },
+  {
+    "mask": "0x55555555ffffffff55555555ffffffff",
+    "name": "or((0, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaaaaaaaaaa0000000000000000",
+    "name": "and((0, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffaaaaaaaaaaaaaaaa",
+    "name": "or((0, 0), (6, 0))"
+  },
+  {
+    "mask": "0x5555555555555555aaaaaaaaaaaaaaaa",
+    "name": "parity((0, 0), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaaaaaaaaaaaaa",
+    "name": "and((0, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaaaaaaaaaaffffffffffffffff",
+    "name": "or((0, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaaaaaaaaaa5555555555555555",
+    "name": "parity((0, 0), (6, 1))"
+  },
+  {
+    "mask": "0x55555555555555550000000000000000",
+    "name": "and((0, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff5555555555555555",
+    "name": "or((0, 1), (6, 0))"
+  },
+  {
+    "mask": "0x5555555555555555",
+    "name": "and((0, 1), (6, 1))"
+  },
+  {
+    "mask": "0x5555555555555555ffffffffffffffff",
+    "name": "or((0, 1), (6, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0",
+    "name": "and((1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfc",
+    "name": "or((1, 0), (2, 0))"
+  },
+  {
+    "mask": "0x3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c",
+    "name": "parity((1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+    "name": "and((1, 0), (2, 1))"
+  },
+  {
+    "mask": "0xcfcfcfcfcfcfcfcfcfcfcfcfcfcfcfcf",
+    "name": "or((1, 0), (2, 1))"
+  },
+  {
+    "mask": "0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+    "name": "parity((1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x30303030303030303030303030303030",
+    "name": "and((1, 1), (2, 0))"
+  },
+  {
+    "mask": "0xf3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3",
+    "name": "or((1, 1), (2, 0))"
+  },
+  {
+    "mask": "0x3030303030303030303030303030303",
+    "name": "and((1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f3f",
+    "name": "or((1, 1), (2, 1))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc00cc00cc00cc00cc00",
+    "name": "and((1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xffccffccffccffccffccffccffccffcc",
+    "name": "or((1, 0), (3, 0))"
+  },
+  {
+    "mask": "0x33cc33cc33cc33cc33cc33cc33cc33cc",
+    "name": "parity((1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc00cc00cc00cc00cc",
+    "name": "and((1, 0), (3, 1))"
+  },
+  {
+    "mask": "0xccffccffccffccffccffccffccffccff",
+    "name": "or((1, 0), (3, 1))"
+  },
+  {
+    "mask": "0xcc33cc33cc33cc33cc33cc33cc33cc33",
+    "name": "parity((1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x33003300330033003300330033003300",
+    "name": "and((1, 1), (3, 0))"
+  },
+  {
+    "mask": "0xff33ff33ff33ff33ff33ff33ff33ff33",
+    "name": "or((1, 1), (3, 0))"
+  },
+  {
+    "mask": "0x330033003300330033003300330033",
+    "name": "and((1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x33ff33ff33ff33ff33ff33ff33ff33ff",
+    "name": "or((1, 1), (3, 1))"
+  },
+  {
+    "mask": "0xcccc0000cccc0000cccc0000cccc0000",
+    "name": "and((1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffccccffffccccffffccccffffcccc",
+    "name": "or((1, 0), (4, 0))"
+  },
+  {
+    "mask": "0x3333cccc3333cccc3333cccc3333cccc",
+    "name": "parity((1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xcccc0000cccc0000cccc0000cccc",
+    "name": "and((1, 0), (4, 1))"
+  },
+  {
+    "mask": "0xccccffffccccffffccccffffccccffff",
+    "name": "or((1, 0), (4, 1))"
+  },
+  {
+    "mask": "0xcccc3333cccc3333cccc3333cccc3333",
+    "name": "parity((1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x33330000333300003333000033330000",
+    "name": "and((1, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff3333ffff3333ffff3333ffff3333",
+    "name": "or((1, 1), (4, 0))"
+  },
+  {
+    "mask": "0x3333000033330000333300003333",
+    "name": "and((1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x3333ffff3333ffff3333ffff3333ffff",
+    "name": "or((1, 1), (4, 1))"
+  },
+  {
+    "mask": "0xcccccccc00000000cccccccc00000000",
+    "name": "and((1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffccccccccffffffffcccccccc",
+    "name": "or((1, 0), (5, 0))"
+  },
+  {
+    "mask": "0x33333333cccccccc33333333cccccccc",
+    "name": "parity((1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xcccccccc00000000cccccccc",
+    "name": "and((1, 0), (5, 1))"
+  },
+  {
+    "mask": "0xccccccccffffffffccccccccffffffff",
+    "name": "or((1, 0), (5, 1))"
+  },
+  {
+    "mask": "0xcccccccc33333333cccccccc33333333",
+    "name": "parity((1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x33333333000000003333333300000000",
+    "name": "and((1, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff33333333ffffffff33333333",
+    "name": "or((1, 1), (5, 0))"
+  },
+  {
+    "mask": "0x333333330000000033333333",
+    "name": "and((1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x33333333ffffffff33333333ffffffff",
+    "name": "or((1, 1), (5, 1))"
+  },
+  {
+    "mask": "0xcccccccccccccccc0000000000000000",
+    "name": "and((1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffcccccccccccccccc",
+    "name": "or((1, 0), (6, 0))"
+  },
+  {
+    "mask": "0x3333333333333333cccccccccccccccc",
+    "name": "parity((1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xcccccccccccccccc",
+    "name": "and((1, 0), (6, 1))"
+  },
+  {
+    "mask": "0xccccccccccccccccffffffffffffffff",
+    "name": "or((1, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcccccccccccccccc3333333333333333",
+    "name": "parity((1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x33333333333333330000000000000000",
+    "name": "and((1, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff3333333333333333",
+    "name": "or((1, 1), (6, 0))"
+  },
+  {
+    "mask": "0x3333333333333333",
+    "name": "and((1, 1), (6, 1))"
+  },
+  {
+    "mask": "0x3333333333333333ffffffffffffffff",
+    "name": "or((1, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f000f000f000f000f000",
+    "name": "and((2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fff0fff0fff0fff0fff0",
+    "name": "or((2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff00ff00ff00ff00ff0",
+    "name": "parity((2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xf000f000f000f000f000f000f000f0",
+    "name": "and((2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xf0fff0fff0fff0fff0fff0fff0fff0ff",
+    "name": "or((2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xf00ff00ff00ff00ff00ff00ff00ff00f",
+    "name": "parity((2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f000f000f000f000f00",
+    "name": "and((2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xff0fff0fff0fff0fff0fff0fff0fff0f",
+    "name": "or((2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xf000f000f000f000f000f000f000f",
+    "name": "and((2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fff0fff0fff0fff0fff",
+    "name": "or((2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000f0f00000f0f00000",
+    "name": "and((2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfffff0f0fffff0f0fffff0f0fffff0f0",
+    "name": "or((2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf0ff0f00f0ff0f00f0ff0f00f0ff0f0",
+    "name": "parity((2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000f0f00000f0f0",
+    "name": "and((2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf0f0fffff0f0fffff0f0fffff0f0ffff",
+    "name": "or((2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf0f00f0ff0f00f0ff0f00f0ff0f00f0f",
+    "name": "parity((2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000f0f00000f0f0000",
+    "name": "and((2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff0f0fffff0f0fffff0f0fffff0f0f",
+    "name": "or((2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000f0f00000f0f",
+    "name": "and((2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf0fffff0f0fffff0f0fffff0f0fffff",
+    "name": "or((2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000f0f0f0f000000000",
+    "name": "and((2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffff0f0f0f0fffffffff0f0f0f0",
+    "name": "or((2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0f0ff0f0f0f00f0f0f0ff0f0f0f0",
+    "name": "parity((2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000f0f0f0f0",
+    "name": "and((2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0fffffffff0f0f0f0ffffffff",
+    "name": "or((2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f00f0f0f0ff0f0f0f00f0f0f0f",
+    "name": "parity((2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000f0f0f0f00000000",
+    "name": "and((2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff0f0f0f0fffffffff0f0f0f0f",
+    "name": "or((2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000f0f0f0f",
+    "name": "and((2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0f0fffffffff0f0f0f0fffffffff",
+    "name": "or((2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f00000000000000000",
+    "name": "and((2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffff0f0f0f0f0f0f0f0",
+    "name": "or((2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0ff0f0f0f0f0f0f0f0",
+    "name": "parity((2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f0",
+    "name": "and((2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f0ffffffffffffffff",
+    "name": "or((2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f00f0f0f0f0f0f0f0f",
+    "name": "parity((2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f0000000000000000",
+    "name": "and((2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff0f0f0f0f0f0f0f0f",
+    "name": "or((2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f",
+    "name": "and((2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0fffffffffffffffff",
+    "name": "or((2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff000000ff000000ff000000",
+    "name": "and((3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffff00ffffff00ffffff00ffffff00",
+    "name": "or((3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffff0000ffff0000ffff0000ffff00",
+    "name": "parity((3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xff000000ff000000ff000000ff00",
+    "name": "and((3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xff00ffffff00ffffff00ffffff00ffff",
+    "name": "or((3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xff0000ffff0000ffff0000ffff0000ff",
+    "name": "parity((3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xff000000ff000000ff000000ff0000",
+    "name": "and((3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff00ffffff00ffffff00ffffff00ff",
+    "name": "or((3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xff000000ff000000ff000000ff",
+    "name": "and((3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xffffff00ffffff00ffffff00ffffff",
+    "name": "or((3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xff00ff0000000000ff00ff0000000000",
+    "name": "and((3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffff00ff00ffffffffff00ff00",
+    "name": "or((3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff00ffff00ff0000ff00ffff00ff00",
+    "name": "parity((3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff00ff0000000000ff00ff00",
+    "name": "and((3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff00ff00ffffffffff00ff00ffffffff",
+    "name": "or((3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff00ff0000ff00ffff00ff0000ff00ff",
+    "name": "parity((3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff00ff0000000000ff00ff00000000",
+    "name": "and((3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff00ff00ffffffffff00ff00ff",
+    "name": "or((3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xff00ff0000000000ff00ff",
+    "name": "and((3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff00ffffffffff00ff00ffffffffff",
+    "name": "or((3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff000000000000000000",
+    "name": "and((3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffff00ff00ff00ff00",
+    "name": "or((3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff00ff00ffff00ff00ff00ff00",
+    "name": "parity((3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff00",
+    "name": "and((3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff00ffffffffffffffff",
+    "name": "or((3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff0000ff00ff00ff00ff",
+    "name": "parity((3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff0000000000000000",
+    "name": "and((3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff00ff00ff00ff00ff",
+    "name": "or((3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff",
+    "name": "and((3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ffffffffffffffffff",
+    "name": "or((3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff000000000000ffff000000000000",
+    "name": "and((4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffff0000ffffffffffff0000",
+    "name": "or((4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff00000000ffffffff0000",
+    "name": "parity((4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff000000000000ffff0000",
+    "name": "and((4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff0000ffffffffffff0000ffffffff",
+    "name": "or((4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff00000000ffffffff00000000ffff",
+    "name": "parity((4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff000000000000ffff00000000",
+    "name": "and((4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff0000ffffffffffff0000ffff",
+    "name": "or((4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffff000000000000ffff",
+    "name": "and((4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xffffffffffff0000ffffffffffff",
+    "name": "or((4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xffff0000ffff00000000000000000000",
+    "name": "and((4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffff0000ffff0000",
+    "name": "or((4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff0000ffffffff0000ffff0000",
+    "name": "parity((4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff0000ffff0000",
+    "name": "and((4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffff0000ffffffffffffffff",
+    "name": "or((4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffff00000000ffff0000ffff",
+    "name": "parity((4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffff0000000000000000",
+    "name": "and((4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff0000ffff0000ffff",
+    "name": "or((4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffff0000ffff",
+    "name": "and((4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffffffffffffffffffff",
+    "name": "or((4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff000000000000000000000000",
+    "name": "and((5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffff00000000",
+    "name": "or((5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff00000000",
+    "name": "parity((5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff00000000",
+    "name": "and((5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff00000000ffffffffffffffff",
+    "name": "or((5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff0000000000000000ffffffff",
+    "name": "parity((5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff0000000000000000",
+    "name": "and((5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff00000000ffffffff",
+    "name": "or((5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff",
+    "name": "and((5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffff",
+    "name": "or((5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x80808080808080808080808080808080",
+    "name": "and((0, 0), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xfefefefefefefefefefefefefefefefe",
+    "name": "or((0, 0), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0x96969696969696969696969696969696",
+    "name": "parity((0, 0), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xe8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8",
+    "name": "majority((0, 0), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xd8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8",
+    "name": "mux((0, 0), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0x8080808080808080808080808080808",
+    "name": "and((0, 0), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0xefefefefefefefefefefefefefefefef",
+    "name": "or((0, 0), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x69696969696969696969696969696969",
+    "name": "parity((0, 0), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e",
+    "name": "majority((0, 0), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d8d",
+    "name": "mux((0, 0), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x20202020202020202020202020202020",
+    "name": "and((0, 0), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0xfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfb",
+    "name": "or((0, 0), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+    "name": "majority((0, 0), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0x72727272727272727272727272727272",
+    "name": "mux((0, 0), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0x2020202020202020202020202020202",
+    "name": "and((0, 0), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0xbfbfbfbfbfbfbfbfbfbfbfbfbfbfbfbf",
+    "name": "or((0, 0), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b",
+    "name": "majority((0, 0), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x27272727272727272727272727272727",
+    "name": "mux((0, 0), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x40404040404040404040404040404040",
+    "name": "and((0, 1), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfd",
+    "name": "or((0, 1), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xd4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "name": "majority((0, 1), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0xe4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4",
+    "name": "mux((0, 1), (1, 0), (2, 0))"
+  },
+  {
+    "mask": "0x4040404040404040404040404040404",
+    "name": "and((0, 1), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0xdfdfdfdfdfdfdfdfdfdfdfdfdfdfdfdf",
+    "name": "or((0, 1), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+    "name": "majority((0, 1), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e4e",
+    "name": "mux((0, 1), (1, 0), (2, 1))"
+  },
+  {
+    "mask": "0x10101010101010101010101010101010",
+    "name": "and((0, 1), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0xf7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7",
+    "name": "or((0, 1), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0x71717171717171717171717171717171",
+    "name": "majority((0, 1), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0xb1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1",
+    "name": "mux((0, 1), (1, 1), (2, 0))"
+  },
+  {
+    "mask": "0x1010101010101010101010101010101",
+    "name": "and((0, 1), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f7f",
+    "name": "or((0, 1), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x17171717171717171717171717171717",
+    "name": "majority((0, 1), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b",
+    "name": "mux((0, 1), (1, 1), (2, 1))"
+  },
+  {
+    "mask": "0x88008800880088008800880088008800",
+    "name": "and((0, 0), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xffeeffeeffeeffeeffeeffeeffeeffee",
+    "name": "or((0, 0), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0x99669966996699669966996699669966",
+    "name": "parity((0, 0), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xee88ee88ee88ee88ee88ee88ee88ee88",
+    "name": "majority((0, 0), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xdd88dd88dd88dd88dd88dd88dd88dd88",
+    "name": "mux((0, 0), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0x880088008800880088008800880088",
+    "name": "and((0, 0), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0xeeffeeffeeffeeffeeffeeffeeffeeff",
+    "name": "or((0, 0), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x66996699669966996699669966996699",
+    "name": "parity((0, 0), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x88ee88ee88ee88ee88ee88ee88ee88ee",
+    "name": "majority((0, 0), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x88dd88dd88dd88dd88dd88dd88dd88dd",
+    "name": "mux((0, 0), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x22002200220022002200220022002200",
+    "name": "and((0, 0), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0xffbbffbbffbbffbbffbbffbbffbbffbb",
+    "name": "or((0, 0), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0xbb22bb22bb22bb22bb22bb22bb22bb22",
+    "name": "majority((0, 0), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0x77227722772277227722772277227722",
+    "name": "mux((0, 0), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0x220022002200220022002200220022",
+    "name": "and((0, 0), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0xbbffbbffbbffbbffbbffbbffbbffbbff",
+    "name": "or((0, 0), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x22bb22bb22bb22bb22bb22bb22bb22bb",
+    "name": "majority((0, 0), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x22772277227722772277227722772277",
+    "name": "mux((0, 0), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x44004400440044004400440044004400",
+    "name": "and((0, 1), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xffddffddffddffddffddffddffddffdd",
+    "name": "or((0, 1), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xdd44dd44dd44dd44dd44dd44dd44dd44",
+    "name": "majority((0, 1), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0xee44ee44ee44ee44ee44ee44ee44ee44",
+    "name": "mux((0, 1), (1, 0), (3, 0))"
+  },
+  {
+    "mask": "0x440044004400440044004400440044",
+    "name": "and((0, 1), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0xddffddffddffddffddffddffddffddff",
+    "name": "or((0, 1), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x44dd44dd44dd44dd44dd44dd44dd44dd",
+    "name": "majority((0, 1), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x44ee44ee44ee44ee44ee44ee44ee44ee",
+    "name": "mux((0, 1), (1, 0), (3, 1))"
+  },
+  {
+    "mask": "0x11001100110011001100110011001100",
+    "name": "and((0, 1), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0xff77ff77ff77ff77ff77ff77ff77ff77",
+    "name": "or((0, 1), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0x77117711771177117711771177117711",
+    "name": "majority((0, 1), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0xbb11bb11bb11bb11bb11bb11bb11bb11",
+    "name": "mux((0, 1), (1, 1), (3, 0))"
+  },
+  {
+    "mask": "0x110011001100110011001100110011",
+    "name": "and((0, 1), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x77ff77ff77ff77ff77ff77ff77ff77ff",
+    "name": "or((0, 1), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x11771177117711771177117711771177",
+    "name": "majority((0, 1), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x11bb11bb11bb11bb11bb11bb11bb11bb",
+    "name": "mux((0, 1), (1, 1), (3, 1))"
+  },
+  {
+    "mask": "0x88880000888800008888000088880000",
+    "name": "and((0, 0), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffeeeeffffeeeeffffeeeeffffeeee",
+    "name": "or((0, 0), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0x99996666999966669999666699996666",
+    "name": "parity((0, 0), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xeeee8888eeee8888eeee8888eeee8888",
+    "name": "majority((0, 0), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xdddd8888dddd8888dddd8888dddd8888",
+    "name": "mux((0, 0), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0x8888000088880000888800008888",
+    "name": "and((0, 0), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0xeeeeffffeeeeffffeeeeffffeeeeffff",
+    "name": "or((0, 0), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x66669999666699996666999966669999",
+    "name": "parity((0, 0), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x8888eeee8888eeee8888eeee8888eeee",
+    "name": "majority((0, 0), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x8888dddd8888dddd8888dddd8888dddd",
+    "name": "mux((0, 0), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x22220000222200002222000022220000",
+    "name": "and((0, 0), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffffbbbbffffbbbbffffbbbbffffbbbb",
+    "name": "or((0, 0), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0xbbbb2222bbbb2222bbbb2222bbbb2222",
+    "name": "majority((0, 0), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0x77772222777722227777222277772222",
+    "name": "mux((0, 0), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0x2222000022220000222200002222",
+    "name": "and((0, 0), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0xbbbbffffbbbbffffbbbbffffbbbbffff",
+    "name": "or((0, 0), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x2222bbbb2222bbbb2222bbbb2222bbbb",
+    "name": "majority((0, 0), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x22227777222277772222777722227777",
+    "name": "mux((0, 0), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x44440000444400004444000044440000",
+    "name": "and((0, 1), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffddddffffddddffffddddffffdddd",
+    "name": "or((0, 1), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xdddd4444dddd4444dddd4444dddd4444",
+    "name": "majority((0, 1), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0xeeee4444eeee4444eeee4444eeee4444",
+    "name": "mux((0, 1), (1, 0), (4, 0))"
+  },
+  {
+    "mask": "0x4444000044440000444400004444",
+    "name": "and((0, 1), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0xddddffffddddffffddddffffddddffff",
+    "name": "or((0, 1), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x4444dddd4444dddd4444dddd4444dddd",
+    "name": "majority((0, 1), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x4444eeee4444eeee4444eeee4444eeee",
+    "name": "mux((0, 1), (1, 0), (4, 1))"
+  },
+  {
+    "mask": "0x11110000111100001111000011110000",
+    "name": "and((0, 1), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff7777ffff7777ffff7777ffff7777",
+    "name": "or((0, 1), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0x77771111777711117777111177771111",
+    "name": "majority((0, 1), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0xbbbb1111bbbb1111bbbb1111bbbb1111",
+    "name": "mux((0, 1), (1, 1), (4, 0))"
+  },
+  {
+    "mask": "0x1111000011110000111100001111",
+    "name": "and((0, 1), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x7777ffff7777ffff7777ffff7777ffff",
+    "name": "or((0, 1), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x11117777111177771111777711117777",
+    "name": "majority((0, 1), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x1111bbbb1111bbbb1111bbbb1111bbbb",
+    "name": "mux((0, 1), (1, 1), (4, 1))"
+  },
+  {
+    "mask": "0x88888888000000008888888800000000",
+    "name": "and((0, 0), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffeeeeeeeeffffffffeeeeeeee",
+    "name": "or((0, 0), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0x99999999666666669999999966666666",
+    "name": "parity((0, 0), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xeeeeeeee88888888eeeeeeee88888888",
+    "name": "majority((0, 0), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xdddddddd88888888dddddddd88888888",
+    "name": "mux((0, 0), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0x888888880000000088888888",
+    "name": "and((0, 0), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0xeeeeeeeeffffffffeeeeeeeeffffffff",
+    "name": "or((0, 0), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x66666666999999996666666699999999",
+    "name": "parity((0, 0), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x88888888eeeeeeee88888888eeeeeeee",
+    "name": "majority((0, 0), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x88888888dddddddd88888888dddddddd",
+    "name": "mux((0, 0), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x22222222000000002222222200000000",
+    "name": "and((0, 0), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffbbbbbbbbffffffffbbbbbbbb",
+    "name": "or((0, 0), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0xbbbbbbbb22222222bbbbbbbb22222222",
+    "name": "majority((0, 0), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0x77777777222222227777777722222222",
+    "name": "mux((0, 0), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0x222222220000000022222222",
+    "name": "and((0, 0), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0xbbbbbbbbffffffffbbbbbbbbffffffff",
+    "name": "or((0, 0), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x22222222bbbbbbbb22222222bbbbbbbb",
+    "name": "majority((0, 0), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x22222222777777772222222277777777",
+    "name": "mux((0, 0), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x44444444000000004444444400000000",
+    "name": "and((0, 1), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffddddddddffffffffdddddddd",
+    "name": "or((0, 1), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xdddddddd44444444dddddddd44444444",
+    "name": "majority((0, 1), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0xeeeeeeee44444444eeeeeeee44444444",
+    "name": "mux((0, 1), (1, 0), (5, 0))"
+  },
+  {
+    "mask": "0x444444440000000044444444",
+    "name": "and((0, 1), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0xddddddddffffffffddddddddffffffff",
+    "name": "or((0, 1), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x44444444dddddddd44444444dddddddd",
+    "name": "majority((0, 1), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x44444444eeeeeeee44444444eeeeeeee",
+    "name": "mux((0, 1), (1, 0), (5, 1))"
+  },
+  {
+    "mask": "0x11111111000000001111111100000000",
+    "name": "and((0, 1), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff77777777ffffffff77777777",
+    "name": "or((0, 1), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0x77777777111111117777777711111111",
+    "name": "majority((0, 1), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0xbbbbbbbb11111111bbbbbbbb11111111",
+    "name": "mux((0, 1), (1, 1), (5, 0))"
+  },
+  {
+    "mask": "0x111111110000000011111111",
+    "name": "and((0, 1), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x77777777ffffffff77777777ffffffff",
+    "name": "or((0, 1), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x11111111777777771111111177777777",
+    "name": "majority((0, 1), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x11111111bbbbbbbb11111111bbbbbbbb",
+    "name": "mux((0, 1), (1, 1), (5, 1))"
+  },
+  {
+    "mask": "0x88888888888888880000000000000000",
+    "name": "and((0, 0), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffeeeeeeeeeeeeeeee",
+    "name": "or((0, 0), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0x99999999999999996666666666666666",
+    "name": "parity((0, 0), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xeeeeeeeeeeeeeeee8888888888888888",
+    "name": "majority((0, 0), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xdddddddddddddddd8888888888888888",
+    "name": "mux((0, 0), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0x8888888888888888",
+    "name": "and((0, 0), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0xeeeeeeeeeeeeeeeeffffffffffffffff",
+    "name": "or((0, 0), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x66666666666666669999999999999999",
+    "name": "parity((0, 0), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x8888888888888888eeeeeeeeeeeeeeee",
+    "name": "majority((0, 0), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x8888888888888888dddddddddddddddd",
+    "name": "mux((0, 0), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x22222222222222220000000000000000",
+    "name": "and((0, 0), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffbbbbbbbbbbbbbbbb",
+    "name": "or((0, 0), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0xbbbbbbbbbbbbbbbb2222222222222222",
+    "name": "majority((0, 0), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0x77777777777777772222222222222222",
+    "name": "mux((0, 0), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0x2222222222222222",
+    "name": "and((0, 0), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0xbbbbbbbbbbbbbbbbffffffffffffffff",
+    "name": "or((0, 0), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0x2222222222222222bbbbbbbbbbbbbbbb",
+    "name": "majority((0, 0), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0x22222222222222227777777777777777",
+    "name": "mux((0, 0), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0x44444444444444440000000000000000",
+    "name": "and((0, 1), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffdddddddddddddddd",
+    "name": "or((0, 1), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xdddddddddddddddd4444444444444444",
+    "name": "majority((0, 1), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0xeeeeeeeeeeeeeeee4444444444444444",
+    "name": "mux((0, 1), (1, 0), (6, 0))"
+  },
+  {
+    "mask": "0x4444444444444444",
+    "name": "and((0, 1), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0xddddddddddddddddffffffffffffffff",
+    "name": "or((0, 1), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x4444444444444444dddddddddddddddd",
+    "name": "majority((0, 1), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x4444444444444444eeeeeeeeeeeeeeee",
+    "name": "mux((0, 1), (1, 0), (6, 1))"
+  },
+  {
+    "mask": "0x11111111111111110000000000000000",
+    "name": "and((0, 1), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff7777777777777777",
+    "name": "or((0, 1), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0x77777777777777771111111111111111",
+    "name": "majority((0, 1), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0xbbbbbbbbbbbbbbbb1111111111111111",
+    "name": "mux((0, 1), (1, 1), (6, 0))"
+  },
+  {
+    "mask": "0x1111111111111111",
+    "name": "and((0, 1), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0x7777777777777777ffffffffffffffff",
+    "name": "or((0, 1), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0x11111111111111117777777777777777",
+    "name": "majority((0, 1), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0x1111111111111111bbbbbbbbbbbbbbbb",
+    "name": "mux((0, 1), (1, 1), (6, 1))"
+  },
+  {
+    "mask": "0xa000a000a000a000a000a000a000a000",
+    "name": "and((0, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfffafffafffafffafffafffafffafffa",
+    "name": "or((0, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xa55aa55aa55aa55aa55aa55aa55aa55a",
+    "name": "parity((0, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfaa0faa0faa0faa0faa0faa0faa0faa0",
+    "name": "majority((0, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xf5a0f5a0f5a0f5a0f5a0f5a0f5a0f5a0",
+    "name": "mux((0, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xa000a000a000a000a000a000a000a0",
+    "name": "and((0, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xfafffafffafffafffafffafffafffaff",
+    "name": "or((0, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x5aa55aa55aa55aa55aa55aa55aa55aa5",
+    "name": "parity((0, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xa0faa0faa0faa0faa0faa0faa0faa0fa",
+    "name": "majority((0, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xa0f5a0f5a0f5a0f5a0f5a0f5a0f5a0f5",
+    "name": "mux((0, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xa000a000a000a000a000a000a000a00",
+    "name": "and((0, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xffafffafffafffafffafffafffafffaf",
+    "name": "or((0, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xaf0aaf0aaf0aaf0aaf0aaf0aaf0aaf0a",
+    "name": "majority((0, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0x5f0a5f0a5f0a5f0a5f0a5f0a5f0a5f0a",
+    "name": "mux((0, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xa000a000a000a000a000a000a000a",
+    "name": "and((0, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xafffafffafffafffafffafffafffafff",
+    "name": "or((0, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xaaf0aaf0aaf0aaf0aaf0aaf0aaf0aaf",
+    "name": "majority((0, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xa5f0a5f0a5f0a5f0a5f0a5f0a5f0a5f",
+    "name": "mux((0, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x50005000500050005000500050005000",
+    "name": "and((0, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfff5fff5fff5fff5fff5fff5fff5fff5",
+    "name": "or((0, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xf550f550f550f550f550f550f550f550",
+    "name": "majority((0, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfa50fa50fa50fa50fa50fa50fa50fa50",
+    "name": "mux((0, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0x500050005000500050005000500050",
+    "name": "and((0, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xf5fff5fff5fff5fff5fff5fff5fff5ff",
+    "name": "or((0, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x50f550f550f550f550f550f550f550f5",
+    "name": "majority((0, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x50fa50fa50fa50fa50fa50fa50fa50fa",
+    "name": "mux((0, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x5000500050005000500050005000500",
+    "name": "and((0, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xff5fff5fff5fff5fff5fff5fff5fff5f",
+    "name": "or((0, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0x5f055f055f055f055f055f055f055f05",
+    "name": "majority((0, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xaf05af05af05af05af05af05af05af05",
+    "name": "mux((0, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0x50005000500050005000500050005",
+    "name": "and((0, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x5fff5fff5fff5fff5fff5fff5fff5fff",
+    "name": "or((0, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x55f055f055f055f055f055f055f055f",
+    "name": "majority((0, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x5af05af05af05af05af05af05af05af",
+    "name": "mux((0, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xa0a00000a0a00000a0a00000a0a00000",
+    "name": "and((0, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfffffafafffffafafffffafafffffafa",
+    "name": "or((0, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xa5a55a5aa5a55a5aa5a55a5aa5a55a5a",
+    "name": "parity((0, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfafaa0a0fafaa0a0fafaa0a0fafaa0a0",
+    "name": "majority((0, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf5f5a0a0f5f5a0a0f5f5a0a0f5f5a0a0",
+    "name": "mux((0, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xa0a00000a0a00000a0a00000a0a0",
+    "name": "and((0, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xfafafffffafafffffafafffffafaffff",
+    "name": "or((0, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x5a5aa5a55a5aa5a55a5aa5a55a5aa5a5",
+    "name": "parity((0, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xa0a0fafaa0a0fafaa0a0fafaa0a0fafa",
+    "name": "majority((0, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xa0a0f5f5a0a0f5f5a0a0f5f5a0a0f5f5",
+    "name": "mux((0, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xa0a00000a0a00000a0a00000a0a0000",
+    "name": "and((0, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffffafafffffafafffffafafffffafaf",
+    "name": "or((0, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xafaf0a0aafaf0a0aafaf0a0aafaf0a0a",
+    "name": "majority((0, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0x5f5f0a0a5f5f0a0a5f5f0a0a5f5f0a0a",
+    "name": "mux((0, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xa0a00000a0a00000a0a00000a0a",
+    "name": "and((0, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xafafffffafafffffafafffffafafffff",
+    "name": "or((0, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xa0aafaf0a0aafaf0a0aafaf0a0aafaf",
+    "name": "majority((0, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xa0a5f5f0a0a5f5f0a0a5f5f0a0a5f5f",
+    "name": "mux((0, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x50500000505000005050000050500000",
+    "name": "and((0, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfffff5f5fffff5f5fffff5f5fffff5f5",
+    "name": "or((0, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf5f55050f5f55050f5f55050f5f55050",
+    "name": "majority((0, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfafa5050fafa5050fafa5050fafa5050",
+    "name": "mux((0, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0x5050000050500000505000005050",
+    "name": "and((0, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf5f5fffff5f5fffff5f5fffff5f5ffff",
+    "name": "or((0, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x5050f5f55050f5f55050f5f55050f5f5",
+    "name": "majority((0, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x5050fafa5050fafa5050fafa5050fafa",
+    "name": "mux((0, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x5050000050500000505000005050000",
+    "name": "and((0, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff5f5fffff5f5fffff5f5fffff5f5f",
+    "name": "or((0, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0x5f5f05055f5f05055f5f05055f5f0505",
+    "name": "majority((0, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xafaf0505afaf0505afaf0505afaf0505",
+    "name": "mux((0, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0x505000005050000050500000505",
+    "name": "and((0, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x5f5fffff5f5fffff5f5fffff5f5fffff",
+    "name": "or((0, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x5055f5f05055f5f05055f5f05055f5f",
+    "name": "majority((0, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x505afaf0505afaf0505afaf0505afaf",
+    "name": "mux((0, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a000000000a0a0a0a000000000",
+    "name": "and((0, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffffafafafafffffffffafafafa",
+    "name": "or((0, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xa5a5a5a55a5a5a5aa5a5a5a55a5a5a5a",
+    "name": "parity((0, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfafafafaa0a0a0a0fafafafaa0a0a0a0",
+    "name": "majority((0, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf5f5f5f5a0a0a0a0f5f5f5f5a0a0a0a0",
+    "name": "mux((0, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xa0a0a0a000000000a0a0a0a0",
+    "name": "and((0, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xfafafafafffffffffafafafaffffffff",
+    "name": "or((0, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x5a5a5a5aa5a5a5a55a5a5a5aa5a5a5a5",
+    "name": "parity((0, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0fafafafaa0a0a0a0fafafafa",
+    "name": "majority((0, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0f5f5f5f5a0a0a0a0f5f5f5f5",
+    "name": "mux((0, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a000000000a0a0a0a00000000",
+    "name": "and((0, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffafafafafffffffffafafafaf",
+    "name": "or((0, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xafafafaf0a0a0a0aafafafaf0a0a0a0a",
+    "name": "majority((0, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0x5f5f5f5f0a0a0a0a5f5f5f5f0a0a0a0a",
+    "name": "mux((0, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xa0a0a0a000000000a0a0a0a",
+    "name": "and((0, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xafafafafffffffffafafafafffffffff",
+    "name": "or((0, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xa0a0a0aafafafaf0a0a0a0aafafafaf",
+    "name": "majority((0, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a5f5f5f5f0a0a0a0a5f5f5f5f",
+    "name": "mux((0, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x50505050000000005050505000000000",
+    "name": "and((0, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffff5f5f5f5fffffffff5f5f5f5",
+    "name": "or((0, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf5f5f5f550505050f5f5f5f550505050",
+    "name": "majority((0, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfafafafa50505050fafafafa50505050",
+    "name": "mux((0, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0x505050500000000050505050",
+    "name": "and((0, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf5f5f5f5fffffffff5f5f5f5ffffffff",
+    "name": "or((0, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x50505050f5f5f5f550505050f5f5f5f5",
+    "name": "majority((0, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x50505050fafafafa50505050fafafafa",
+    "name": "mux((0, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x5050505000000000505050500000000",
+    "name": "and((0, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff5f5f5f5fffffffff5f5f5f5f",
+    "name": "or((0, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0x5f5f5f5f050505055f5f5f5f05050505",
+    "name": "majority((0, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xafafafaf05050505afafafaf05050505",
+    "name": "mux((0, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0x50505050000000005050505",
+    "name": "and((0, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x5f5f5f5fffffffff5f5f5f5fffffffff",
+    "name": "or((0, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x50505055f5f5f5f050505055f5f5f5f",
+    "name": "majority((0, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x5050505afafafaf05050505afafafaf",
+    "name": "mux((0, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a00000000000000000",
+    "name": "and((0, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffffafafafafafafafa",
+    "name": "or((0, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xa5a5a5a5a5a5a5a55a5a5a5a5a5a5a5a",
+    "name": "parity((0, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfafafafafafafafaa0a0a0a0a0a0a0a0",
+    "name": "majority((0, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf5f5f5f5f5f5f5f5a0a0a0a0a0a0a0a0",
+    "name": "mux((0, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a0",
+    "name": "and((0, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xfafafafafafafafaffffffffffffffff",
+    "name": "or((0, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5a5a5a5a5a5a5a5aa5a5a5a5a5a5a5a5",
+    "name": "parity((0, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a0fafafafafafafafa",
+    "name": "majority((0, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a0f5f5f5f5f5f5f5f5",
+    "name": "mux((0, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a0000000000000000",
+    "name": "and((0, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffafafafafafafafaf",
+    "name": "or((0, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xafafafafafafafaf0a0a0a0a0a0a0a0a",
+    "name": "majority((0, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0x5f5f5f5f5f5f5f5f0a0a0a0a0a0a0a0a",
+    "name": "mux((0, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a",
+    "name": "and((0, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xafafafafafafafafffffffffffffffff",
+    "name": "or((0, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0aafafafafafafafaf",
+    "name": "majority((0, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xa0a0a0a0a0a0a0a5f5f5f5f5f5f5f5f",
+    "name": "mux((0, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x50505050505050500000000000000000",
+    "name": "and((0, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffff5f5f5f5f5f5f5f5",
+    "name": "or((0, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf5f5f5f5f5f5f5f55050505050505050",
+    "name": "majority((0, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfafafafafafafafa5050505050505050",
+    "name": "mux((0, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0x5050505050505050",
+    "name": "and((0, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf5f5f5f5f5f5f5f5ffffffffffffffff",
+    "name": "or((0, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5050505050505050f5f5f5f5f5f5f5f5",
+    "name": "majority((0, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5050505050505050fafafafafafafafa",
+    "name": "mux((0, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5050505050505050000000000000000",
+    "name": "and((0, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff5f5f5f5f5f5f5f5f",
+    "name": "or((0, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0x5f5f5f5f5f5f5f5f0505050505050505",
+    "name": "majority((0, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xafafafafafafafaf0505050505050505",
+    "name": "mux((0, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0x505050505050505",
+    "name": "and((0, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x5f5f5f5f5f5f5f5fffffffffffffffff",
+    "name": "or((0, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x5050505050505055f5f5f5f5f5f5f5f",
+    "name": "majority((0, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x505050505050505afafafafafafafaf",
+    "name": "mux((0, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaa000000aa000000aa000000aa000000",
+    "name": "and((0, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffffaaffffffaaffffffaaffffffaa",
+    "name": "or((0, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xaa5555aaaa5555aaaa5555aaaa5555aa",
+    "name": "parity((0, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffaaaa00ffaaaa00ffaaaa00ffaaaa00",
+    "name": "majority((0, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xff55aa00ff55aa00ff55aa00ff55aa00",
+    "name": "mux((0, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xaa000000aa000000aa000000aa00",
+    "name": "and((0, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xffaaffffffaaffffffaaffffffaaffff",
+    "name": "or((0, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x55aaaa5555aaaa5555aaaa5555aaaa55",
+    "name": "parity((0, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xaa00ffaaaa00ffaaaa00ffaaaa00ffaa",
+    "name": "majority((0, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xaa00ff55aa00ff55aa00ff55aa00ff55",
+    "name": "mux((0, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xaa000000aa000000aa000000aa0000",
+    "name": "and((0, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffffaaffffffaaffffffaaffffffaaff",
+    "name": "or((0, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xaaff00aaaaff00aaaaff00aaaaff00aa",
+    "name": "majority((0, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0x55ff00aa55ff00aa55ff00aa55ff00aa",
+    "name": "mux((0, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xaa000000aa000000aa000000aa",
+    "name": "and((0, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xaaffffffaaffffffaaffffffaaffffff",
+    "name": "or((0, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xaaaaff00aaaaff00aaaaff00aaaaff",
+    "name": "majority((0, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xaa55ff00aa55ff00aa55ff00aa55ff",
+    "name": "mux((0, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x55000000550000005500000055000000",
+    "name": "and((0, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffff55ffffff55ffffff55ffffff55",
+    "name": "or((0, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xff555500ff555500ff555500ff555500",
+    "name": "majority((0, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffaa5500ffaa5500ffaa5500ffaa5500",
+    "name": "mux((0, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0x5500000055000000550000005500",
+    "name": "and((0, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xff55ffffff55ffffff55ffffff55ffff",
+    "name": "or((0, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x5500ff555500ff555500ff555500ff55",
+    "name": "majority((0, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x5500ffaa5500ffaa5500ffaa5500ffaa",
+    "name": "mux((0, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x550000005500000055000000550000",
+    "name": "and((0, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff55ffffff55ffffff55ffffff55ff",
+    "name": "or((0, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0x55ff005555ff005555ff005555ff0055",
+    "name": "majority((0, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xaaff0055aaff0055aaff0055aaff0055",
+    "name": "mux((0, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0x55000000550000005500000055",
+    "name": "and((0, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x55ffffff55ffffff55ffffff55ffffff",
+    "name": "or((0, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x5555ff005555ff005555ff005555ff",
+    "name": "majority((0, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x55aaff0055aaff0055aaff0055aaff",
+    "name": "mux((0, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xaa00aa0000000000aa00aa0000000000",
+    "name": "and((0, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffaaffaaffffffffffaaffaa",
+    "name": "or((0, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xaa55aa5555aa55aaaa55aa5555aa55aa",
+    "name": "parity((0, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffaaffaaaa00aa00ffaaffaaaa00aa00",
+    "name": "majority((0, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff55ff55aa00aa00ff55ff55aa00aa00",
+    "name": "mux((0, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xaa00aa0000000000aa00aa00",
+    "name": "and((0, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffaaffaaffffffffffaaffaaffffffff",
+    "name": "or((0, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x55aa55aaaa55aa5555aa55aaaa55aa55",
+    "name": "parity((0, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaa00aa00ffaaffaaaa00aa00ffaaffaa",
+    "name": "majority((0, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaa00aa00ff55ff55aa00aa00ff55ff55",
+    "name": "mux((0, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaa00aa0000000000aa00aa00000000",
+    "name": "and((0, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffaaffaaffffffffffaaffaaff",
+    "name": "or((0, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xaaffaaff00aa00aaaaffaaff00aa00aa",
+    "name": "majority((0, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0x55ff55ff00aa00aa55ff55ff00aa00aa",
+    "name": "mux((0, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xaa00aa0000000000aa00aa",
+    "name": "and((0, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaaffaaffffffffffaaffaaffffffffff",
+    "name": "or((0, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaa00aaaaffaaff00aa00aaaaffaaff",
+    "name": "majority((0, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaa00aa55ff55ff00aa00aa55ff55ff",
+    "name": "mux((0, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x55005500000000005500550000000000",
+    "name": "and((0, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffff55ff55ffffffffff55ff55",
+    "name": "or((0, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff55ff5555005500ff55ff5555005500",
+    "name": "majority((0, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffaaffaa55005500ffaaffaa55005500",
+    "name": "mux((0, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0x550055000000000055005500",
+    "name": "and((0, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff55ff55ffffffffff55ff55ffffffff",
+    "name": "or((0, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x55005500ff55ff5555005500ff55ff55",
+    "name": "majority((0, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x55005500ffaaffaa55005500ffaaffaa",
+    "name": "mux((0, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x550055000000000055005500000000",
+    "name": "and((0, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff55ff55ffffffffff55ff55ff",
+    "name": "or((0, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0x55ff55ff0055005555ff55ff00550055",
+    "name": "majority((0, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xaaffaaff00550055aaffaaff00550055",
+    "name": "mux((0, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0x5500550000000000550055",
+    "name": "and((0, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x55ff55ffffffffff55ff55ffffffffff",
+    "name": "or((0, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x55005555ff55ff0055005555ff55ff",
+    "name": "majority((0, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x550055aaffaaff00550055aaffaaff",
+    "name": "mux((0, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa000000000000000000",
+    "name": "and((0, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffaaffaaffaaffaa",
+    "name": "or((0, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xaa55aa55aa55aa5555aa55aa55aa55aa",
+    "name": "parity((0, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffaaffaaffaaffaaaa00aa00aa00aa00",
+    "name": "majority((0, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff55ff55ff55ff55aa00aa00aa00aa00",
+    "name": "mux((0, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa00",
+    "name": "and((0, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffaaffaaffaaffaaffffffffffffffff",
+    "name": "or((0, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x55aa55aa55aa55aaaa55aa55aa55aa55",
+    "name": "parity((0, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa00ffaaffaaffaaffaa",
+    "name": "majority((0, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa00ff55ff55ff55ff55",
+    "name": "mux((0, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa0000000000000000",
+    "name": "and((0, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffaaffaaffaaffaaff",
+    "name": "or((0, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaffaaffaaffaaff00aa00aa00aa00aa",
+    "name": "majority((0, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0x55ff55ff55ff55ff00aa00aa00aa00aa",
+    "name": "mux((0, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa",
+    "name": "and((0, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaffaaffaaffaaffffffffffffffffff",
+    "name": "or((0, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aaaaffaaffaaffaaff",
+    "name": "majority((0, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaa00aa00aa00aa55ff55ff55ff55ff",
+    "name": "mux((0, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x55005500550055000000000000000000",
+    "name": "and((0, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffff55ff55ff55ff55",
+    "name": "or((0, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff55ff55ff55ff555500550055005500",
+    "name": "majority((0, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffaaffaaffaaffaa5500550055005500",
+    "name": "mux((0, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0x5500550055005500",
+    "name": "and((0, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff55ff55ff55ff55ffffffffffffffff",
+    "name": "or((0, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5500550055005500ff55ff55ff55ff55",
+    "name": "majority((0, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5500550055005500ffaaffaaffaaffaa",
+    "name": "mux((0, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x550055005500550000000000000000",
+    "name": "and((0, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff55ff55ff55ff55ff",
+    "name": "or((0, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0x55ff55ff55ff55ff0055005500550055",
+    "name": "majority((0, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaffaaffaaffaaff0055005500550055",
+    "name": "mux((0, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0x55005500550055",
+    "name": "and((0, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x55ff55ff55ff55ffffffffffffffffff",
+    "name": "or((0, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x5500550055005555ff55ff55ff55ff",
+    "name": "majority((0, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x55005500550055aaffaaffaaffaaff",
+    "name": "mux((0, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaa000000000000aaaa000000000000",
+    "name": "and((0, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffffaaaaffffffffffffaaaa",
+    "name": "or((0, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xaaaa55555555aaaaaaaa55555555aaaa",
+    "name": "parity((0, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffaaaaaaaa0000ffffaaaaaaaa0000",
+    "name": "majority((0, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff5555aaaa0000ffff5555aaaa0000",
+    "name": "mux((0, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xaaaa000000000000aaaa0000",
+    "name": "and((0, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffffaaaaffffffffffffaaaaffffffff",
+    "name": "or((0, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x5555aaaaaaaa55555555aaaaaaaa5555",
+    "name": "parity((0, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaaaa0000ffffaaaaaaaa0000ffffaaaa",
+    "name": "majority((0, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaaaa0000ffff5555aaaa0000ffff5555",
+    "name": "mux((0, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xaaaa000000000000aaaa00000000",
+    "name": "and((0, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffaaaaffffffffffffaaaaffff",
+    "name": "or((0, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xaaaaffff0000aaaaaaaaffff0000aaaa",
+    "name": "majority((0, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0x5555ffff0000aaaa5555ffff0000aaaa",
+    "name": "mux((0, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xaaaa000000000000aaaa",
+    "name": "and((0, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaaaaffffffffffffaaaaffffffffffff",
+    "name": "or((0, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaaffff0000aaaaaaaaffff",
+    "name": "majority((0, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaaaa5555ffff0000aaaa5555ffff",
+    "name": "mux((0, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x55550000000000005555000000000000",
+    "name": "and((0, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffff5555ffffffffffff5555",
+    "name": "or((0, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff555555550000ffff555555550000",
+    "name": "majority((0, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffaaaa55550000ffffaaaa55550000",
+    "name": "mux((0, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0x555500000000000055550000",
+    "name": "and((0, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff5555ffffffffffff5555ffffffff",
+    "name": "or((0, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x55550000ffff555555550000ffff5555",
+    "name": "majority((0, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x55550000ffffaaaa55550000ffffaaaa",
+    "name": "mux((0, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x5555000000000000555500000000",
+    "name": "and((0, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff5555ffffffffffff5555ffff",
+    "name": "or((0, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0x5555ffff000055555555ffff00005555",
+    "name": "majority((0, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xaaaaffff00005555aaaaffff00005555",
+    "name": "mux((0, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0x55550000000000005555",
+    "name": "and((0, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x5555ffffffffffff5555ffffffffffff",
+    "name": "or((0, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x55555555ffff000055555555ffff",
+    "name": "majority((0, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x5555aaaaffff00005555aaaaffff",
+    "name": "mux((0, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa00000000000000000000",
+    "name": "and((0, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffaaaaffffaaaa",
+    "name": "or((0, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xaaaa5555aaaa55555555aaaa5555aaaa",
+    "name": "parity((0, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffaaaaffffaaaaaaaa0000aaaa0000",
+    "name": "majority((0, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff5555ffff5555aaaa0000aaaa0000",
+    "name": "mux((0, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa0000",
+    "name": "and((0, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffaaaaffffaaaaffffffffffffffff",
+    "name": "or((0, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5555aaaa5555aaaaaaaa5555aaaa5555",
+    "name": "parity((0, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa0000ffffaaaaffffaaaa",
+    "name": "majority((0, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa0000ffff5555ffff5555",
+    "name": "mux((0, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa0000000000000000",
+    "name": "and((0, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffaaaaffffaaaaffff",
+    "name": "or((0, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaffffaaaaffff0000aaaa0000aaaa",
+    "name": "majority((0, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0x5555ffff5555ffff0000aaaa0000aaaa",
+    "name": "mux((0, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa",
+    "name": "and((0, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaffffaaaaffffffffffffffffffff",
+    "name": "or((0, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaa0000aaaaaaaaffffaaaaffff",
+    "name": "majority((0, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaa0000aaaa5555ffff5555ffff",
+    "name": "mux((0, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x55550000555500000000000000000000",
+    "name": "and((0, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffff5555ffff5555",
+    "name": "or((0, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff5555ffff55555555000055550000",
+    "name": "majority((0, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffaaaaffffaaaa5555000055550000",
+    "name": "mux((0, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0x5555000055550000",
+    "name": "and((0, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff5555ffff5555ffffffffffffffff",
+    "name": "or((0, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5555000055550000ffff5555ffff5555",
+    "name": "majority((0, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5555000055550000ffffaaaaffffaaaa",
+    "name": "mux((0, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5555000055550000000000000000",
+    "name": "and((0, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff5555ffff5555ffff",
+    "name": "or((0, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0x5555ffff5555ffff0000555500005555",
+    "name": "majority((0, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaffffaaaaffff0000555500005555",
+    "name": "mux((0, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0x555500005555",
+    "name": "and((0, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x5555ffff5555ffffffffffffffffffff",
+    "name": "or((0, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x5555000055555555ffff5555ffff",
+    "name": "majority((0, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x555500005555aaaaffffaaaaffff",
+    "name": "mux((0, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaa000000000000000000000000",
+    "name": "and((0, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffffaaaaaaaa",
+    "name": "or((0, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaaaaa5555555555555555aaaaaaaa",
+    "name": "parity((0, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffaaaaaaaaaaaaaaaa00000000",
+    "name": "majority((0, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff55555555aaaaaaaa00000000",
+    "name": "mux((0, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaaaaa00000000",
+    "name": "and((0, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffffaaaaaaaaffffffffffffffff",
+    "name": "or((0, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x55555555aaaaaaaaaaaaaaaa55555555",
+    "name": "parity((0, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaa00000000ffffffffaaaaaaaa",
+    "name": "majority((0, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaa00000000ffffffff55555555",
+    "name": "mux((0, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaa0000000000000000",
+    "name": "and((0, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffaaaaaaaaffffffff",
+    "name": "or((0, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaaaaaffffffff00000000aaaaaaaa",
+    "name": "majority((0, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0x55555555ffffffff00000000aaaaaaaa",
+    "name": "mux((0, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaaaaa",
+    "name": "and((0, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaaffffffffffffffffffffffff",
+    "name": "or((0, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaaaaaaaaaaffffffff",
+    "name": "majority((0, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xaaaaaaaa55555555ffffffff",
+    "name": "mux((0, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x55555555000000000000000000000000",
+    "name": "and((0, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffff55555555",
+    "name": "or((0, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff555555555555555500000000",
+    "name": "majority((0, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffaaaaaaaa5555555500000000",
+    "name": "mux((0, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0x5555555500000000",
+    "name": "and((0, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff55555555ffffffffffffffff",
+    "name": "or((0, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5555555500000000ffffffff55555555",
+    "name": "majority((0, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x5555555500000000ffffffffaaaaaaaa",
+    "name": "mux((0, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x555555550000000000000000",
+    "name": "and((0, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff55555555ffffffff",
+    "name": "or((0, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0x55555555ffffffff0000000055555555",
+    "name": "majority((0, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xaaaaaaaaffffffff0000000055555555",
+    "name": "mux((0, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0x55555555",
+    "name": "and((0, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x55555555ffffffffffffffffffffffff",
+    "name": "or((0, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x5555555555555555ffffffff",
+    "name": "majority((0, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x55555555aaaaaaaaffffffff",
+    "name": "mux((0, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xc000c000c000c000c000c000c000c000",
+    "name": "and((1, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfffcfffcfffcfffcfffcfffcfffcfffc",
+    "name": "or((1, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xc33cc33cc33cc33cc33cc33cc33cc33c",
+    "name": "parity((1, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfcc0fcc0fcc0fcc0fcc0fcc0fcc0fcc0",
+    "name": "majority((1, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xf3c0f3c0f3c0f3c0f3c0f3c0f3c0f3c0",
+    "name": "mux((1, 0), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xc000c000c000c000c000c000c000c0",
+    "name": "and((1, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xfcfffcfffcfffcfffcfffcfffcfffcff",
+    "name": "or((1, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x3cc33cc33cc33cc33cc33cc33cc33cc3",
+    "name": "parity((1, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xc0fcc0fcc0fcc0fcc0fcc0fcc0fcc0fc",
+    "name": "majority((1, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xc0f3c0f3c0f3c0f3c0f3c0f3c0f3c0f3",
+    "name": "mux((1, 0), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xc000c000c000c000c000c000c000c00",
+    "name": "and((1, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xffcfffcfffcfffcfffcfffcfffcfffcf",
+    "name": "or((1, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xcf0ccf0ccf0ccf0ccf0ccf0ccf0ccf0c",
+    "name": "majority((1, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0x3f0c3f0c3f0c3f0c3f0c3f0c3f0c3f0c",
+    "name": "mux((1, 0), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xc000c000c000c000c000c000c000c",
+    "name": "and((1, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xcfffcfffcfffcfffcfffcfffcfffcfff",
+    "name": "or((1, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xccf0ccf0ccf0ccf0ccf0ccf0ccf0ccf",
+    "name": "majority((1, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xc3f0c3f0c3f0c3f0c3f0c3f0c3f0c3f",
+    "name": "mux((1, 0), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x30003000300030003000300030003000",
+    "name": "and((1, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfff3fff3fff3fff3fff3fff3fff3fff3",
+    "name": "or((1, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xf330f330f330f330f330f330f330f330",
+    "name": "majority((1, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0xfc30fc30fc30fc30fc30fc30fc30fc30",
+    "name": "mux((1, 1), (2, 0), (3, 0))"
+  },
+  {
+    "mask": "0x300030003000300030003000300030",
+    "name": "and((1, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0xf3fff3fff3fff3fff3fff3fff3fff3ff",
+    "name": "or((1, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x30f330f330f330f330f330f330f330f3",
+    "name": "majority((1, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x30fc30fc30fc30fc30fc30fc30fc30fc",
+    "name": "mux((1, 1), (2, 0), (3, 1))"
+  },
+  {
+    "mask": "0x3000300030003000300030003000300",
+    "name": "and((1, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xff3fff3fff3fff3fff3fff3fff3fff3f",
+    "name": "or((1, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0x3f033f033f033f033f033f033f033f03",
+    "name": "majority((1, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0xcf03cf03cf03cf03cf03cf03cf03cf03",
+    "name": "mux((1, 1), (2, 1), (3, 0))"
+  },
+  {
+    "mask": "0x30003000300030003000300030003",
+    "name": "and((1, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x3fff3fff3fff3fff3fff3fff3fff3fff",
+    "name": "or((1, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x33f033f033f033f033f033f033f033f",
+    "name": "majority((1, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0x3cf03cf03cf03cf03cf03cf03cf03cf",
+    "name": "mux((1, 1), (2, 1), (3, 1))"
+  },
+  {
+    "mask": "0xc0c00000c0c00000c0c00000c0c00000",
+    "name": "and((1, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfffffcfcfffffcfcfffffcfcfffffcfc",
+    "name": "or((1, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xc3c33c3cc3c33c3cc3c33c3cc3c33c3c",
+    "name": "parity((1, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfcfcc0c0fcfcc0c0fcfcc0c0fcfcc0c0",
+    "name": "majority((1, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf3f3c0c0f3f3c0c0f3f3c0c0f3f3c0c0",
+    "name": "mux((1, 0), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xc0c00000c0c00000c0c00000c0c0",
+    "name": "and((1, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xfcfcfffffcfcfffffcfcfffffcfcffff",
+    "name": "or((1, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x3c3cc3c33c3cc3c33c3cc3c33c3cc3c3",
+    "name": "parity((1, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xc0c0fcfcc0c0fcfcc0c0fcfcc0c0fcfc",
+    "name": "majority((1, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xc0c0f3f3c0c0f3f3c0c0f3f3c0c0f3f3",
+    "name": "mux((1, 0), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xc0c00000c0c00000c0c00000c0c0000",
+    "name": "and((1, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffffcfcfffffcfcfffffcfcfffffcfcf",
+    "name": "or((1, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xcfcf0c0ccfcf0c0ccfcf0c0ccfcf0c0c",
+    "name": "majority((1, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0x3f3f0c0c3f3f0c0c3f3f0c0c3f3f0c0c",
+    "name": "mux((1, 0), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xc0c00000c0c00000c0c00000c0c",
+    "name": "and((1, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xcfcfffffcfcfffffcfcfffffcfcfffff",
+    "name": "or((1, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xc0ccfcf0c0ccfcf0c0ccfcf0c0ccfcf",
+    "name": "majority((1, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xc0c3f3f0c0c3f3f0c0c3f3f0c0c3f3f",
+    "name": "mux((1, 0), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x30300000303000003030000030300000",
+    "name": "and((1, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfffff3f3fffff3f3fffff3f3fffff3f3",
+    "name": "or((1, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf3f33030f3f33030f3f33030f3f33030",
+    "name": "majority((1, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfcfc3030fcfc3030fcfc3030fcfc3030",
+    "name": "mux((1, 1), (2, 0), (4, 0))"
+  },
+  {
+    "mask": "0x3030000030300000303000003030",
+    "name": "and((1, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf3f3fffff3f3fffff3f3fffff3f3ffff",
+    "name": "or((1, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x3030f3f33030f3f33030f3f33030f3f3",
+    "name": "majority((1, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x3030fcfc3030fcfc3030fcfc3030fcfc",
+    "name": "mux((1, 1), (2, 0), (4, 1))"
+  },
+  {
+    "mask": "0x3030000030300000303000003030000",
+    "name": "and((1, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff3f3fffff3f3fffff3f3fffff3f3f",
+    "name": "or((1, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0x3f3f03033f3f03033f3f03033f3f0303",
+    "name": "majority((1, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0xcfcf0303cfcf0303cfcf0303cfcf0303",
+    "name": "mux((1, 1), (2, 1), (4, 0))"
+  },
+  {
+    "mask": "0x303000003030000030300000303",
+    "name": "and((1, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x3f3fffff3f3fffff3f3fffff3f3fffff",
+    "name": "or((1, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x3033f3f03033f3f03033f3f03033f3f",
+    "name": "majority((1, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0x303cfcf0303cfcf0303cfcf0303cfcf",
+    "name": "mux((1, 1), (2, 1), (4, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c000000000c0c0c0c000000000",
+    "name": "and((1, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffffcfcfcfcfffffffffcfcfcfc",
+    "name": "or((1, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xc3c3c3c33c3c3c3cc3c3c3c33c3c3c3c",
+    "name": "parity((1, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfcfcfcfcc0c0c0c0fcfcfcfcc0c0c0c0",
+    "name": "majority((1, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf3f3f3f3c0c0c0c0f3f3f3f3c0c0c0c0",
+    "name": "mux((1, 0), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xc0c0c0c000000000c0c0c0c0",
+    "name": "and((1, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xfcfcfcfcfffffffffcfcfcfcffffffff",
+    "name": "or((1, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x3c3c3c3cc3c3c3c33c3c3c3cc3c3c3c3",
+    "name": "parity((1, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0fcfcfcfcc0c0c0c0fcfcfcfc",
+    "name": "majority((1, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0f3f3f3f3c0c0c0c0f3f3f3f3",
+    "name": "mux((1, 0), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c000000000c0c0c0c00000000",
+    "name": "and((1, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffcfcfcfcfffffffffcfcfcfcf",
+    "name": "or((1, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xcfcfcfcf0c0c0c0ccfcfcfcf0c0c0c0c",
+    "name": "majority((1, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0x3f3f3f3f0c0c0c0c3f3f3f3f0c0c0c0c",
+    "name": "mux((1, 0), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xc0c0c0c000000000c0c0c0c",
+    "name": "and((1, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xcfcfcfcfffffffffcfcfcfcfffffffff",
+    "name": "or((1, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xc0c0c0ccfcfcfcf0c0c0c0ccfcfcfcf",
+    "name": "majority((1, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c3f3f3f3f0c0c0c0c3f3f3f3f",
+    "name": "mux((1, 0), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x30303030000000003030303000000000",
+    "name": "and((1, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffff3f3f3f3fffffffff3f3f3f3",
+    "name": "or((1, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf3f3f3f330303030f3f3f3f330303030",
+    "name": "majority((1, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfcfcfcfc30303030fcfcfcfc30303030",
+    "name": "mux((1, 1), (2, 0), (5, 0))"
+  },
+  {
+    "mask": "0x303030300000000030303030",
+    "name": "and((1, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf3f3f3f3fffffffff3f3f3f3ffffffff",
+    "name": "or((1, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x30303030f3f3f3f330303030f3f3f3f3",
+    "name": "majority((1, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x30303030fcfcfcfc30303030fcfcfcfc",
+    "name": "mux((1, 1), (2, 0), (5, 1))"
+  },
+  {
+    "mask": "0x3030303000000000303030300000000",
+    "name": "and((1, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff3f3f3f3fffffffff3f3f3f3f",
+    "name": "or((1, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0x3f3f3f3f030303033f3f3f3f03030303",
+    "name": "majority((1, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0xcfcfcfcf03030303cfcfcfcf03030303",
+    "name": "mux((1, 1), (2, 1), (5, 0))"
+  },
+  {
+    "mask": "0x30303030000000003030303",
+    "name": "and((1, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x3f3f3f3fffffffff3f3f3f3fffffffff",
+    "name": "or((1, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x30303033f3f3f3f030303033f3f3f3f",
+    "name": "majority((1, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0x3030303cfcfcfcf03030303cfcfcfcf",
+    "name": "mux((1, 1), (2, 1), (5, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c00000000000000000",
+    "name": "and((1, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffffcfcfcfcfcfcfcfc",
+    "name": "or((1, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xc3c3c3c3c3c3c3c33c3c3c3c3c3c3c3c",
+    "name": "parity((1, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfcfcfcfcfcfcfcfcc0c0c0c0c0c0c0c0",
+    "name": "majority((1, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf3f3f3f3f3f3f3f3c0c0c0c0c0c0c0c0",
+    "name": "mux((1, 0), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c0",
+    "name": "and((1, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xfcfcfcfcfcfcfcfcffffffffffffffff",
+    "name": "or((1, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3c3c3c3c3c3c3c3cc3c3c3c3c3c3c3c3",
+    "name": "parity((1, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c0fcfcfcfcfcfcfcfc",
+    "name": "majority((1, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c0f3f3f3f3f3f3f3f3",
+    "name": "mux((1, 0), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c0000000000000000",
+    "name": "and((1, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffcfcfcfcfcfcfcfcf",
+    "name": "or((1, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xcfcfcfcfcfcfcfcf0c0c0c0c0c0c0c0c",
+    "name": "majority((1, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0x3f3f3f3f3f3f3f3f0c0c0c0c0c0c0c0c",
+    "name": "mux((1, 0), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c",
+    "name": "and((1, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcfcfcfcfcfcfcfcfffffffffffffffff",
+    "name": "or((1, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0ccfcfcfcfcfcfcfcf",
+    "name": "majority((1, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xc0c0c0c0c0c0c0c3f3f3f3f3f3f3f3f",
+    "name": "mux((1, 0), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x30303030303030300000000000000000",
+    "name": "and((1, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffff3f3f3f3f3f3f3f3",
+    "name": "or((1, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf3f3f3f3f3f3f3f33030303030303030",
+    "name": "majority((1, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfcfcfcfcfcfcfcfc3030303030303030",
+    "name": "mux((1, 1), (2, 0), (6, 0))"
+  },
+  {
+    "mask": "0x3030303030303030",
+    "name": "and((1, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf3f3f3f3f3f3f3f3ffffffffffffffff",
+    "name": "or((1, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3030303030303030f3f3f3f3f3f3f3f3",
+    "name": "majority((1, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3030303030303030fcfcfcfcfcfcfcfc",
+    "name": "mux((1, 1), (2, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3030303030303030000000000000000",
+    "name": "and((1, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff3f3f3f3f3f3f3f3f",
+    "name": "or((1, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0x3f3f3f3f3f3f3f3f0303030303030303",
+    "name": "majority((1, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0xcfcfcfcfcfcfcfcf0303030303030303",
+    "name": "mux((1, 1), (2, 1), (6, 0))"
+  },
+  {
+    "mask": "0x303030303030303",
+    "name": "and((1, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x3f3f3f3f3f3f3f3fffffffffffffffff",
+    "name": "or((1, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x3030303030303033f3f3f3f3f3f3f3f",
+    "name": "majority((1, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0x303030303030303cfcfcfcfcfcfcfcf",
+    "name": "mux((1, 1), (2, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcc000000cc000000cc000000cc000000",
+    "name": "and((1, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffffccffffffccffffffccffffffcc",
+    "name": "or((1, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xcc3333cccc3333cccc3333cccc3333cc",
+    "name": "parity((1, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffcccc00ffcccc00ffcccc00ffcccc00",
+    "name": "majority((1, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xff33cc00ff33cc00ff33cc00ff33cc00",
+    "name": "mux((1, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xcc000000cc000000cc000000cc00",
+    "name": "and((1, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xffccffffffccffffffccffffffccffff",
+    "name": "or((1, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x33cccc3333cccc3333cccc3333cccc33",
+    "name": "parity((1, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xcc00ffcccc00ffcccc00ffcccc00ffcc",
+    "name": "majority((1, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xcc00ff33cc00ff33cc00ff33cc00ff33",
+    "name": "mux((1, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xcc000000cc000000cc000000cc0000",
+    "name": "and((1, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffffccffffffccffffffccffffffccff",
+    "name": "or((1, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xccff00ccccff00ccccff00ccccff00cc",
+    "name": "majority((1, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0x33ff00cc33ff00cc33ff00cc33ff00cc",
+    "name": "mux((1, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xcc000000cc000000cc000000cc",
+    "name": "and((1, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xccffffffccffffffccffffffccffffff",
+    "name": "or((1, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xccccff00ccccff00ccccff00ccccff",
+    "name": "majority((1, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xcc33ff00cc33ff00cc33ff00cc33ff",
+    "name": "mux((1, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x33000000330000003300000033000000",
+    "name": "and((1, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffff33ffffff33ffffff33ffffff33",
+    "name": "or((1, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xff333300ff333300ff333300ff333300",
+    "name": "majority((1, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffcc3300ffcc3300ffcc3300ffcc3300",
+    "name": "mux((1, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0x3300000033000000330000003300",
+    "name": "and((1, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xff33ffffff33ffffff33ffffff33ffff",
+    "name": "or((1, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x3300ff333300ff333300ff333300ff33",
+    "name": "majority((1, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x3300ffcc3300ffcc3300ffcc3300ffcc",
+    "name": "mux((1, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0x330000003300000033000000330000",
+    "name": "and((1, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff33ffffff33ffffff33ffffff33ff",
+    "name": "or((1, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0x33ff003333ff003333ff003333ff0033",
+    "name": "majority((1, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xccff0033ccff0033ccff0033ccff0033",
+    "name": "mux((1, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0x33000000330000003300000033",
+    "name": "and((1, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x33ffffff33ffffff33ffffff33ffffff",
+    "name": "or((1, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x3333ff003333ff003333ff003333ff",
+    "name": "majority((1, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0x33ccff0033ccff0033ccff0033ccff",
+    "name": "mux((1, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xcc00cc0000000000cc00cc0000000000",
+    "name": "and((1, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffccffccffffffffffccffcc",
+    "name": "or((1, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xcc33cc3333cc33cccc33cc3333cc33cc",
+    "name": "parity((1, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffccffcccc00cc00ffccffcccc00cc00",
+    "name": "majority((1, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff33ff33cc00cc00ff33ff33cc00cc00",
+    "name": "mux((1, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xcc00cc0000000000cc00cc00",
+    "name": "and((1, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffccffccffffffffffccffccffffffff",
+    "name": "or((1, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x33cc33cccc33cc3333cc33cccc33cc33",
+    "name": "parity((1, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xcc00cc00ffccffcccc00cc00ffccffcc",
+    "name": "majority((1, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xcc00cc00ff33ff33cc00cc00ff33ff33",
+    "name": "mux((1, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xcc00cc0000000000cc00cc00000000",
+    "name": "and((1, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffccffccffffffffffccffccff",
+    "name": "or((1, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xccffccff00cc00ccccffccff00cc00cc",
+    "name": "majority((1, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0x33ff33ff00cc00cc33ff33ff00cc00cc",
+    "name": "mux((1, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xcc00cc0000000000cc00cc",
+    "name": "and((1, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xccffccffffffffffccffccffffffffff",
+    "name": "or((1, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xcc00ccccffccff00cc00ccccffccff",
+    "name": "majority((1, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xcc00cc33ff33ff00cc00cc33ff33ff",
+    "name": "mux((1, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x33003300000000003300330000000000",
+    "name": "and((1, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffff33ff33ffffffffff33ff33",
+    "name": "or((1, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff33ff3333003300ff33ff3333003300",
+    "name": "majority((1, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffccffcc33003300ffccffcc33003300",
+    "name": "mux((1, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0x330033000000000033003300",
+    "name": "and((1, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff33ff33ffffffffff33ff33ffffffff",
+    "name": "or((1, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x33003300ff33ff3333003300ff33ff33",
+    "name": "majority((1, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x33003300ffccffcc33003300ffccffcc",
+    "name": "mux((1, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0x330033000000000033003300000000",
+    "name": "and((1, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff33ff33ffffffffff33ff33ff",
+    "name": "or((1, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0x33ff33ff0033003333ff33ff00330033",
+    "name": "majority((1, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xccffccff00330033ccffccff00330033",
+    "name": "mux((1, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0x3300330000000000330033",
+    "name": "and((1, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x33ff33ffffffffff33ff33ffffffffff",
+    "name": "or((1, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x33003333ff33ff0033003333ff33ff",
+    "name": "majority((1, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0x330033ccffccff00330033ccffccff",
+    "name": "mux((1, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc000000000000000000",
+    "name": "and((1, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffccffccffccffcc",
+    "name": "or((1, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xcc33cc33cc33cc3333cc33cc33cc33cc",
+    "name": "parity((1, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffccffccffccffcccc00cc00cc00cc00",
+    "name": "majority((1, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff33ff33ff33ff33cc00cc00cc00cc00",
+    "name": "mux((1, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc00",
+    "name": "and((1, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffccffccffccffccffffffffffffffff",
+    "name": "or((1, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x33cc33cc33cc33cccc33cc33cc33cc33",
+    "name": "parity((1, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc00ffccffccffccffcc",
+    "name": "majority((1, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc00ff33ff33ff33ff33",
+    "name": "mux((1, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc0000000000000000",
+    "name": "and((1, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffccffccffccffccff",
+    "name": "or((1, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xccffccffccffccff00cc00cc00cc00cc",
+    "name": "majority((1, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0x33ff33ff33ff33ff00cc00cc00cc00cc",
+    "name": "mux((1, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc",
+    "name": "and((1, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xccffccffccffccffffffffffffffffff",
+    "name": "or((1, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcc00cc00cc00ccccffccffccffccff",
+    "name": "majority((1, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcc00cc00cc00cc33ff33ff33ff33ff",
+    "name": "mux((1, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x33003300330033000000000000000000",
+    "name": "and((1, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffff33ff33ff33ff33",
+    "name": "or((1, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff33ff33ff33ff333300330033003300",
+    "name": "majority((1, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffccffccffccffcc3300330033003300",
+    "name": "mux((1, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0x3300330033003300",
+    "name": "and((1, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff33ff33ff33ff33ffffffffffffffff",
+    "name": "or((1, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3300330033003300ff33ff33ff33ff33",
+    "name": "majority((1, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3300330033003300ffccffccffccffcc",
+    "name": "mux((1, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0x330033003300330000000000000000",
+    "name": "and((1, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff33ff33ff33ff33ff",
+    "name": "or((1, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0x33ff33ff33ff33ff0033003300330033",
+    "name": "majority((1, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xccffccffccffccff0033003300330033",
+    "name": "mux((1, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0x33003300330033",
+    "name": "and((1, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x33ff33ff33ff33ffffffffffffffffff",
+    "name": "or((1, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x3300330033003333ff33ff33ff33ff",
+    "name": "majority((1, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0x33003300330033ccffccffccffccff",
+    "name": "mux((1, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcccc000000000000cccc000000000000",
+    "name": "and((1, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffffccccffffffffffffcccc",
+    "name": "or((1, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xcccc33333333cccccccc33333333cccc",
+    "name": "parity((1, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffcccccccc0000ffffcccccccc0000",
+    "name": "majority((1, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff3333cccc0000ffff3333cccc0000",
+    "name": "mux((1, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xcccc000000000000cccc0000",
+    "name": "and((1, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffffccccffffffffffffccccffffffff",
+    "name": "or((1, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x3333cccccccc33333333cccccccc3333",
+    "name": "parity((1, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xcccc0000ffffcccccccc0000ffffcccc",
+    "name": "majority((1, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xcccc0000ffff3333cccc0000ffff3333",
+    "name": "mux((1, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xcccc000000000000cccc00000000",
+    "name": "and((1, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffccccffffffffffffccccffff",
+    "name": "or((1, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xccccffff0000ccccccccffff0000cccc",
+    "name": "majority((1, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0x3333ffff0000cccc3333ffff0000cccc",
+    "name": "mux((1, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xcccc000000000000cccc",
+    "name": "and((1, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xccccffffffffffffccccffffffffffff",
+    "name": "or((1, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xccccccccffff0000ccccccccffff",
+    "name": "majority((1, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xcccc3333ffff0000cccc3333ffff",
+    "name": "mux((1, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x33330000000000003333000000000000",
+    "name": "and((1, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffff3333ffffffffffff3333",
+    "name": "or((1, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff333333330000ffff333333330000",
+    "name": "majority((1, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffcccc33330000ffffcccc33330000",
+    "name": "mux((1, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0x333300000000000033330000",
+    "name": "and((1, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff3333ffffffffffff3333ffffffff",
+    "name": "or((1, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x33330000ffff333333330000ffff3333",
+    "name": "majority((1, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x33330000ffffcccc33330000ffffcccc",
+    "name": "mux((1, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0x3333000000000000333300000000",
+    "name": "and((1, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff3333ffffffffffff3333ffff",
+    "name": "or((1, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0x3333ffff000033333333ffff00003333",
+    "name": "majority((1, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xccccffff00003333ccccffff00003333",
+    "name": "mux((1, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0x33330000000000003333",
+    "name": "and((1, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x3333ffffffffffff3333ffffffffffff",
+    "name": "or((1, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x33333333ffff000033333333ffff",
+    "name": "majority((1, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0x3333ccccffff00003333ccccffff",
+    "name": "mux((1, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xcccc0000cccc00000000000000000000",
+    "name": "and((1, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffccccffffcccc",
+    "name": "or((1, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xcccc3333cccc33333333cccc3333cccc",
+    "name": "parity((1, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffccccffffcccccccc0000cccc0000",
+    "name": "majority((1, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff3333ffff3333cccc0000cccc0000",
+    "name": "mux((1, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xcccc0000cccc0000",
+    "name": "and((1, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffccccffffccccffffffffffffffff",
+    "name": "or((1, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3333cccc3333cccccccc3333cccc3333",
+    "name": "parity((1, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcccc0000cccc0000ffffccccffffcccc",
+    "name": "majority((1, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcccc0000cccc0000ffff3333ffff3333",
+    "name": "mux((1, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcccc0000cccc0000000000000000",
+    "name": "and((1, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffccccffffccccffff",
+    "name": "or((1, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xccccffffccccffff0000cccc0000cccc",
+    "name": "majority((1, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0x3333ffff3333ffff0000cccc0000cccc",
+    "name": "mux((1, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xcccc0000cccc",
+    "name": "and((1, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xccccffffccccffffffffffffffffffff",
+    "name": "or((1, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcccc0000ccccccccffffccccffff",
+    "name": "majority((1, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcccc0000cccc3333ffff3333ffff",
+    "name": "mux((1, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x33330000333300000000000000000000",
+    "name": "and((1, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffff3333ffff3333",
+    "name": "or((1, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff3333ffff33333333000033330000",
+    "name": "majority((1, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffccccffffcccc3333000033330000",
+    "name": "mux((1, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0x3333000033330000",
+    "name": "and((1, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff3333ffff3333ffffffffffffffff",
+    "name": "or((1, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3333000033330000ffff3333ffff3333",
+    "name": "majority((1, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3333000033330000ffffccccffffcccc",
+    "name": "mux((1, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3333000033330000000000000000",
+    "name": "and((1, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff3333ffff3333ffff",
+    "name": "or((1, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0x3333ffff3333ffff0000333300003333",
+    "name": "majority((1, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xccccffffccccffff0000333300003333",
+    "name": "mux((1, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0x333300003333",
+    "name": "and((1, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x3333ffff3333ffffffffffffffffffff",
+    "name": "or((1, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x3333000033333333ffff3333ffff",
+    "name": "majority((1, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0x333300003333ccccffffccccffff",
+    "name": "mux((1, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcccccccc000000000000000000000000",
+    "name": "and((1, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffffcccccccc",
+    "name": "or((1, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xcccccccc3333333333333333cccccccc",
+    "name": "parity((1, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffcccccccccccccccc00000000",
+    "name": "majority((1, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff33333333cccccccc00000000",
+    "name": "mux((1, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xcccccccc00000000",
+    "name": "and((1, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffffccccccccffffffffffffffff",
+    "name": "or((1, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x33333333cccccccccccccccc33333333",
+    "name": "parity((1, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcccccccc00000000ffffffffcccccccc",
+    "name": "majority((1, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcccccccc00000000ffffffff33333333",
+    "name": "mux((1, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xcccccccc0000000000000000",
+    "name": "and((1, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffccccccccffffffff",
+    "name": "or((1, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xccccccccffffffff00000000cccccccc",
+    "name": "majority((1, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0x33333333ffffffff00000000cccccccc",
+    "name": "mux((1, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xcccccccc",
+    "name": "and((1, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xccccccccffffffffffffffffffffffff",
+    "name": "or((1, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xccccccccccccccccffffffff",
+    "name": "majority((1, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xcccccccc33333333ffffffff",
+    "name": "mux((1, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x33333333000000000000000000000000",
+    "name": "and((1, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffff33333333",
+    "name": "or((1, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff333333333333333300000000",
+    "name": "majority((1, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffcccccccc3333333300000000",
+    "name": "mux((1, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0x3333333300000000",
+    "name": "and((1, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff33333333ffffffffffffffff",
+    "name": "or((1, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3333333300000000ffffffff33333333",
+    "name": "majority((1, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x3333333300000000ffffffffcccccccc",
+    "name": "mux((1, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0x333333330000000000000000",
+    "name": "and((1, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff33333333ffffffff",
+    "name": "or((1, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0x33333333ffffffff0000000033333333",
+    "name": "majority((1, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xccccccccffffffff0000000033333333",
+    "name": "mux((1, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0x33333333",
+    "name": "and((1, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x33333333ffffffffffffffffffffffff",
+    "name": "or((1, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x3333333333333333ffffffff",
+    "name": "majority((1, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0x33333333ccccccccffffffff",
+    "name": "mux((1, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f0000000",
+    "name": "and((2, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfffffff0fffffff0fffffff0fffffff0",
+    "name": "or((2, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf00f0ff0f00f0ff0f00f0ff0f00f0ff0",
+    "name": "parity((2, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfff0f000fff0f000fff0f000fff0f000",
+    "name": "majority((2, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xff0ff000ff0ff000ff0ff000ff0ff000",
+    "name": "mux((2, 0), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f000",
+    "name": "and((2, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xfff0fffffff0fffffff0fffffff0ffff",
+    "name": "or((2, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xff0f00f0ff0f00f0ff0f00f0ff0f00f",
+    "name": "parity((2, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf000fff0f000fff0f000fff0f000fff0",
+    "name": "majority((2, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf000ff0ff000ff0ff000ff0ff000ff0f",
+    "name": "mux((2, 0), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f00000",
+    "name": "and((2, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xfffff0fffffff0fffffff0fffffff0ff",
+    "name": "or((2, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xf0ff00f0f0ff00f0f0ff00f0f0ff00f0",
+    "name": "majority((2, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xfff00f00fff00f00fff00f00fff00f0",
+    "name": "mux((2, 0), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f0",
+    "name": "and((2, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf0fffffff0fffffff0fffffff0ffffff",
+    "name": "or((2, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf0f0ff00f0f0ff00f0f0ff00f0f0ff",
+    "name": "majority((2, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf00fff00f00fff00f00fff00f00fff",
+    "name": "mux((2, 0), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f000000",
+    "name": "and((2, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xffffff0fffffff0fffffff0fffffff0f",
+    "name": "or((2, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xff0f0f00ff0f0f00ff0f0f00ff0f0f00",
+    "name": "majority((2, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xfff00f00fff00f00fff00f00fff00f00",
+    "name": "mux((2, 1), (3, 0), (4, 0))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f00",
+    "name": "and((2, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xff0fffffff0fffffff0fffffff0fffff",
+    "name": "or((2, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf00ff0f0f00ff0f0f00ff0f0f00ff0f",
+    "name": "majority((2, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf00fff00f00fff00f00fff00f00fff0",
+    "name": "mux((2, 1), (3, 0), (4, 1))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f0000",
+    "name": "and((2, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xffff0fffffff0fffffff0fffffff0fff",
+    "name": "or((2, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xfff000f0fff000f0fff000f0fff000f",
+    "name": "majority((2, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xf0ff000ff0ff000ff0ff000ff0ff000f",
+    "name": "mux((2, 1), (3, 1), (4, 0))"
+  },
+  {
+    "mask": "0xf0000000f0000000f0000000f",
+    "name": "and((2, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xfffffff0fffffff0fffffff0fffffff",
+    "name": "or((2, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf0fff000f0fff000f0fff000f0fff",
+    "name": "majority((2, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xff0ff000ff0ff000ff0ff000ff0ff",
+    "name": "mux((2, 1), (3, 1), (4, 1))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f00000000000",
+    "name": "and((2, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffffff0fff0fffffffffff0fff0",
+    "name": "or((2, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf00ff00f0ff00ff0f00ff00f0ff00ff0",
+    "name": "parity((2, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfff0fff0f000f000fff0fff0f000f000",
+    "name": "majority((2, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff0fff0ff000f000ff0fff0ff000f000",
+    "name": "mux((2, 0), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f000",
+    "name": "and((2, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xfff0fff0fffffffffff0fff0ffffffff",
+    "name": "or((2, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff00ff0f00ff00f0ff00ff0f00ff00f",
+    "name": "parity((2, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf000f000fff0fff0f000f000fff0fff0",
+    "name": "majority((2, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf000f000ff0fff0ff000f000ff0fff0f",
+    "name": "mux((2, 0), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f000000000",
+    "name": "and((2, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffff0fff0fffffffffff0fff0ff",
+    "name": "or((2, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0fff0ff00f000f0f0fff0ff00f000f0",
+    "name": "majority((2, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xfff0fff00f000f00fff0fff00f000f0",
+    "name": "mux((2, 0), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f0",
+    "name": "and((2, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0fff0fffffffffff0fff0ffffffffff",
+    "name": "or((2, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf000f0f0fff0ff00f000f0f0fff0ff",
+    "name": "majority((2, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf000f00fff0fff00f000f00fff0fff",
+    "name": "mux((2, 0), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f0000000000",
+    "name": "and((2, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffff0fff0fffffffffff0fff0f",
+    "name": "or((2, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff0fff0f0f000f00ff0fff0f0f000f00",
+    "name": "majority((2, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfff0fff00f000f00fff0fff00f000f00",
+    "name": "mux((2, 1), (3, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f00",
+    "name": "and((2, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff0fff0fffffffffff0fff0fffffffff",
+    "name": "or((2, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf000f00ff0fff0f0f000f00ff0fff0f",
+    "name": "majority((2, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf000f00fff0fff00f000f00fff0fff0",
+    "name": "mux((2, 1), (3, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f00000000",
+    "name": "and((2, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff0fff0fffffffffff0fff0fff",
+    "name": "or((2, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xfff0fff000f000f0fff0fff000f000f",
+    "name": "majority((2, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0fff0ff000f000ff0fff0ff000f000f",
+    "name": "mux((2, 1), (3, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf000f00000000000f000f",
+    "name": "and((2, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xfff0fffffffffff0fff0fffffffffff",
+    "name": "or((2, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf000f0fff0fff000f000f0fff0fff",
+    "name": "majority((2, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf000ff0fff0ff000f000ff0fff0ff",
+    "name": "mux((2, 1), (3, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f0000000000000000000",
+    "name": "and((2, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffffff0fff0fff0fff0",
+    "name": "or((2, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf00ff00ff00ff00f0ff00ff00ff00ff0",
+    "name": "parity((2, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fff0f000f000f000f000",
+    "name": "majority((2, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff0fff0fff0fff0ff000f000f000f000",
+    "name": "mux((2, 0), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf000f000f000f000",
+    "name": "and((2, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fff0ffffffffffffffff",
+    "name": "or((2, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff0f00ff00ff00ff00f",
+    "name": "parity((2, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f000fff0fff0fff0fff0",
+    "name": "majority((2, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f000ff0fff0fff0fff0f",
+    "name": "mux((2, 0), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f00000000000000000",
+    "name": "and((2, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffff0fff0fff0fff0ff",
+    "name": "or((2, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0fff0fff0fff0ff00f000f000f000f0",
+    "name": "majority((2, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fff00f000f000f000f0",
+    "name": "mux((2, 0), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf000f000f000f0",
+    "name": "and((2, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0fff0fff0fff0ffffffffffffffffff",
+    "name": "or((2, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f0f0fff0fff0fff0ff",
+    "name": "majority((2, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f00fff0fff0fff0fff",
+    "name": "mux((2, 0), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f000000000000000000",
+    "name": "and((2, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffff0fff0fff0fff0f",
+    "name": "or((2, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff0fff0fff0fff0f0f000f000f000f00",
+    "name": "majority((2, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fff00f000f000f000f00",
+    "name": "mux((2, 1), (3, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf000f000f000f00",
+    "name": "and((2, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff0fff0fff0fff0fffffffffffffffff",
+    "name": "or((2, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f00ff0fff0fff0fff0f",
+    "name": "majority((2, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f00fff0fff0fff0fff0",
+    "name": "mux((2, 1), (3, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f0000000000000000",
+    "name": "and((2, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff0fff0fff0fff0fff",
+    "name": "or((2, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fff000f000f000f000f",
+    "name": "majority((2, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0fff0fff0fff0ff000f000f000f000f",
+    "name": "mux((2, 1), (3, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf000f000f000f",
+    "name": "and((2, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xfff0fff0fff0fffffffffffffffffff",
+    "name": "or((2, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000f0fff0fff0fff0fff",
+    "name": "majority((2, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf000f000f000ff0fff0fff0fff0ff",
+    "name": "mux((2, 1), (3, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f0000000000000",
+    "name": "and((2, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffffffff0f0fffffffffffff0f0",
+    "name": "or((2, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf0f00f0f0f0ff0f0f0f00f0f0f0ff0f0",
+    "name": "parity((2, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffff0f0f0f00000fffff0f0f0f00000",
+    "name": "majority((2, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff0f0ff0f00000ffff0f0ff0f00000",
+    "name": "mux((2, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f00000",
+    "name": "and((2, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xfffff0f0fffffffffffff0f0ffffffff",
+    "name": "or((2, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0ff0f0f0f00f0f0f0ff0f0f0f00f0f",
+    "name": "parity((2, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f00000fffff0f0f0f00000fffff0f0",
+    "name": "majority((2, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f00000ffff0f0ff0f00000ffff0f0f",
+    "name": "mux((2, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f000000000",
+    "name": "and((2, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xfffffffff0f0fffffffffffff0f0ffff",
+    "name": "or((2, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0ffff0000f0f0f0f0ffff0000f0f0",
+    "name": "majority((2, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0fffff0000f0f00f0fffff0000f0f0",
+    "name": "mux((2, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f0",
+    "name": "and((2, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0fffffffffffff0f0ffffffffffff",
+    "name": "or((2, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0ffff0000f0f0f0f0ffff",
+    "name": "majority((2, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f00f0fffff0000f0f00f0fffff",
+    "name": "mux((2, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f000000000000",
+    "name": "and((2, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffff0f0fffffffffffff0f0f",
+    "name": "or((2, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff0f0f0f0f0000ffff0f0f0f0f0000",
+    "name": "majority((2, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xfffff0f00f0f0000fffff0f00f0f0000",
+    "name": "mux((2, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f0000",
+    "name": "and((2, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff0f0fffffffffffff0f0fffffffff",
+    "name": "or((2, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0000ffff0f0f0f0f0000ffff0f0f",
+    "name": "majority((2, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0000fffff0f00f0f0000fffff0f0",
+    "name": "mux((2, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f00000000",
+    "name": "and((2, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff0f0fffffffffffff0f0fffff",
+    "name": "or((2, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0fffff00000f0f0f0fffff00000f0f",
+    "name": "majority((2, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0ffff00000f0ff0f0ffff00000f0f",
+    "name": "mux((2, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xf0f0000000000000f0f",
+    "name": "and((2, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0fffffffffffff0f0fffffffffffff",
+    "name": "or((2, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f0f0fffff00000f0f0f0fffff",
+    "name": "majority((2, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0ff0f0ffff00000f0ff0f0ffff",
+    "name": "mux((2, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f000000000000000000000",
+    "name": "and((2, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffffffff0f0fffff0f0",
+    "name": "or((2, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f00f0ff0f00f0f0f0ff0f00f0ff0f0",
+    "name": "parity((2, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffff0f0fffff0f0f0f00000f0f00000",
+    "name": "majority((2, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff0f0fffff0f0ff0f00000f0f00000",
+    "name": "mux((2, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000",
+    "name": "and((2, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xfffff0f0fffff0f0ffffffffffffffff",
+    "name": "or((2, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0ff0f00f0ff0f0f0f00f0ff0f00f0f",
+    "name": "parity((2, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000fffff0f0fffff0f0",
+    "name": "majority((2, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000ffff0f0fffff0f0f",
+    "name": "mux((2, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000000000000000",
+    "name": "and((2, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffff0f0fffff0f0ffff",
+    "name": "or((2, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0fffff0f0ffff0000f0f00000f0f0",
+    "name": "majority((2, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0fffff0f0fffff0000f0f00000f0f0",
+    "name": "mux((2, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f00000f0f0",
+    "name": "and((2, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0fffff0f0ffffffffffffffffffff",
+    "name": "or((2, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f0f0f0fffff0f0ffff",
+    "name": "majority((2, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f00f0fffff0f0fffff",
+    "name": "mux((2, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f00000000000000000000",
+    "name": "and((2, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffff0f0fffff0f0f",
+    "name": "or((2, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff0f0fffff0f0f0f0f00000f0f0000",
+    "name": "majority((2, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffff0f0fffff0f00f0f00000f0f0000",
+    "name": "mux((2, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f00000f0f0000",
+    "name": "and((2, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff0f0fffff0f0fffffffffffffffff",
+    "name": "or((2, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f0000ffff0f0fffff0f0f",
+    "name": "majority((2, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f0000fffff0f0fffff0f0",
+    "name": "mux((2, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f0000000000000000",
+    "name": "and((2, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff0f0fffff0f0fffff",
+    "name": "or((2, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0fffff0f0fffff00000f0f00000f0f",
+    "name": "majority((2, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0fffff0f0ffff00000f0f00000f0f",
+    "name": "mux((2, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f00000f0f",
+    "name": "and((2, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0fffff0f0fffffffffffffffffffff",
+    "name": "or((2, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0f0f0fffff0f0fffff",
+    "name": "majority((2, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f00000f0ff0f0fffff0f0ffff",
+    "name": "mux((2, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0000000000000000000000000",
+    "name": "and((2, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffffffffffff0f0f0f0",
+    "name": "or((2, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f00f0f0f0f0f0f0f0ff0f0f0f0",
+    "name": "parity((2, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffff0f0f0f0f0f0f0f000000000",
+    "name": "majority((2, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff0f0f0f0ff0f0f0f000000000",
+    "name": "mux((2, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000",
+    "name": "and((2, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xfffffffff0f0f0f0ffffffffffffffff",
+    "name": "or((2, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0ff0f0f0f0f0f0f0f00f0f0f0f",
+    "name": "parity((2, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000fffffffff0f0f0f0",
+    "name": "majority((2, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000ffffffff0f0f0f0f",
+    "name": "mux((2, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f00000000000000000",
+    "name": "and((2, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffffffffffff0f0f0f0ffffffff",
+    "name": "or((2, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f0ffffffff00000000f0f0f0f0",
+    "name": "majority((2, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0fffffffff00000000f0f0f0f0",
+    "name": "mux((2, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f0",
+    "name": "and((2, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0ffffffffffffffffffffffff",
+    "name": "or((2, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0f0ffffffff",
+    "name": "majority((2, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f00f0f0f0fffffffff",
+    "name": "mux((2, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f000000000000000000000000",
+    "name": "and((2, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffff0f0f0f0f",
+    "name": "or((2, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff0f0f0f0f0f0f0f0f00000000",
+    "name": "majority((2, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xfffffffff0f0f0f00f0f0f0f00000000",
+    "name": "mux((2, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f00000000",
+    "name": "and((2, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff0f0f0f0fffffffffffffffff",
+    "name": "or((2, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f00000000ffffffff0f0f0f0f",
+    "name": "majority((2, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f00000000fffffffff0f0f0f0",
+    "name": "mux((2, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0000000000000000",
+    "name": "and((2, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff0f0f0f0fffffffff",
+    "name": "or((2, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0fffffffff000000000f0f0f0f",
+    "name": "majority((2, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f0ffffffff000000000f0f0f0f",
+    "name": "mux((2, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xf0f0f0f",
+    "name": "and((2, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0fffffffffffffffffffffffff",
+    "name": "or((2, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0f0f0f0f0fffffffff",
+    "name": "majority((2, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xf0f0f0ff0f0f0f0ffffffff",
+    "name": "mux((2, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00000000000000ff00000000000000",
+    "name": "and((3, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffffff00ffffffffffffff00",
+    "name": "or((3, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff0000ff00ffff00ff0000ff00ffff00",
+    "name": "parity((3, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffff00ff000000ffffff00ff000000",
+    "name": "majority((3, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff00ffff000000ffff00ffff000000",
+    "name": "mux((3, 0), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff00000000000000ff000000",
+    "name": "and((3, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffffff00ffffffffffffff00ffffffff",
+    "name": "or((3, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff00ff0000ff00ffff00ff0000ff",
+    "name": "parity((3, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff000000ffffff00ff000000ffffff00",
+    "name": "majority((3, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff000000ffff00ffff000000ffff00ff",
+    "name": "mux((3, 0), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff00000000000000ff0000000000",
+    "name": "and((3, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffff00ffffffffffffff00ffff",
+    "name": "or((3, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xff00ffff0000ff00ff00ffff0000ff00",
+    "name": "majority((3, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffff0000ff0000ffffff0000ff00",
+    "name": "mux((3, 0), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xff00000000000000ff00",
+    "name": "and((3, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff00ffffffffffffff00ffffffffffff",
+    "name": "or((3, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff00ff00ffff0000ff00ff00ffff",
+    "name": "majority((3, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff0000ffffff0000ff0000ffffff",
+    "name": "mux((3, 0), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff00000000000000ff000000000000",
+    "name": "and((3, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffffffffff00ffffffffffffff00ff",
+    "name": "or((3, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffff00ff00ff0000ffff00ff00ff0000",
+    "name": "majority((3, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xffffff0000ff0000ffffff0000ff0000",
+    "name": "mux((3, 1), (4, 0), (5, 0))"
+  },
+  {
+    "mask": "0xff00000000000000ff0000",
+    "name": "and((3, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xffff00ffffffffffffff00ffffffffff",
+    "name": "or((3, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff0000ffff00ff00ff0000ffff00ff",
+    "name": "majority((3, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff0000ffffff0000ff0000ffffff00",
+    "name": "mux((3, 1), (4, 0), (5, 1))"
+  },
+  {
+    "mask": "0xff00000000000000ff00000000",
+    "name": "and((3, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffffff00ffffffffffffff00ffffff",
+    "name": "or((3, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xffffff000000ff00ffffff000000ff",
+    "name": "majority((3, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xff00ffff000000ffff00ffff000000ff",
+    "name": "mux((3, 1), (4, 1), (5, 0))"
+  },
+  {
+    "mask": "0xff00000000000000ff",
+    "name": "and((3, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xffffffffffffff00ffffffffffffff",
+    "name": "or((3, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff00ffffff000000ff00ffffff",
+    "name": "majority((3, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xffff00ffff000000ffff00ffff",
+    "name": "mux((3, 1), (4, 1), (5, 1))"
+  },
+  {
+    "mask": "0xff000000ff0000000000000000000000",
+    "name": "and((3, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffff00ffffff00",
+    "name": "or((3, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff0000ffff0000ff00ffff0000ffff00",
+    "name": "parity((3, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffff00ffffff00ff000000ff000000",
+    "name": "majority((3, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff00ffffff00ffff000000ff000000",
+    "name": "mux((3, 0), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff000000ff000000",
+    "name": "and((3, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffff00ffffff00ffffffffffffffff",
+    "name": "or((3, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffff00ff0000ffff0000ff",
+    "name": "parity((3, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff000000ffffff00ffffff00",
+    "name": "majority((3, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff000000ffff00ffffff00ff",
+    "name": "mux((3, 0), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff000000000000000000",
+    "name": "and((3, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffff00ffffff00ffff",
+    "name": "or((3, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ffffff00ffff0000ff000000ff00",
+    "name": "majority((3, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffff00ffffff0000ff000000ff00",
+    "name": "mux((3, 0), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff000000ff00",
+    "name": "and((3, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ffffff00ffffffffffffffffffff",
+    "name": "or((3, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff00ff00ffffff00ffff",
+    "name": "majority((3, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff0000ffffff00ffffff",
+    "name": "mux((3, 0), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff00000000000000000000",
+    "name": "and((3, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffff00ffffff00ff",
+    "name": "or((3, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff00ffffff00ff00ff000000ff0000",
+    "name": "majority((3, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffff00ffffff0000ff000000ff0000",
+    "name": "mux((3, 1), (4, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff000000ff0000",
+    "name": "and((3, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff00ffffff00ffffffffffffffffff",
+    "name": "or((3, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff0000ffff00ffffff00ff",
+    "name": "majority((3, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff0000ffffff00ffffff00",
+    "name": "mux((3, 1), (4, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff0000000000000000",
+    "name": "and((3, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff00ffffff00ffffff",
+    "name": "or((3, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffff00ffffff000000ff000000ff",
+    "name": "majority((3, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ffffff00ffff000000ff000000ff",
+    "name": "mux((3, 1), (4, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff000000ff",
+    "name": "and((3, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffffff00ffffffffffffffffffffff",
+    "name": "or((3, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ff00ffffff00ffffff",
+    "name": "majority((3, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff000000ffff00ffffff00ffff",
+    "name": "mux((3, 1), (4, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00000000000000000000000000",
+    "name": "and((3, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffffff00ff00",
+    "name": "or((3, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff0000ff00ff00ff00ffff00ff00",
+    "name": "parity((3, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffff00ff00ff00ff0000000000",
+    "name": "majority((3, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff00ff00ffff00ff0000000000",
+    "name": "mux((3, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff0000000000",
+    "name": "and((3, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffffff00ff00ffffffffffffffff",
+    "name": "or((3, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ffff00ff00ff00ff0000ff00ff",
+    "name": "parity((3, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff0000000000ffffffffff00ff00",
+    "name": "majority((3, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff0000000000ffffffff00ff00ff",
+    "name": "mux((3, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff000000000000000000",
+    "name": "and((3, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffff00ff00ffffffff",
+    "name": "or((3, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff00ffffffff00000000ff00ff00",
+    "name": "majority((3, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ffffffffff00000000ff00ff00",
+    "name": "mux((3, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff00",
+    "name": "and((3, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ffffffffffffffffffffffff",
+    "name": "or((3, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ff00ffffffff",
+    "name": "majority((3, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff0000ff00ffffffffff",
+    "name": "mux((3, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff000000000000000000000000",
+    "name": "and((3, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffff00ff00ff",
+    "name": "or((3, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff00ff00ff00ff00ff00000000",
+    "name": "majority((3, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffff00ff0000ff00ff00000000",
+    "name": "mux((3, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff00000000",
+    "name": "and((3, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff00ff00ffffffffffffffffff",
+    "name": "or((3, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00000000ffffffff00ff00ff",
+    "name": "majority((3, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00000000ffffffffff00ff00",
+    "name": "mux((3, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff0000000000000000",
+    "name": "and((3, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff00ff00ffffffffff",
+    "name": "or((3, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ffffffffff0000000000ff00ff",
+    "name": "majority((3, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff00ffffffff0000000000ff00ff",
+    "name": "mux((3, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xff00ff",
+    "name": "and((3, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ffffffffffffffffffffffffff",
+    "name": "or((3, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ff00ff00ffffffffff",
+    "name": "majority((3, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xff00ffff00ff00ffffffff",
+    "name": "mux((3, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000000000000000000000000000",
+    "name": "and((4, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffffffff0000",
+    "name": "or((4, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff00000000ffff0000ffffffff0000",
+    "name": "parity((4, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffff0000ffff000000000000",
+    "name": "majority((4, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff0000ffffffff000000000000",
+    "name": "mux((4, 0), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff000000000000",
+    "name": "and((4, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffffffff0000ffffffffffffffff",
+    "name": "or((4, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff0000ffff00000000ffff",
+    "name": "parity((4, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff000000000000ffffffffffff0000",
+    "name": "majority((4, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff000000000000ffffffff0000ffff",
+    "name": "mux((4, 0), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff00000000000000000000",
+    "name": "and((4, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffff0000ffffffff",
+    "name": "or((4, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffff0000ffffffff00000000ffff0000",
+    "name": "majority((4, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffff00000000ffff0000",
+    "name": "mux((4, 0), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffff0000",
+    "name": "and((4, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffffffffffffffffffffffff",
+    "name": "or((4, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffff0000ffffffff",
+    "name": "majority((4, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff00000000ffffffffffff",
+    "name": "mux((4, 0), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff000000000000000000000000",
+    "name": "and((4, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffff0000ffff",
+    "name": "or((4, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffff0000ffff0000ffff00000000",
+    "name": "majority((4, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffff00000000ffff00000000",
+    "name": "mux((4, 1), (5, 0), (6, 0))"
+  },
+  {
+    "mask": "0xffff00000000",
+    "name": "and((4, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff0000ffffffffffffffffffff",
+    "name": "or((4, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff00000000ffffffff0000ffff",
+    "name": "majority((4, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff00000000ffffffffffff0000",
+    "name": "mux((4, 1), (5, 0), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000000000000000",
+    "name": "and((4, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffffffff0000ffffffffffff",
+    "name": "or((4, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffffffffffff000000000000ffff",
+    "name": "majority((4, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffff0000ffffffff000000000000ffff",
+    "name": "mux((4, 1), (5, 1), (6, 0))"
+  },
+  {
+    "mask": "0xffff",
+    "name": "and((4, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffffffffffffffffffffffffffff",
+    "name": "or((4, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffff0000ffffffffffff",
+    "name": "majority((4, 1), (5, 1), (6, 1))"
+  },
+  {
+    "mask": "0xffffffff0000ffffffff",
+    "name": "mux((4, 1), (5, 1), (6, 1))"
+  }
+]

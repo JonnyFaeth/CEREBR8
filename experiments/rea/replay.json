@@ -1,0 +1,18 @@
+{
+  "same_host_byte_identical": {
+    "030": {
+      "environment.json": true,
+      "runs.csv": true,
+      "summary.json": true,
+      "worlds.jsonl.gz": true
+    },
+    "031": {
+      "environment.json": true,
+      "library.json": true,
+      "runs.csv": true,
+      "summary.json": true,
+      "trace.jsonl.gz": true,
+      "worlds.jsonl.gz": true
+    }
+  }
+}

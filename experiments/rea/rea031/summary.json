@@ -1,0 +1,981 @@
+{
+  "aggregate": {
+    "balance": {
+      "accepted": 1404,
+      "coverage": 0.3427734375,
+      "empty": 0,
+      "error": 0.161376953125,
+      "mean_survivors": 13.71875,
+      "mean_work": 20930,
+      "n": 4096,
+      "no_admissions": 3,
+      "risk": 0.0,
+      "rows": 64,
+      "wrong": 0
+    },
+    "random": {
+      "accepted": 844,
+      "coverage": 0.2060546875,
+      "empty": 0,
+      "error": 0.166259765625,
+      "mean_survivors": 34.90625,
+      "mean_work": 4784,
+      "n": 4096,
+      "no_admissions": 11,
+      "risk": 0.0,
+      "rows": 64,
+      "wrong": 0
+    },
+    "random_disagree": {
+      "accepted": 705,
+      "coverage": 0.172119140625,
+      "empty": 0,
+      "error": 0.1708984375,
+      "mean_survivors": 44.546875,
+      "mean_work": 20930,
+      "n": 4096,
+      "no_admissions": 12,
+      "risk": 0.0,
+      "rows": 64,
+      "wrong": 0
+    },
+    "spacefill": {
+      "accepted": 1099,
+      "coverage": 0.268310546875,
+      "empty": 0,
+      "error": 0.156005859375,
+      "mean_survivors": 22.359375,
+      "mean_work": 6066,
+      "n": 4096,
+      "no_admissions": 4,
+      "risk": 0.0,
+      "rows": 64,
+      "wrong": 0
+    }
+  },
+  "archive_sha256": {
+    "library.json": "9cfee80fa32144ca1780ac2155356226ef645ac1cc7e17862dfb319ae72b7244",
+    "runs.csv": "96162313c6fbd4b7e85d829bb4443489949ed133ec90ee0df1532f911c423427",
+    "trace.jsonl.gz": "89351f08b1c9a123e4594055f9ea5b96ba03957d58111f64eca7d9a069ae9bf0",
+    "worlds.jsonl.gz": "c90117d8bc7b4faa1bfa9b00923114812833f6d0b80662209a4bd60967c97100"
+  },
+  "contrasts": {
+    "random": {
+      "clusters": 64,
+      "hi": 0.14052697616060225,
+      "lo": -0.09322033898305085,
+      "point": 0.02936857562408223
+    },
+    "random_disagree": {
+      "clusters": 64,
+      "hi": 0.16302765647743814,
+      "lo": -0.06696428571428571,
+      "point": 0.055714285714285716
+    },
+    "spacefill": {
+      "clusters": 64,
+      "hi": 0.08801213960546282,
+      "lo": -0.18053097345132743,
+      "point": -0.03442879499217527
+    }
+  },
+  "families": {
+    "in_library": {
+      "12": {
+        "balance": {
+          "accepted": 1979,
+          "coverage": 0.96630859375,
+          "empty": 0,
+          "error": 0.0087890625,
+          "mean_survivors": 1.34375,
+          "mean_work": 36156,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 1173,
+          "coverage": 0.57275390625,
+          "empty": 0,
+          "error": 0.103515625,
+          "mean_survivors": 10.375,
+          "mean_work": 4968,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 1439,
+          "coverage": 0.70263671875,
+          "empty": 0,
+          "error": 0.06298828125,
+          "mean_survivors": 12.09375,
+          "mean_work": 36156,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 1549,
+          "coverage": 0.75634765625,
+          "empty": 0,
+          "error": 0.06396484375,
+          "mean_survivors": 4.59375,
+          "mean_work": 8316,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "16": {
+        "balance": {
+          "accepted": 2048,
+          "coverage": 1.0,
+          "empty": 0,
+          "error": 0.0,
+          "mean_survivors": 1,
+          "mean_work": 50278,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 1627,
+          "coverage": 0.79443359375,
+          "empty": 0,
+          "error": 0.05712890625,
+          "mean_survivors": 3.53125,
+          "mean_work": 5152,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 1823,
+          "coverage": 0.89013671875,
+          "empty": 0,
+          "error": 0.02099609375,
+          "mean_survivors": 4.03125,
+          "mean_work": 50278,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 1868,
+          "coverage": 0.912109375,
+          "empty": 0,
+          "error": 0.025390625,
+          "mean_survivors": 1.875,
+          "mean_work": 11222,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "4": {
+        "balance": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.28369140625,
+          "mean_survivors": 150.15625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.28369140625,
+          "mean_survivors": 150.15625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.28369140625,
+          "mean_survivors": 150.15625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.28369140625,
+          "mean_survivors": 150.15625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "8": {
+        "balance": {
+          "accepted": 609,
+          "coverage": 0.29736328125,
+          "empty": 0,
+          "error": 0.1884765625,
+          "mean_survivors": 13.09375,
+          "mean_work": 20930,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 387,
+          "coverage": 0.18896484375,
+          "empty": 0,
+          "error": 0.1962890625,
+          "mean_survivors": 32.96875,
+          "mean_work": 4784,
+          "n": 2048,
+          "no_admissions": 5,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 282,
+          "coverage": 0.1376953125,
+          "empty": 0,
+          "error": 0.2216796875,
+          "mean_survivors": 41.53125,
+          "mean_work": 20930,
+          "n": 2048,
+          "no_admissions": 7,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 565,
+          "coverage": 0.27587890625,
+          "empty": 0,
+          "error": 0.1865234375,
+          "mean_survivors": 19.21875,
+          "mean_work": 6066,
+          "n": 2048,
+          "no_admissions": 1,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      }
+    },
+    "noisy": {
+      "12": {
+        "balance": {
+          "accepted": 1078,
+          "coverage": 0.5263671875,
+          "empty": 15,
+          "error": 0.294921875,
+          "mean_survivors": 0.5625,
+          "mean_work": 34771.6875,
+          "n": 2048,
+          "no_admissions": 15,
+          "risk": 0.21985157699443414,
+          "rows": 32,
+          "wrong": 237
+        },
+        "random": {
+          "accepted": 562,
+          "coverage": 0.2744140625,
+          "empty": 18,
+          "error": 0.28369140625,
+          "mean_survivors": 5.03125,
+          "mean_work": 4968,
+          "n": 2048,
+          "no_admissions": 19,
+          "risk": 0.1601423487544484,
+          "rows": 32,
+          "wrong": 90
+        },
+        "random_disagree": {
+          "accepted": 932,
+          "coverage": 0.455078125,
+          "empty": 17,
+          "error": 0.29345703125,
+          "mean_survivors": 0.59375,
+          "mean_work": 32438.625,
+          "n": 2048,
+          "no_admissions": 17,
+          "risk": 0.23390557939914164,
+          "rows": 32,
+          "wrong": 218
+        },
+        "spacefill": {
+          "accepted": 739,
+          "coverage": 0.36083984375,
+          "empty": 18,
+          "error": 0.3291015625,
+          "mean_survivors": 1.9375,
+          "mean_work": 8316,
+          "n": 2048,
+          "no_admissions": 18,
+          "risk": 0.2368064952638701,
+          "rows": 32,
+          "wrong": 175
+        }
+      },
+      "16": {
+        "balance": {
+          "accepted": 256,
+          "coverage": 0.125,
+          "empty": 28,
+          "error": 0.3125,
+          "mean_survivors": 0.125,
+          "mean_work": 40540.375,
+          "n": 2048,
+          "no_admissions": 28,
+          "risk": 0.26171875,
+          "rows": 32,
+          "wrong": 67
+        },
+        "random": {
+          "accepted": 303,
+          "coverage": 0.14794921875,
+          "empty": 26,
+          "error": 0.2861328125,
+          "mean_survivors": 0.65625,
+          "mean_work": 5152,
+          "n": 2048,
+          "no_admissions": 26,
+          "risk": 0.033003300330033,
+          "rows": 32,
+          "wrong": 10
+        },
+        "random_disagree": {
+          "accepted": 448,
+          "coverage": 0.21875,
+          "empty": 25,
+          "error": 0.2880859375,
+          "mean_survivors": 0.21875,
+          "mean_work": 37983.0625,
+          "n": 2048,
+          "no_admissions": 25,
+          "risk": 0.21651785714285715,
+          "rows": 32,
+          "wrong": 97
+        },
+        "spacefill": {
+          "accepted": 298,
+          "coverage": 0.1455078125,
+          "empty": 27,
+          "error": 0.33056640625,
+          "mean_survivors": 0.28125,
+          "mean_work": 11222,
+          "n": 2048,
+          "no_admissions": 27,
+          "risk": 0.18456375838926176,
+          "rows": 32,
+          "wrong": 55
+        }
+      },
+      "4": {
+        "balance": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.35986328125,
+          "mean_survivors": 112.5,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.35986328125,
+          "mean_survivors": 112.5,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.35986328125,
+          "mean_survivors": 112.5,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.35986328125,
+          "mean_survivors": 112.5,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "8": {
+        "balance": {
+          "accepted": 858,
+          "coverage": 0.4189453125,
+          "empty": 0,
+          "error": 0.28662109375,
+          "mean_survivors": 8.5,
+          "mean_work": 20930,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.2692307692307692,
+          "rows": 32,
+          "wrong": 231
+        },
+        "random": {
+          "accepted": 551,
+          "coverage": 0.26904296875,
+          "empty": 5,
+          "error": 0.322265625,
+          "mean_survivors": 17.875,
+          "mean_work": 4784,
+          "n": 2048,
+          "no_admissions": 7,
+          "risk": 0.29038112522686027,
+          "rows": 32,
+          "wrong": 160
+        },
+        "random_disagree": {
+          "accepted": 961,
+          "coverage": 0.46923828125,
+          "empty": 2,
+          "error": 0.34814453125,
+          "mean_survivors": 7.28125,
+          "mean_work": 20930,
+          "n": 2048,
+          "no_admissions": 2,
+          "risk": 0.3381893860561915,
+          "rows": 32,
+          "wrong": 325
+        },
+        "spacefill": {
+          "accepted": 848,
+          "coverage": 0.4140625,
+          "empty": 2,
+          "error": 0.30615234375,
+          "mean_survivors": 10.84375,
+          "mean_work": 6066,
+          "n": 2048,
+          "no_admissions": 3,
+          "risk": 0.3018867924528302,
+          "rows": 32,
+          "wrong": 256
+        }
+      }
+    },
+    "out_of_library": {
+      "12": {
+        "balance": {
+          "accepted": 757,
+          "coverage": 0.36962890625,
+          "empty": 20,
+          "error": 0.50927734375,
+          "mean_survivors": 0.40625,
+          "mean_work": 34200.28125,
+          "n": 2048,
+          "no_admissions": 20,
+          "risk": 0.5046235138705416,
+          "rows": 32,
+          "wrong": 382
+        },
+        "random": {
+          "accepted": 223,
+          "coverage": 0.10888671875,
+          "empty": 27,
+          "error": 0.48876953125,
+          "mean_survivors": 0.5625,
+          "mean_work": 4968,
+          "n": 2048,
+          "no_admissions": 27,
+          "risk": 0.5246636771300448,
+          "rows": 32,
+          "wrong": 117
+        },
+        "random_disagree": {
+          "accepted": 576,
+          "coverage": 0.28125,
+          "empty": 23,
+          "error": 0.505859375,
+          "mean_survivors": 0.28125,
+          "mean_work": 31157.8125,
+          "n": 2048,
+          "no_admissions": 23,
+          "risk": 0.5381944444444444,
+          "rows": 32,
+          "wrong": 310
+        },
+        "spacefill": {
+          "accepted": 366,
+          "coverage": 0.1787109375,
+          "empty": 25,
+          "error": 0.49658203125,
+          "mean_survivors": 0.59375,
+          "mean_work": 8316,
+          "n": 2048,
+          "no_admissions": 25,
+          "risk": 0.5081967213114754,
+          "rows": 32,
+          "wrong": 186
+        }
+      },
+      "16": {
+        "balance": {
+          "accepted": 192,
+          "coverage": 0.09375,
+          "empty": 29,
+          "error": 0.505859375,
+          "mean_survivors": 0.09375,
+          "mean_work": 37355.59375,
+          "n": 2048,
+          "no_admissions": 29,
+          "risk": 0.484375,
+          "rows": 32,
+          "wrong": 93
+        },
+        "random": {
+          "accepted": 64,
+          "coverage": 0.03125,
+          "empty": 31,
+          "error": 0.48974609375,
+          "mean_survivors": 0.03125,
+          "mean_work": 5152,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.46875,
+          "rows": 32,
+          "wrong": 30
+        },
+        "random_disagree": {
+          "accepted": 64,
+          "coverage": 0.03125,
+          "empty": 31,
+          "error": 0.49853515625,
+          "mean_survivors": 0.03125,
+          "mean_work": 33435.53125,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.5625,
+          "rows": 32,
+          "wrong": 36
+        },
+        "spacefill": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "empty": 32,
+          "error": 0.4931640625,
+          "mean_survivors": 0,
+          "mean_work": 11222,
+          "n": 2048,
+          "no_admissions": 32,
+          "risk": null,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "4": {
+        "balance": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "empty": 0,
+          "error": 0.5009765625,
+          "mean_survivors": 88.625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 32,
+          "risk": null,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "empty": 0,
+          "error": 0.5009765625,
+          "mean_survivors": 88.625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 32,
+          "risk": null,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "empty": 0,
+          "error": 0.5009765625,
+          "mean_survivors": 88.625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 32,
+          "risk": null,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 0,
+          "coverage": 0.0,
+          "empty": 0,
+          "error": 0.5009765625,
+          "mean_survivors": 88.625,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 32,
+          "risk": null,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "8": {
+        "balance": {
+          "accepted": 951,
+          "coverage": 0.46435546875,
+          "empty": 0,
+          "error": 0.4970703125,
+          "mean_survivors": 5.5,
+          "mean_work": 20930,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.5131440588853838,
+          "rows": 32,
+          "wrong": 488
+        },
+        "random": {
+          "accepted": 691,
+          "coverage": 0.33740234375,
+          "empty": 9,
+          "error": 0.501953125,
+          "mean_survivors": 4.1875,
+          "mean_work": 4784,
+          "n": 2048,
+          "no_admissions": 9,
+          "risk": 0.5065123010130246,
+          "rows": 32,
+          "wrong": 350
+        },
+        "random_disagree": {
+          "accepted": 980,
+          "coverage": 0.478515625,
+          "empty": 3,
+          "error": 0.49951171875,
+          "mean_survivors": 8,
+          "mean_work": 20807.09375,
+          "n": 2048,
+          "no_admissions": 3,
+          "risk": 0.5,
+          "rows": 32,
+          "wrong": 490
+        },
+        "spacefill": {
+          "accepted": 1037,
+          "coverage": 0.50634765625,
+          "empty": 0,
+          "error": 0.49755859375,
+          "mean_survivors": 4.84375,
+          "mean_work": 6066,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.49373191899710706,
+          "rows": 32,
+          "wrong": 512
+        }
+      }
+    },
+    "skewed": {
+      "12": {
+        "balance": {
+          "accepted": 1882,
+          "coverage": 0.9189453125,
+          "empty": 0,
+          "error": 0.021484375,
+          "mean_survivors": 1.90625,
+          "mean_work": 36156,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 1034,
+          "coverage": 0.5048828125,
+          "empty": 0,
+          "error": 0.11767578125,
+          "mean_survivors": 13.0625,
+          "mean_work": 4968,
+          "n": 2048,
+          "no_admissions": 1,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 1322,
+          "coverage": 0.6455078125,
+          "empty": 0,
+          "error": 0.0751953125,
+          "mean_survivors": 13.96875,
+          "mean_work": 36156,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 1205,
+          "coverage": 0.58837890625,
+          "empty": 0,
+          "error": 0.10693359375,
+          "mean_survivors": 8.1875,
+          "mean_work": 8316,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "16": {
+        "balance": {
+          "accepted": 2048,
+          "coverage": 1.0,
+          "empty": 0,
+          "error": 0.0,
+          "mean_survivors": 1,
+          "mean_work": 50278,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 1453,
+          "coverage": 0.70947265625,
+          "empty": 0,
+          "error": 0.08837890625,
+          "mean_survivors": 6.25,
+          "mean_work": 5152,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 1777,
+          "coverage": 0.86767578125,
+          "empty": 0,
+          "error": 0.0302734375,
+          "mean_survivors": 4.6875,
+          "mean_work": 50278,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 1574,
+          "coverage": 0.7685546875,
+          "empty": 0,
+          "error": 0.07177734375,
+          "mean_survivors": 3.90625,
+          "mean_work": 11222,
+          "n": 2048,
+          "no_admissions": 0,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "4": {
+        "balance": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.18017578125,
+          "mean_survivors": 144.09375,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.18017578125,
+          "mean_survivors": 144.09375,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.18017578125,
+          "mean_survivors": 144.09375,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 1,
+          "coverage": 0.00048828125,
+          "empty": 0,
+          "error": 0.18017578125,
+          "mean_survivors": 144.09375,
+          "mean_work": 4600,
+          "n": 2048,
+          "no_admissions": 31,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      },
+      "8": {
+        "balance": {
+          "accepted": 795,
+          "coverage": 0.38818359375,
+          "empty": 0,
+          "error": 0.13427734375,
+          "mean_survivors": 14.34375,
+          "mean_work": 20930,
+          "n": 2048,
+          "no_admissions": 3,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random": {
+          "accepted": 457,
+          "coverage": 0.22314453125,
+          "empty": 0,
+          "error": 0.13623046875,
+          "mean_survivors": 36.84375,
+          "mean_work": 4784,
+          "n": 2048,
+          "no_admissions": 6,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "random_disagree": {
+          "accepted": 423,
+          "coverage": 0.20654296875,
+          "empty": 0,
+          "error": 0.1201171875,
+          "mean_survivors": 47.5625,
+          "mean_work": 20930,
+          "n": 2048,
+          "no_admissions": 5,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        },
+        "spacefill": {
+          "accepted": 534,
+          "coverage": 0.2607421875,
+          "empty": 0,
+          "error": 0.12548828125,
+          "mean_survivors": 25.5,
+          "mean_work": 6066,
+          "n": 2048,
+          "no_admissions": 3,
+          "risk": 0.0,
+          "rows": 32,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "final": {
+    "accepted": 4096,
+    "coverage": 1.0,
+    "empty": 0,
+    "error": 0.0,
+    "mean_survivors": 1,
+    "mean_work": 50278,
+    "n": 4096,
+    "no_admissions": 0,
+    "risk": 0.0,
+    "rows": 64,
+    "wrong": 0
+  },
+  "full_gate": false,
+  "gates": {
+    "final_coverage": true,
+    "final_risk": true,
+    "noisy": false,
+    "out_of_library": false,
+    "primary_coverage": false,
+    "primary_error_gain": false,
+    "primary_risk": true
+  },
+  "kind": "031",
+  "rows": 2048
+}

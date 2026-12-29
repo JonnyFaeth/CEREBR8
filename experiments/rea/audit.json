@@ -1,0 +1,19 @@
+{
+  "030": {
+    "hashes_verified": 2,
+    "predictions_recomputed": 20480,
+    "rows": 1280,
+    "stress_checks_recomputed": 16384,
+    "worlds": 160
+  },
+  "031": {
+    "choice_objectives_recomputed": 4138,
+    "hashes_verified": 4,
+    "library_size": 1416,
+    "predictions_recomputed": 131072,
+    "rows": 2048,
+    "trace_rows": 8192,
+    "worlds": 128
+  },
+  "scope": "Independent recalculation of archive scores and query choices, not independent reproduction or human review."
+}

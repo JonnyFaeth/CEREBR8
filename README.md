@@ -296,3 +296,5 @@ modestly and retained tainted priors. No trusted CORE promotion.
 ## Recursive Epistemic Adapter (REA) — experimental research branch
 
 [Design, frozen protocols, and boundaries](docs/rea/README.md): an exploratory complement to the Recursive Reality Adapter. REA starts with separately measured representation discovery and observable hypothesis-discriminating experiments. Historical RRA findings, including negative outcomes, are retained. REA does not establish consciousness, access to hidden reality, P=NP, or human/clinical efficacy.
+
+REA first-cycle outcomes: [030 representation lab](docs/rea/RESULTS_030.md), [031 evidence seeking](docs/rea/RESULTS_031.md), [next research decision](docs/rea/RESEARCH_DECISION_030_031.md), [working manuscript extension](docs/rea/MANUSCRIPT_REA_030_031.md). Neither full gate passed. 91 unit tests pass; same-host replays and archive checks do not replace independent confirmation.
