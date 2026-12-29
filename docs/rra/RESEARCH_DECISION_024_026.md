@@ -1,0 +1,30 @@
+# Research decision after RRA-024–026
+
+**2026-12-29 — retain all failed integrated gates. No CORE promotion.** Previous 001–023 manuscript draft cutoff retained; new results are exploratory follow-up, not an independent confirmation.
+
+## Results and disconfirmation
+
+| Test | What passed / evidence | What failed |
+|---|---|---|
+| [024 external](RESULTS_024.md) | Robust feedback .87615 vs unchanged feedback 1.14939 held-out macro NRMSE (-23.77%); catastrophic partitions 2 vs 4; 0 bad among 11 accepted | 14.06% worse than development-selected random .76817; kernel Ridge .68297 descriptively best; 11/24 coverage, hard support gate caps 13/24; family robustness; buck persistence best. |
+| [025 total-cost memory](RESULTS_025.md) | Related NRMSE .57402 vs empty disagreement .79039 (-27.38%, paired block interval 10.87–41.81%); exact nonlinear AST 29/128 vs 1/128; real vs sham .98510; matched source-inclusive labels/fits at fixed horizon | Unrelated 1.29821 vs 1.06133 (+22.32%); 3/56 wrong (5.36%), descriptive upper 15%; 56/192 supported coverage, 0 unrelated accepts. Not CPU/FLOP matched. |
+| [026 reversible revision](RESULTS_026.md) | 49 recurrent restorations; lower poison occupancy 29.28% vs random eviction 58.97%; recurrent RMSE .38039 vs frozen .53969; 28/777 wrong (3.60%) and 288/288 stress rejected | Calibration-selected random .34524 outperformed reversible (10.18% worse, interval of relative improvement −24.28% to +.46%); supported coverage 53.96%; family and poison gates fail (1/24 final poisoned streams; occupancy >10%); 454 vs 477 recurrent exact IDs. |
+
+RRA-024 is a public external simulation-data benchmark plus secondary measured one-step prediction, not a full SRBench evaluation or measured scientific world-model recovery. RRA-025 is superior on intentionally related synthetic families under equal *counted labels/fits* at 32 targets, not equal total CPU or arbitrary amortization. RRA-026 uses a finite manually authored dictionary and observable context tags, not autonomously invented representational primitives; seed contamination is deliberate. Interpreting rollback as admitting a retired structure based on new observations, rather than restoring previously fitted coefficients, matters.
+
+## Mechanistic conclusion and next decision
+
+1. **Memory benefit is conditional on relevance.** RRA-025 resolves the prior RRA-023 unfair label/fit-budget objection at a specified horizon. Related benefit transfers to a second designed nonlinear family pair; unsupported/unrelated mechanisms incur harm. Reuse is a candidate source, not evidence of correctness. Memory+random almost ties memory+disagreement; prioritize memory selection over complex query policy.
+2. **Domain-aware admission alone is too conservative.** The external study's support gate used accessible test features (not labels), blocking 11/24 held-out folds before calibration. Its ceiling is 54.17% coverage regardless of model fitting. Stronger acquisition or explicit domain partitioning is needed, not quietly loosening thresholds after results.
+3. **Explicit reversibility has value but complexity is not automatically an advantage.** The verified archive transition logs show feedback-conditioned retraction/restoration, not reliable superiority. Random eviction is a credible hard baseline and may be less vulnerable to stale context evidence. Retain simpler defaults until improved routing/admission beats them.
+4. **Separate resource budget, predictive accuracy, truth, and trust.** All new integrated gates failed. Counted fits/labels, CPU, storage, structural recovery and conditional risk must all be reported separately. Do not multiply sample rows into independent population draws. No neural intervention, subjective awareness or computational complexity breakthrough demonstrated.
+
+## Proposed next round (not executed or frozen)
+
+- **027 — applicability router:** Compare no-memory direct fitting, always-memory, and a low-cost *selective memory/no-memory routing policy* using selection and challenge evidence only. Allocate the same source-inclusive resource budget; held-out related, unrelated and smoothly interpolated families; compare with oracle relevance as an explicitly unattainable ceiling. Test whether selective routing preserves related gains and avoids negative transfer. Report route decisions and regret, calibration/coverage, and source acquisition cost. Freeze a protocol separately before execution.
+- **028 — coverage-seeking acquisition:** On external data, permit a fixed paid label budget in under-supported regions using public covariates, without target-outcome peeking or evaluation-label reuse. Hold separate test regions/trajectories; compare active selection vs matched random and space-filling, then strongest simple baseline. Acknowledge when realistic new observations cannot be obtained; do not claim physical intervention using offline datasets. Compare selective risk at matched coverage and ungated error.
+- **029 — memory revision ablation, only if warranted:** Isolate evidence-linked retirement/retrieval from random replacement using simple context-free or decayed evidence, identical archive capacity and budget. Include truly irrelevant or contradictory source archive, independent mechanisms and context noise; track contamination and recurrence. Do not add architecture merely to chase prior failure.
+
+**Decision rule:** If relevance routing cannot jointly preserve related gains and avoid unrelated harm, narrow RRA to bounded task-specific library reuse; if calibrated risk cannot be controlled at useful coverage, no trusted autonomous update. Seek independently designed held-out task families, code evaluation, and external human review before any claim of scientific novelty or production promotion.
+
+Internal assistants and the coordinating assistant verified archived results; same-host deterministic replays and source/protocol hashes are not independent external replication. No claim of human cognition or neuroscience efficacy.

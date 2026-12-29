@@ -86,3 +86,14 @@ adaptive solver and representation transfer subgates passing. 024
 risk-controlled verification, 025 compute-accounted solver selection,
 026 persistent memory with probation/revision/forgetting proposed.
 No production upgrade or inference of subjective awareness.
+
+## Update after RRA-024 through RRA-026
+
+[Research program](RESEARCH_PROGRAM_024_026.md) and [decision record](RESEARCH_DECISION_024_026.md).
+All three new integrated gates failed. 024 new robust feedback remains worse
+than simpler baselines; 025 demonstrates source-inclusive label/fit-matched
+related transfer but negative unrelated transfer and weak coverage; 026
+implements reversible storage but loses to random eviction. Prioritize selective
+memory applicability and coverage-seeking evidence acquisition before adding
+further complexity. Proposed 027–029 are unexecuted; new protocols required.
+[Manuscript addendum](consolidation/MANUSCRIPT_ADDENDUM_024_026.md).

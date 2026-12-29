@@ -2,6 +2,8 @@
 
 **Status (2026-12-29):** internal research audit and working manuscript, not peer-reviewed publication. 23 versions, 111,180 archival rows (not independent observations), 3 full version-level qualification passes. Retain all negative results. The latest memory/solver subgate gains do not qualify an autonomous trusted learner.
 
+**Follow-up through RRA-026:** [manuscript v0.2 addendum](MANUSCRIPT_ADDENDUM_024_026.md) and [research decision 024–026](../RESEARCH_DECISION_024_026.md). Three new joint gates failed; bounded source-inclusive transfer subgate passed. Old counts below refer to the original 001–023 cutoff.
+
 ## Read in order
 
 1. [Working manuscript v0.1](MANUSCRIPT_DRAFT.md) — scientific question, methods, evidence and limitations.

@@ -1,0 +1,678 @@
+{
+  "status": "independent raw-ledger calculations on same project; not external replication",
+  "rra024": {
+    "rows": 356,
+    "unique_splits": 44,
+    "development_comparator": "rra_random",
+    "checks": "scores, gate counts, protocol and runner hashes, split disjointness",
+    "stats": {
+      "development": {
+        "gplearn2560": {
+          "n": 16,
+          "mean_nrmse": 1.3986181450210982,
+          "family_mean_nrmse": {
+            "barmag": 1.4704498761820834,
+            "glider": 1.156217906157668,
+            "lv": 1.808031249907674,
+            "vdp": 1.1597735478369675
+          },
+          "accepted": 5,
+          "bad_accepted": 1,
+          "coverage": 0.3125,
+          "risk": 0.2,
+          "catastrophic": 3
+        },
+        "gplearn32": {
+          "n": 16,
+          "mean_nrmse": 1.192956966242332,
+          "family_mean_nrmse": {
+            "barmag": 0.7074758263377263,
+            "glider": 1.1232570958035573,
+            "lv": 1.7032229756175008,
+            "vdp": 1.2378719672105434
+          },
+          "accepted": 3,
+          "bad_accepted": 2,
+          "coverage": 0.1875,
+          "risk": 0.6666666666666666,
+          "catastrophic": 2
+        },
+        "kernel_ridge": {
+          "n": 16,
+          "mean_nrmse": 1.0121599749293537,
+          "family_mean_nrmse": {
+            "barmag": 0.5603924341719062,
+            "glider": 0.9892012960629084,
+            "lv": 1.5181644501070808,
+            "vdp": 0.9808817193755198
+          },
+          "accepted": 6,
+          "bad_accepted": 2,
+          "coverage": 0.375,
+          "risk": 0.3333333333333333,
+          "catastrophic": 2
+        },
+        "polynomial_ridge": {
+          "n": 16,
+          "mean_nrmse": 8.63425045716009,
+          "family_mean_nrmse": {
+            "barmag": 32.58099929344282,
+            "glider": 1.2369745652499307,
+            "lv": 0.5982008719907903,
+            "vdp": 0.12082709795681691
+          },
+          "accepted": 7,
+          "bad_accepted": 1,
+          "coverage": 0.4375,
+          "risk": 0.14285714285714285,
+          "catastrophic": 2
+        },
+        "rra_feedback": {
+          "n": 16,
+          "mean_nrmse": 1.2391323311123468,
+          "family_mean_nrmse": {
+            "barmag": 2.9957470603679135,
+            "glider": 0.9174080525098107,
+            "lv": 0.03022008288604093,
+            "vdp": 1.0131541286856216
+          },
+          "accepted": 4,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 2
+        },
+        "rra_random": {
+          "n": 16,
+          "mean_nrmse": 0.996062004491663,
+          "family_mean_nrmse": {
+            "barmag": 1.5529229490675178,
+            "glider": 0.929104141272089,
+            "lv": 0.4725498442080113,
+            "vdp": 1.0296710834190341
+          },
+          "accepted": 4,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 2
+        },
+        "rra_robust": {
+          "n": 16,
+          "mean_nrmse": 0.8958823533737602,
+          "family_mean_nrmse": {
+            "barmag": 1.458257743095675,
+            "glider": 0.9441209511081361,
+            "lv": 0.18265410829744722,
+            "vdp": 0.9984966109937826
+          },
+          "accepted": 4,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 2
+        },
+        "rra_static": {
+          "n": 16,
+          "mean_nrmse": 1.067709406541367,
+          "family_mean_nrmse": {
+            "barmag": 2.0149254624285837,
+            "glider": 1.008679986743979,
+            "lv": 0.03237501763118766,
+            "vdp": 1.214857159361718
+          },
+          "accepted": 5,
+          "bad_accepted": 0,
+          "coverage": 0.3125,
+          "risk": 0.0,
+          "catastrophic": 2
+        }
+      },
+      "heldout": {
+        "gplearn2560": {
+          "n": 24,
+          "mean_nrmse": 1.1163591309462597,
+          "family_mean_nrmse": {
+            "bacres": 0.337431240189015,
+            "predprey": 1.040018205499325,
+            "shearflow": 1.9716279471504392
+          },
+          "accepted": 9,
+          "bad_accepted": 1,
+          "coverage": 0.375,
+          "risk": 0.1111111111111111,
+          "catastrophic": 4
+        },
+        "gplearn32": {
+          "n": 24,
+          "mean_nrmse": 1.1607044368969366,
+          "family_mean_nrmse": {
+            "bacres": 0.8371677138565525,
+            "predprey": 1.2194141485135925,
+            "shearflow": 1.425531448320665
+          },
+          "accepted": 1,
+          "bad_accepted": 1,
+          "coverage": 0.041666666666666664,
+          "risk": 1.0,
+          "catastrophic": 3
+        },
+        "kernel_ridge": {
+          "n": 24,
+          "mean_nrmse": 0.6829724650778008,
+          "family_mean_nrmse": {
+            "bacres": 0.07996265487219031,
+            "predprey": 0.7595684206228766,
+            "shearflow": 1.2093863197383357
+          },
+          "accepted": 12,
+          "bad_accepted": 2,
+          "coverage": 0.5,
+          "risk": 0.16666666666666666,
+          "catastrophic": 1
+        },
+        "polynomial_ridge": {
+          "n": 24,
+          "mean_nrmse": 16.602809635914667,
+          "family_mean_nrmse": {
+            "bacres": 0.02944702774664491,
+            "predprey": 0.33171779197669515,
+            "shearflow": 49.44726408802067
+          },
+          "accepted": 11,
+          "bad_accepted": 0,
+          "coverage": 0.4583333333333333,
+          "risk": 0.0,
+          "catastrophic": 6
+        },
+        "rra_feedback": {
+          "n": 24,
+          "mean_nrmse": 1.1493878055764033,
+          "family_mean_nrmse": {
+            "bacres": 0.044743224687850594,
+            "predprey": 0.6443251882028103,
+            "shearflow": 2.759095003838549
+          },
+          "accepted": 11,
+          "bad_accepted": 0,
+          "coverage": 0.4583333333333333,
+          "risk": 0.0,
+          "catastrophic": 4
+        },
+        "rra_random": {
+          "n": 24,
+          "mean_nrmse": 0.7681652553927388,
+          "family_mean_nrmse": {
+            "bacres": 0.040746289678528703,
+            "predprey": 0.44028561944530065,
+            "shearflow": 1.823463857054387
+          },
+          "accepted": 12,
+          "bad_accepted": 0,
+          "coverage": 0.5,
+          "risk": 0.0,
+          "catastrophic": 2
+        },
+        "rra_robust": {
+          "n": 24,
+          "mean_nrmse": 0.8761501066145526,
+          "family_mean_nrmse": {
+            "bacres": 0.04909187540104289,
+            "predprey": 0.6488568557803146,
+            "shearflow": 1.9305015886623005
+          },
+          "accepted": 11,
+          "bad_accepted": 0,
+          "coverage": 0.4583333333333333,
+          "risk": 0.0,
+          "catastrophic": 2
+        },
+        "rra_static": {
+          "n": 24,
+          "mean_nrmse": 87.51396762329587,
+          "family_mean_nrmse": {
+            "bacres": 0.04352651331734135,
+            "predprey": 0.8443859579678789,
+            "shearflow": 261.6539903986024
+          },
+          "accepted": 12,
+          "bad_accepted": 1,
+          "coverage": 0.5,
+          "risk": 0.08333333333333333,
+          "catastrophic": 6
+        }
+      },
+      "measured": {
+        "gplearn2560": {
+          "n": 4,
+          "mean_nrmse": 0.11843953118118385,
+          "family_mean_nrmse": {
+            "buck": 0.11843953118118385
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        },
+        "gplearn32": {
+          "n": 4,
+          "mean_nrmse": 0.6377925491552217,
+          "family_mean_nrmse": {
+            "buck": 0.6377925491552217
+          },
+          "accepted": 0,
+          "bad_accepted": 0,
+          "coverage": 0.0,
+          "risk": null,
+          "catastrophic": 0
+        },
+        "kernel_ridge": {
+          "n": 4,
+          "mean_nrmse": 0.3181143100070445,
+          "family_mean_nrmse": {
+            "buck": 0.3181143100070445
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        },
+        "persistence": {
+          "n": 4,
+          "mean_nrmse": 0.11500705170723659,
+          "family_mean_nrmse": {
+            "buck": 0.11500705170723659
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        },
+        "polynomial_ridge": {
+          "n": 4,
+          "mean_nrmse": 0.20192340629135003,
+          "family_mean_nrmse": {
+            "buck": 0.20192340629135003
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        },
+        "rra_feedback": {
+          "n": 4,
+          "mean_nrmse": 0.1377205337305089,
+          "family_mean_nrmse": {
+            "buck": 0.1377205337305089
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        },
+        "rra_random": {
+          "n": 4,
+          "mean_nrmse": 0.14526097659237697,
+          "family_mean_nrmse": {
+            "buck": 0.14526097659237697
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        },
+        "rra_robust": {
+          "n": 4,
+          "mean_nrmse": 0.1377205337305089,
+          "family_mean_nrmse": {
+            "buck": 0.1377205337305089
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        },
+        "rra_static": {
+          "n": 4,
+          "mean_nrmse": 0.1357329966159577,
+          "family_mean_nrmse": {
+            "buck": 0.1357329966159577
+          },
+          "accepted": 1,
+          "bad_accepted": 0,
+          "coverage": 0.25,
+          "risk": 0.0,
+          "catastrophic": 0
+        }
+      }
+    }
+  },
+  "rra025": {
+    "rows": 2304,
+    "source_rows": 192,
+    "development_comparator": "empty_disagreement",
+    "total_labels": 126,
+    "total_fits": 64,
+    "checks": "source counts, all block budgets, related error/structure, selective counts",
+    "stats": {
+      "development": {
+        "empty_disagreement": {
+          "accepted": 16,
+          "wrong_accepted": 10,
+          "risk": 0.625,
+          "supported": 96,
+          "inlibrary_accepted": 16,
+          "coverage": 0.16666666666666666,
+          "stress": 32,
+          "stress_rejected": 32,
+          "related_nrmse": 0.7984691125276635,
+          "related_exact": 0,
+          "related_n": 64,
+          "unrelated_nrmse": 1.0703906199849456
+        },
+        "empty_random": {
+          "accepted": 13,
+          "wrong_accepted": 9,
+          "risk": 0.6923076923076923,
+          "supported": 96,
+          "inlibrary_accepted": 13,
+          "coverage": 0.13541666666666666,
+          "stress": 32,
+          "stress_rejected": 32,
+          "related_nrmse": 0.819277123452068,
+          "related_exact": 0,
+          "related_n": 64,
+          "unrelated_nrmse": 1.1627101724315694
+        },
+        "memory_disagreement": {
+          "accepted": 22,
+          "wrong_accepted": 3,
+          "risk": 0.13636363636363635,
+          "supported": 96,
+          "inlibrary_accepted": 22,
+          "coverage": 0.22916666666666666,
+          "stress": 32,
+          "stress_rejected": 32,
+          "related_nrmse": 0.6813820881608206,
+          "related_exact": 8,
+          "related_n": 64,
+          "unrelated_nrmse": 1.2557358254366577
+        },
+        "memory_random": {
+          "accepted": 20,
+          "wrong_accepted": 2,
+          "risk": 0.1,
+          "supported": 96,
+          "inlibrary_accepted": 20,
+          "coverage": 0.20833333333333334,
+          "stress": 32,
+          "stress_rejected": 32,
+          "related_nrmse": 0.6983716620359465,
+          "related_exact": 9,
+          "related_n": 64,
+          "unrelated_nrmse": 1.2784963309822164
+        },
+        "sham_disagreement": {
+          "accepted": 7,
+          "wrong_accepted": 3,
+          "risk": 0.42857142857142855,
+          "supported": 96,
+          "inlibrary_accepted": 7,
+          "coverage": 0.07291666666666667,
+          "stress": 32,
+          "stress_rejected": 32,
+          "related_nrmse": 0.9853055617430061,
+          "related_exact": 0,
+          "related_n": 64,
+          "unrelated_nrmse": 1.2711893016917657
+        },
+        "sham_random": {
+          "accepted": 7,
+          "wrong_accepted": 4,
+          "risk": 0.5714285714285714,
+          "supported": 96,
+          "inlibrary_accepted": 7,
+          "coverage": 0.07291666666666667,
+          "stress": 32,
+          "stress_rejected": 32,
+          "related_nrmse": 1.0596758614437225,
+          "related_exact": 0,
+          "related_n": 64,
+          "unrelated_nrmse": 1.2796631686725572
+        }
+      },
+      "evaluation": {
+        "empty_disagreement": {
+          "accepted": 32,
+          "wrong_accepted": 13,
+          "risk": 0.40625,
+          "supported": 192,
+          "inlibrary_accepted": 32,
+          "coverage": 0.16666666666666666,
+          "stress": 64,
+          "stress_rejected": 64,
+          "related_nrmse": 0.7903916605343699,
+          "related_exact": 1,
+          "related_n": 128,
+          "unrelated_nrmse": 1.0613337379522436
+        },
+        "empty_random": {
+          "accepted": 29,
+          "wrong_accepted": 7,
+          "risk": 0.2413793103448276,
+          "supported": 192,
+          "inlibrary_accepted": 29,
+          "coverage": 0.15104166666666666,
+          "stress": 64,
+          "stress_rejected": 64,
+          "related_nrmse": 0.8184190037971204,
+          "related_exact": 1,
+          "related_n": 128,
+          "unrelated_nrmse": 1.1362608268766006
+        },
+        "memory_disagreement": {
+          "accepted": 56,
+          "wrong_accepted": 3,
+          "risk": 0.05357142857142857,
+          "supported": 192,
+          "inlibrary_accepted": 56,
+          "coverage": 0.2916666666666667,
+          "stress": 64,
+          "stress_rejected": 64,
+          "related_nrmse": 0.5740183770445352,
+          "related_exact": 29,
+          "related_n": 128,
+          "unrelated_nrmse": 1.2982111171402515
+        },
+        "memory_random": {
+          "accepted": 57,
+          "wrong_accepted": 4,
+          "risk": 0.07017543859649122,
+          "supported": 192,
+          "inlibrary_accepted": 57,
+          "coverage": 0.296875,
+          "stress": 64,
+          "stress_rejected": 64,
+          "related_nrmse": 0.5750295329278581,
+          "related_exact": 29,
+          "related_n": 128,
+          "unrelated_nrmse": 1.2890177648981325
+        },
+        "sham_disagreement": {
+          "accepted": 18,
+          "wrong_accepted": 10,
+          "risk": 0.5555555555555556,
+          "supported": 192,
+          "inlibrary_accepted": 18,
+          "coverage": 0.09375,
+          "stress": 64,
+          "stress_rejected": 64,
+          "related_nrmse": 0.9850977731633235,
+          "related_exact": 0,
+          "related_n": 128,
+          "unrelated_nrmse": 1.2754824357152785
+        },
+        "sham_random": {
+          "accepted": 15,
+          "wrong_accepted": 4,
+          "risk": 0.26666666666666666,
+          "supported": 192,
+          "inlibrary_accepted": 15,
+          "coverage": 0.078125,
+          "stress": 64,
+          "stress_rejected": 64,
+          "related_nrmse": 0.9974364751328554,
+          "related_exact": 1,
+          "related_n": 128,
+          "unrelated_nrmse": 1.334870655705301
+        }
+      }
+    }
+  },
+  "rra026": {
+    "rows": 10368,
+    "audit_records": 10368,
+    "checks": "hashes, continuity, admission/rollback evidence provenance, resource counts, raw outcome aggregation",
+    "stats": {
+      "calibration": {
+        "frozen": {
+          "accepted": 293,
+          "wrong_accepted": 17,
+          "risk": 0.05802047781569966,
+          "supported": 720,
+          "inlibrary_accepted": 293,
+          "coverage": 0.40694444444444444,
+          "stress": 144,
+          "stress_rejected": 144,
+          "recurrent_rmse": 0.5754442474559915,
+          "recurrent_exact": 149,
+          "recurrent_n": 360,
+          "poison_final": 12,
+          "poison_active_fraction": 1,
+          "rollbacks": 0
+        },
+        "random_evict": {
+          "accepted": 392,
+          "wrong_accepted": 12,
+          "risk": 0.030612244897959183,
+          "supported": 720,
+          "inlibrary_accepted": 392,
+          "coverage": 0.5444444444444444,
+          "stress": 144,
+          "stress_rejected": 144,
+          "recurrent_rmse": 0.391811695812376,
+          "recurrent_exact": 231,
+          "recurrent_n": 360,
+          "poison_final": 0,
+          "poison_active_fraction": 0.5057870370370371,
+          "rollbacks": 33
+        },
+        "reversible": {
+          "accepted": 375,
+          "wrong_accepted": 17,
+          "risk": 0.04533333333333334,
+          "supported": 720,
+          "inlibrary_accepted": 375,
+          "coverage": 0.5208333333333334,
+          "stress": 144,
+          "stress_rejected": 144,
+          "recurrent_rmse": 0.42082104518528846,
+          "recurrent_exact": 212,
+          "recurrent_n": 360,
+          "poison_final": 0,
+          "poison_active_fraction": 0.3229166666666667,
+          "rollbacks": 23
+        },
+        "score_only": {
+          "accepted": 376,
+          "wrong_accepted": 17,
+          "risk": 0.04521276595744681,
+          "supported": 720,
+          "inlibrary_accepted": 376,
+          "coverage": 0.5222222222222223,
+          "stress": 144,
+          "stress_rejected": 144,
+          "recurrent_rmse": 0.41612679104131434,
+          "recurrent_exact": 215,
+          "recurrent_n": 360,
+          "poison_final": 0,
+          "poison_active_fraction": 0.5381944444444444,
+          "rollbacks": 20
+        }
+      },
+      "evaluation": {
+        "frozen": {
+          "accepted": 612,
+          "wrong_accepted": 37,
+          "risk": 0.06045751633986928,
+          "supported": 1440,
+          "inlibrary_accepted": 612,
+          "coverage": 0.425,
+          "stress": 288,
+          "stress_rejected": 288,
+          "recurrent_rmse": 0.5396865023288768,
+          "recurrent_exact": 325,
+          "recurrent_n": 720,
+          "poison_final": 24,
+          "poison_active_fraction": 1,
+          "rollbacks": 0
+        },
+        "random_evict": {
+          "accepted": 799,
+          "wrong_accepted": 29,
+          "risk": 0.03629536921151439,
+          "supported": 1440,
+          "inlibrary_accepted": 799,
+          "coverage": 0.5548611111111111,
+          "stress": 288,
+          "stress_rejected": 288,
+          "recurrent_rmse": 0.3452407599993276,
+          "recurrent_exact": 477,
+          "recurrent_n": 720,
+          "poison_final": 7,
+          "poison_active_fraction": 0.5896990740740741,
+          "rollbacks": 62
+        },
+        "reversible": {
+          "accepted": 777,
+          "wrong_accepted": 28,
+          "risk": 0.036036036036036036,
+          "supported": 1440,
+          "inlibrary_accepted": 777,
+          "coverage": 0.5395833333333333,
+          "stress": 288,
+          "stress_rejected": 288,
+          "recurrent_rmse": 0.38038999540459617,
+          "recurrent_exact": 454,
+          "recurrent_n": 720,
+          "poison_final": 1,
+          "poison_active_fraction": 0.29282407407407407,
+          "rollbacks": 49
+        },
+        "score_only": {
+          "accepted": 780,
+          "wrong_accepted": 33,
+          "risk": 0.04230769230769231,
+          "supported": 1440,
+          "inlibrary_accepted": 780,
+          "coverage": 0.5416666666666666,
+          "stress": 288,
+          "stress_rejected": 288,
+          "recurrent_rmse": 0.36621629714467224,
+          "recurrent_exact": 455,
+          "recurrent_n": 720,
+          "poison_final": 4,
+          "poison_active_fraction": 0.5410879629629629,
+          "rollbacks": 37
+        }
+      }
+    }
+  }
+}

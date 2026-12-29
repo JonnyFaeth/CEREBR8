@@ -265,3 +265,17 @@ retrospective intervals, frozen external-data pilot, and proposed confirmation
 plan. Three full version-level gates passed; recent memory and solver gains
 passed subgates but not the joint verification requirements. Manuscript is
 a draft, not peer-reviewed or independently replicated.
+
+### RRA 0.24–0.26 — external generalization, total-budget transfer, revision
+
+[Research program](docs/rra/RESEARCH_PROGRAM_024_026.md),
+[024 external results](docs/rra/RESULTS_024.md),
+[025 source-inclusive transfer](docs/rra/RESULTS_025.md),
+[026 evidence-linked revision](docs/rra/RESULTS_026.md),
+[decision and proposed next tests](docs/rra/RESEARCH_DECISION_024_026.md),
+[manuscript v0.2 addendum](docs/rra/consolidation/MANUSCRIPT_ADDENDUM_024_026.md).
+All three integrated gates failed. Related transfer improved 27.38% at a fixed
+32-target horizon with source-inclusive label/fit equality; unrelated-task
+regression and verification failed. Reversible memory did not beat simpler
+random eviction. This is exploratory bounded symbolic learning, not a trusted
+CORE update or independently replicated claim.

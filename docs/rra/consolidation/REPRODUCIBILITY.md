@@ -29,3 +29,10 @@ Use Python 3.12 for the pilot. Historical runs have their own precise environmen
 - Check data segregation, candidate generation, archive provenance, selection, evaluator-only truth, repeat seeds, failure retention and actual counts. Review measured-data preprocessing and lag reuse.
 - Re-run in a new environment, on new independently authored task families with a locked evaluator. For claims of comparative performance, reproduce a genuinely maintained external comparator under consistent tuning and computation, and report all results.
 - Check any submitted manuscript against the full evidence audit, review primary literature and confirm human authorship, affiliations, funding, conflicts, licenses and AI assistance. Provide review comments as corrections or GitHub issues. No journal or OSF submission has yet been made.
+
+## Follow-up 024–026
+
+- Prefit GitHub commits: [024](https://github.com/JonnyFaeth/CEREBR8/commit/661c5ca2e5b33a01103dfb77ee3e94f849866580), [025](https://github.com/JonnyFaeth/CEREBR8/commit/be135008f6665e4992f1f1c8257c317279def393), [026](https://github.com/JonnyFaeth/CEREBR8/commit/14c486c831a7eddd8910505a635772987e03ed05).
+- Result commits: [024–025](https://github.com/JonnyFaeth/CEREBR8/commit/39a2a3eb537b593df5a6d40f23116f92dee82110), [026](https://github.com/JonnyFaeth/CEREBR8/commit/40712596debd634ac75e8eb18afb8797fb4c6d1c).
+- All 75 unit tests pass in Python 3.12 / NumPy 2.3.5. [024](../PROTOCOL_024.md), [025](../PROTOCOL_025.md) and [026](../PROTOCOL_026.md) specify exact runners and archived data. Run each into a fresh output directory, not the original archive. For 026 concatenate the ordered compressed pieces before decompressing; do not decompress each byte-split piece independently.
+- Run `python scripts/audit_rra_024_026.py --output /tmp/rra_audit.json` to independently recompute point metrics and budgets from raw ledgers, verify hashes and transition/admission continuity. Original derived [audit](../../../experiments/rra_consolidation/audit_024_026.json). Same-host reproducibility is not independent replication.
