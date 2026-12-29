@@ -1,0 +1,45 @@
+{
+  "all_archives_byte_identical": true,
+  "files": {
+    "audit.jsonl.part01.xz": {
+      "bytes": 400000,
+      "identical": true,
+      "sha256": "d2510b54d0f36bb0390c317a4b18d155ef3e4ce0db1a889e35ca2653e78a5849"
+    },
+    "audit.jsonl.part02.xz": {
+      "bytes": 400000,
+      "identical": true,
+      "sha256": "31e9945f179955cb916a275deab5e6202ef9f30d28e87a7f8f189827b44ec25b"
+    },
+    "audit.jsonl.part03.xz": {
+      "bytes": 99180,
+      "identical": true,
+      "sha256": "58e150c79122cdb34d53867296cacba9f272ca477a7f7e8dfa8c0a0517f7a9e9"
+    },
+    "summary.json": {
+      "bytes": 36442,
+      "identical": true,
+      "sha256": "b3f470325fe9fda4ca803ef3b69619bd7e5cb918e0d3ef5eea7dd15e71c237db"
+    },
+    "worlds.csv.part01.xz": {
+      "bytes": 92640,
+      "identical": true,
+      "sha256": "b420b3ae8d63312e28a248f7ba82fcfea764c14669ab0f87c0d0bb420f26541c"
+    }
+  },
+  "initial_elapsed_seconds": 9.683962808001525,
+  "replay_elapsed_seconds": 10.558785135002836,
+  "row_audit_integrity": {
+    "admission_feedback_support_margin_and_version_integrity": true,
+    "audit_records": 8640,
+    "candidate_counts_and_gate_sign_thresholds": true,
+    "capacity_and_state_continuity": true,
+    "membership_transitions": 847,
+    "paired_invariant_policy_episode_checks": 2592,
+    "restores": 270,
+    "rows": 8640,
+    "same_feedback_hash_per_underlying_world": true,
+    "underlying_worlds": 864
+  },
+  "same_host_replay": true
+}
