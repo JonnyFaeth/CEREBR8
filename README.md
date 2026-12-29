@@ -87,3 +87,29 @@ verified subprograms, and compares against both the old fixed menu and a
 from-scratch synthesizer. See [protocol](docs/rra/PROTOCOL_002.md) and
 [results](docs/rra/RESULTS_002.md). Synthesis is constrained and evidence-gated;
 no claim of unbounded invention, conscious experience or general self-modification.
+
+### RRA v0.3–v0.5 — representation transfer, interventions, metareasoning
+
+The [cumulative research program](docs/rra/RESEARCH_PROGRAM_003_005.md) defines
+why each test follows the previous one, with prespecified hypotheses and
+acceptance gates. All three primary gates were missed; partial improvements,
+negative results, baselines and raw records are retained.
+
+| Version | Experiment | Primary result |
+|---|---|---|
+| v0.3 | [Learn parameterized macros and transfer](docs/rra/RESULTS_003.md) | 36/48 novel laws vs archive 0/48; missed 80% gate |
+| v0.4 | [Choose informative interventions](docs/rra/RESULTS_004.md) | 100% verified accuracy; 10.59% fewer observations vs random, missed gate |
+| v0.5 | [Select strategy under resource costs](docs/rra/RESULTS_005.md) | Adaptive costs 7.60% more than fixed random; sampled is stronger overall |
+
+```sh
+python -m cerebr8.cli rra3 --output experiments/rra/my_rra003_run
+python -m cerebr8.cli rra4 --output experiments/rra/my_rra004_run
+python -m cerebr8.cli rra5 --output experiments/rra/my_rra005_run
+python -m unittest discover -s tests -v
+```
+
+See [research decision record](docs/rra/RESEARCH_DECISION_003_005.md) for the
+end-goal alignment, deterministic repeatability checks, limitations and
+proposed next hypotheses. The 4,080 policy-world records are synthetic and
+not independent validation. The project does not claim access to hidden
+reality, altered consciousness, solved complexity classes or clinical benefit.

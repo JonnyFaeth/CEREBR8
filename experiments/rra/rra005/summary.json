@@ -1,0 +1,407 @@
+{
+  "protocol": "RRA-005",
+  "seeds": [
+    500,
+    501,
+    502,
+    503,
+    504,
+    505
+  ],
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "status": "synthetic; not independently validated",
+  "summary": {
+    "phases": {
+      "calibration": {
+        "random": {
+          "worlds": 144,
+          "accuracy": 0.9444444444444444,
+          "accepted": 136,
+          "mean_cost": 5730.527777777777,
+          "mean_validation_loss": 6286.083333333333,
+          "mean_queries": 5.5,
+          "mean_ops": 200.01388888888889,
+          "mean_ms": 0.023025312474247685,
+          "actions": {
+            "random": 144
+          },
+          "context": {
+            "1": {
+              "mean_cost": 204.77777777777777,
+              "accuracy": 0.9583333333333334,
+              "actions": {
+                "random": 72
+              }
+            },
+            "2000": {
+              "mean_cost": 11256.277777777777,
+              "accuracy": 0.9305555555555556,
+              "actions": {
+                "random": 72
+              }
+            }
+          }
+        },
+        "sampled": {
+          "worlds": 144,
+          "accuracy": 1,
+          "accepted": 144,
+          "mean_cost": 5560.819444444444,
+          "mean_validation_loss": 5560.819444444444,
+          "mean_queries": 4.895833333333333,
+          "mean_ops": 655.5972222222222,
+          "mean_ms": 0.15834386109898133,
+          "actions": {
+            "sampled": 144
+          },
+          "context": {
+            "1": {
+              "mean_cost": 668.6805555555555,
+              "accuracy": 1,
+              "actions": {
+                "sampled": 72
+              }
+            },
+            "2000": {
+              "mean_cost": 10452.958333333334,
+              "accuracy": 1,
+              "actions": {
+                "sampled": 72
+              }
+            }
+          }
+        },
+        "full": {
+          "worlds": 144,
+          "accuracy": 1,
+          "accepted": 144,
+          "mean_cost": 6887.993055555556,
+          "mean_validation_loss": 6887.993055555556,
+          "mean_queries": 4.763888888888889,
+          "mean_ops": 2135.6041666666665,
+          "mean_ms": 0.25880451385597153,
+          "actions": {
+            "full": 144
+          },
+          "context": {
+            "1": {
+              "mean_cost": 2143.902777777778,
+              "accuracy": 1,
+              "actions": {
+                "full": 72
+              }
+            },
+            "2000": {
+              "mean_cost": 11632.083333333334,
+              "accuracy": 1,
+              "actions": {
+                "full": 72
+              }
+            }
+          }
+        },
+        "frozen": {
+          "worlds": 144,
+          "accuracy": 0.9930555555555556,
+          "accepted": 143,
+          "mean_cost": 5668.138888888889,
+          "mean_validation_loss": 5737.583333333333,
+          "mean_queries": 5.256944444444445,
+          "mean_ops": 554.3263888888889,
+          "mean_ms": 0.08994575692769204,
+          "actions": {
+            "random": 73,
+            "sampled": 58,
+            "full": 13
+          },
+          "context": {
+            "1": {
+              "mean_cost": 430.5416666666667,
+              "accuracy": 0.9861111111111112,
+              "actions": {
+                "random": 56,
+                "sampled": 10,
+                "full": 6
+              }
+            },
+            "2000": {
+              "mean_cost": 10905.736111111111,
+              "accuracy": 1,
+              "actions": {
+                "random": 17,
+                "sampled": 48,
+                "full": 7
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "worlds": 144,
+          "accuracy": 0.9930555555555556,
+          "accepted": 143,
+          "mean_cost": 5668.138888888889,
+          "mean_validation_loss": 5737.583333333333,
+          "mean_queries": 5.256944444444445,
+          "mean_ops": 554.3263888888889,
+          "mean_ms": 0.09435103474212762,
+          "actions": {
+            "random": 73,
+            "sampled": 58,
+            "full": 13
+          },
+          "context": {
+            "1": {
+              "mean_cost": 430.5416666666667,
+              "accuracy": 0.9861111111111112,
+              "actions": {
+                "random": 56,
+                "sampled": 10,
+                "full": 6
+              }
+            },
+            "2000": {
+              "mean_cost": 10905.736111111111,
+              "accuracy": 1,
+              "actions": {
+                "random": 17,
+                "sampled": 48,
+                "full": 7
+              }
+            }
+          }
+        }
+      },
+      "evaluation": {
+        "random": {
+          "worlds": 288,
+          "accuracy": 0.9340277777777778,
+          "accepted": 269,
+          "mean_cost": 2905.4618055555557,
+          "mean_validation_loss": 3565.184027777778,
+          "mean_queries": 5.354166666666667,
+          "mean_ops": 200.06944444444446,
+          "mean_ms": 0.022007458344180327,
+          "actions": {
+            "random": 288
+          },
+          "context": {
+            "1": {
+              "mean_cost": 205.28703703703704,
+              "accuracy": 0.9305555555555556,
+              "actions": {
+                "random": 216
+              }
+            },
+            "2000": {
+              "mean_cost": 11005.986111111111,
+              "accuracy": 0.9444444444444444,
+              "actions": {
+                "random": 72
+              }
+            }
+          }
+        },
+        "sampled": {
+          "worlds": 288,
+          "accuracy": 1,
+          "accepted": 288,
+          "mean_cost": 3107.5208333333335,
+          "mean_validation_loss": 3107.5208333333335,
+          "mean_queries": 4.871527777777778,
+          "mean_ops": 638.6041666666666,
+          "mean_ms": 0.16985039236298385,
+          "actions": {
+            "sampled": 288
+          },
+          "context": {
+            "1": {
+              "mean_cost": 638.5277777777778,
+              "accuracy": 1,
+              "actions": {
+                "sampled": 216
+              }
+            },
+            "2000": {
+              "mean_cost": 10514.5,
+              "accuracy": 1,
+              "actions": {
+                "sampled": 72
+              }
+            }
+          }
+        },
+        "full": {
+          "worlds": 288,
+          "accuracy": 1,
+          "accepted": 288,
+          "mean_cost": 4553.645833333333,
+          "mean_validation_loss": 4553.645833333333,
+          "mean_queries": 4.784722222222222,
+          "mean_ops": 2140.34375,
+          "mean_ms": 0.2040378159146409,
+          "actions": {
+            "full": 288
+          },
+          "context": {
+            "1": {
+              "mean_cost": 2144.439814814815,
+              "accuracy": 1,
+              "actions": {
+                "full": 216
+              }
+            },
+            "2000": {
+              "mean_cost": 11781.263888888889,
+              "accuracy": 1,
+              "actions": {
+                "full": 72
+              }
+            }
+          }
+        },
+        "frozen": {
+          "worlds": 288,
+          "accuracy": 0.9513888888888888,
+          "accepted": 274,
+          "mean_cost": 2835.6354166666665,
+          "mean_validation_loss": 3321.746527777778,
+          "mean_queries": 5.163194444444445,
+          "mean_ops": 366.4270833333333,
+          "mean_ms": 0.06675976043071487,
+          "actions": {
+            "random": 180,
+            "sampled": 108
+          },
+          "context": {
+            "1": {
+              "mean_cost": 276.0138888888889,
+              "accuracy": 0.9351851851851852,
+              "actions": {
+                "random": 180,
+                "sampled": 36
+              }
+            },
+            "2000": {
+              "mean_cost": 10514.5,
+              "accuracy": 1,
+              "actions": {
+                "sampled": 72
+              }
+            }
+          }
+        },
+        "adaptive": {
+          "worlds": 288,
+          "accuracy": 0.9826388888888888,
+          "accepted": 283,
+          "mean_cost": 3126.2395833333335,
+          "mean_validation_loss": 3299.8506944444443,
+          "mean_queries": 4.9375,
+          "mean_ops": 657.2569444444445,
+          "mean_ms": 0.13390325697236627,
+          "actions": {
+            "random": 49,
+            "sampled": 221,
+            "full": 18
+          },
+          "context": {
+            "1": {
+              "mean_cost": 622.6805555555555,
+              "accuracy": 0.9768518518518519,
+              "actions": {
+                "random": 49,
+                "sampled": 155,
+                "full": 12
+              }
+            },
+            "2000": {
+              "mean_cost": 10636.916666666666,
+              "accuracy": 1,
+              "actions": {
+                "sampled": 66,
+                "full": 6
+              }
+            }
+          }
+        }
+      }
+    },
+    "h5": {
+      "best_fixed": "random",
+      "actual_cost_reduction": -0.0759871554172995,
+      "accuracy_delta": 0.04861111111111105,
+      "frozen_cost_reduction": -0.10248290910693902,
+      "frozen_accuracy_delta": 0.03125,
+      "pass_gate": false
+    }
+  },
+  "catalogs": [
+    {
+      "seed": 500,
+      "catalog": 144,
+      "setup_pred_evals": 13392,
+      "macros": [
+        "mul(mod5(x),x)",
+        "add(mod7(x),popcount(x))",
+        "add(square(x),x)",
+        "sub(square(x),div3(x))"
+      ]
+    },
+    {
+      "seed": 501,
+      "catalog": 144,
+      "setup_pred_evals": 13392,
+      "macros": [
+        "sub(square(x),div3(x))",
+        "add(mod7(x),popcount(x))",
+        "mul(mod5(x),x)",
+        "add(square(x),x)"
+      ]
+    },
+    {
+      "seed": 502,
+      "catalog": 144,
+      "setup_pred_evals": 13392,
+      "macros": [
+        "add(square(x),x)",
+        "add(mod7(x),popcount(x))",
+        "sub(square(x),div3(x))",
+        "mul(mod5(x),x)"
+      ]
+    },
+    {
+      "seed": 503,
+      "catalog": 144,
+      "setup_pred_evals": 13392,
+      "macros": [
+        "add(square(x),x)",
+        "sub(square(x),div3(x))",
+        "mul(mod5(x),x)",
+        "add(mod7(x),popcount(x))"
+      ]
+    },
+    {
+      "seed": 504,
+      "catalog": 144,
+      "setup_pred_evals": 13392,
+      "macros": [
+        "mul(mod5(x),x)",
+        "add(square(x),x)",
+        "add(mod7(x),popcount(x))",
+        "sub(square(x),div3(x))"
+      ]
+    },
+    {
+      "seed": 505,
+      "catalog": 144,
+      "setup_pred_evals": 13392,
+      "macros": [
+        "add(square(x),x)",
+        "mul(mod5(x),x)",
+        "sub(square(x),div3(x))",
+        "add(mod7(x),popcount(x))"
+      ]
+    }
+  ]
+}

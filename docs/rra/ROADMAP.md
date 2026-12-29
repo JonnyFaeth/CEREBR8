@@ -19,3 +19,16 @@ independent of the brain simulator and PIP/CEREBR8 Learn interface.
   benchmark and a compute-matched symbolic-regression comparator. Add active
   experiment selection to disambiguate equivalent hypotheses from observations;
   then investigate neural representational interventions with a separate protocol.
+
+## Update after RRA-003 through RRA-005
+
+The prior v0.3 neural-activation milestone above was deliberately deferred
+in favor of controlled symbolic transfer and noise tests, followed by active
+finite dynamical-system identification and adaptive strategy selection.
+See [the frozen research program](RESEARCH_PROGRAM_003_005.md) and
+[decision record](RESEARCH_DECISION_003_005.md). All three primary gates
+were missed. Keep verified macro transfer and sampled disagreement as
+reference capabilities; do not promote the adaptive strategy as superior.
+The proposed v0.6–v0.8 milestones in the decision record require new frozen
+protocols, stronger comparators, and external replication; no human study
+or neural intervention has been performed.
