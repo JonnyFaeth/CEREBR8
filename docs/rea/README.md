@@ -31,3 +31,8 @@ Publication here means versioned GitHub research artifacts, not peer-reviewed sc
 - [Research decision and 032 independent confirmation / model-inadequacy plan](RESEARCH_DECISION_030_031.md).
 - [Working manuscript extension](MANUSCRIPT_REA_030_031.md).
 - [Archive audit](../../experiments/rea/audit.json) and [replay](../../experiments/rea/replay.json). Both protocols remain as frozen, along with all outcomes.
+
+## 032 protocol checkpoint
+- [032A external-data representation transfer](PROTOCOL_032A.md), with independently authored packaged datasets but internal selection/execution.
+- [032B model inadequacy and bounded hypothesis expansion](PROTOCOL_032B.md), with separate reserved verification observations and strong static expanded grammar.
+- 032A is an external-data transfer check, not 030 direct same-mechanism independent replication. Independent human evaluation and transfer across independent problem families remain outstanding.
