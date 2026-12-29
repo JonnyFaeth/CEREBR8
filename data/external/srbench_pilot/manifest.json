@@ -1,0 +1,104 @@
+{
+  "notes": "Byte-identical snapshots; gplearn installed separately from PyPI. No benchmark result used in selection.",
+  "files": [
+    {
+      "destination": "data/external/srbench_pilot/d_lv1.txt",
+      "upstream_repo": "lacava/ode-strogatz",
+      "commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "path": "d_lv1.txt",
+      "blob_sha1": "76530de9df2676792784a1cfb53be2104b3064d1",
+      "sha256": "9fea69b3ec54715eeb75ac1b0d0529b4158eaa6110d10964a39c44a4fd3e9231",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/d_glider1.txt",
+      "upstream_repo": "lacava/ode-strogatz",
+      "commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "path": "d_glider1.txt",
+      "blob_sha1": "f0390b93634308d1c0a1087e7a8028b391a5fba9",
+      "sha256": "a7e558ec30909fe6a55780227fe9fe5db6f50fe9eee2b7cfb2b069dab1d651bc",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/d_barmag1.txt",
+      "upstream_repo": "lacava/ode-strogatz",
+      "commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "path": "d_barmag1.txt",
+      "blob_sha1": "af53bfbe8d5e4df2a409b004f2fe9da526e6ca3c",
+      "sha256": "30a273aedd9a5f5c5bb91b6bd4cfabf33d1c8a6707f7c75379061ed43999b4bd",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/d_vdp1.txt",
+      "upstream_repo": "lacava/ode-strogatz",
+      "commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "path": "d_vdp1.txt",
+      "blob_sha1": "cde3acd35a83c2330dc3d06bc74ee98e80c58d6a",
+      "sha256": "725e38df456b38db61053711e31aa453dfd93e049f8dd79cfc215ac050474f61",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/strogatz_lv1_pmlb_metadata.yaml",
+      "upstream_repo": "EpistasisLab/pmlb",
+      "commit": "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68",
+      "path": "datasets/strogatz_lv1/metadata.yaml",
+      "blob_sha1": "91e90b5b584b9f750b6a961cc75e143e94c0721a",
+      "sha256": "eec613bda8f57b3065106c1b5b3f3f303079613979af8c540d3fce3ed4d9c608",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/strogatz_glider1_pmlb_metadata.yaml",
+      "upstream_repo": "EpistasisLab/pmlb",
+      "commit": "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68",
+      "path": "datasets/strogatz_glider1/metadata.yaml",
+      "blob_sha1": "e7b8638ad54a6440a56e39a0e0926c10694f15bc",
+      "sha256": "a03f17242531302eccbd7e1762862f4cbc04321184b6c490c886cc2f076ca18d",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/strogatz_barmag1_pmlb_metadata.yaml",
+      "upstream_repo": "EpistasisLab/pmlb",
+      "commit": "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68",
+      "path": "datasets/strogatz_barmag1/metadata.yaml",
+      "blob_sha1": "4c896de200f851155385d43c1ecfb96faab837cb",
+      "sha256": "398e104b85a5a6453ca569725c6aec1a1184be785f11302cb41aae7de4b98e04",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/strogatz_vdp1_pmlb_metadata.yaml",
+      "upstream_repo": "EpistasisLab/pmlb",
+      "commit": "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68",
+      "path": "datasets/strogatz_vdp1/metadata.yaml",
+      "blob_sha1": "7d0099ab3b5a93e93d0d0ab29805593612a4b480",
+      "sha256": "9a4a90a1f3f1915fd70e11f759f974d1d6cab381edb11ec8f4231e8777e0d24c",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/STROGATZ_LICENSE",
+      "upstream_repo": "lacava/ode-strogatz",
+      "commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "path": "LICENSE",
+      "blob_sha1": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc",
+      "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/PMLB_LICENSE",
+      "upstream_repo": "EpistasisLab/pmlb",
+      "commit": "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68",
+      "path": "LICENSE",
+      "blob_sha1": "ac14bc5ab72e5c2fc5643d879ad6bcc2be4d260a",
+      "sha256": "98d698e9e4d7b51c87d47063c09c07ab938ebad830aeb3193361468e9331af09",
+      "hash_ok": true
+    },
+    {
+      "destination": "data/external/srbench_pilot/UPSTREAM_README.md",
+      "upstream_repo": "lacava/ode-strogatz",
+      "commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "path": "README.md",
+      "blob_sha1": "aa116afe392f53f2a78ec46d2dbc1eaaa2a67b58",
+      "sha256": "3b41973481a28fe6baea30d06387f68920a97d03331fca79ea8edb213f55dd99",
+      "hash_ok": true
+    }
+  ]
+}
