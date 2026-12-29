@@ -1,0 +1,125 @@
+{
+  "notes": "Byte-identical original Strogatz additions; previous snapshots referenced by hash; old buck records not independent new datasets",
+  "files": [
+    {
+      "path": "data/external/srbench_pilot/d_lv1.txt",
+      "sha256": "9fea69b3ec54715eeb75ac1b0d0529b4158eaa6110d10964a39c44a4fd3e9231",
+      "blob_sha1": "76530de9df2676792784a1cfb53be2104b3064d1",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_lv1.txt"
+    },
+    {
+      "path": "data/external/srbench_pilot/d_glider1.txt",
+      "sha256": "a7e558ec30909fe6a55780227fe9fe5db6f50fe9eee2b7cfb2b069dab1d651bc",
+      "blob_sha1": "f0390b93634308d1c0a1087e7a8028b391a5fba9",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_glider1.txt"
+    },
+    {
+      "path": "data/external/srbench_pilot/d_barmag1.txt",
+      "sha256": "30a273aedd9a5f5c5bb91b6bd4cfabf33d1c8a6707f7c75379061ed43999b4bd",
+      "blob_sha1": "af53bfbe8d5e4df2a409b004f2fe9da526e6ca3c",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_barmag1.txt"
+    },
+    {
+      "path": "data/external/srbench_pilot/d_vdp1.txt",
+      "sha256": "725e38df456b38db61053711e31aa453dfd93e049f8dd79cfc215ac050474f61",
+      "blob_sha1": "cde3acd35a83c2330dc3d06bc74ee98e80c58d6a",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_vdp1.txt"
+    },
+    {
+      "path": "data/external/srbench_pilot/STROGATZ_LICENSE",
+      "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+      "blob_sha1": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "path": "data/external/srbench_pilot/UPSTREAM_README.md",
+      "sha256": "3b41973481a28fe6baea30d06387f68920a97d03331fca79ea8edb213f55dd99",
+      "blob_sha1": "aa116afe392f53f2a78ec46d2dbc1eaaa2a67b58",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "README.md"
+    },
+    {
+      "path": "data/external/rra024/d_bacres1.txt",
+      "sha256": "15ad9b1dff17e8d53b32b03f5deb1570a365c4ee3b3e0e38a2793fc569f689c5",
+      "blob_sha1": "089f2e715dd434e759e50747ea76a6d3beb872cf",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_bacres1.txt"
+    },
+    {
+      "path": "data/external/rra024/d_bacres2.txt",
+      "sha256": "82c37eabe6469378648ef4379c9d114782508e9d1f4fef183a29dac133e048c9",
+      "blob_sha1": "eb41894d4bd0dba3d75156623c2faf920f4d7a30",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_bacres2.txt"
+    },
+    {
+      "path": "data/external/rra024/d_predprey1.txt",
+      "sha256": "07788bf32267922603d2ed077e7a6f46c04e8adf6522ee7218f9951363e021fe",
+      "blob_sha1": "5230a7ab54fe3d8a5528d2dac9dd8abba8814ed8",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_predprey1.txt"
+    },
+    {
+      "path": "data/external/rra024/d_predprey2.txt",
+      "sha256": "551969817a9b3e74868855dc3c258b47f1e359bd23ae17b167817cc695e66a7b",
+      "blob_sha1": "50d7d42ff4ade8aa3ecd9524d21a06791c7d0751",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_predprey2.txt"
+    },
+    {
+      "path": "data/external/rra024/d_shearflow1.txt",
+      "sha256": "3e52e15bddf15851c659992c3aecb535b60b5638caf18a3e429cc4c942bd61af",
+      "blob_sha1": "86fd806e79a6a32f0a105809e8b440f01d79d4c9",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_shearflow1.txt"
+    },
+    {
+      "path": "data/external/rra024/d_shearflow2.txt",
+      "sha256": "369478d7a78d7adfe3d021e5afbee949b759d6a3c9f8360208b11b7ce31f2df4",
+      "blob_sha1": "b8b208f0776818aa8aa9c3f187bea42e3b55197c",
+      "upstream_repo": "lacava/ode-strogatz",
+      "upstream_commit": "9e24b3ab8594cf4d32af27f09b5d800fd6b7130b",
+      "upstream_path": "d_shearflow2.txt"
+    },
+    {
+      "path": "data/external/buck/buck_id.csv",
+      "sha256": "d244920026305463079732a91f62968bc30121f651a5699279b42b7ee637c3e7",
+      "blob_sha1": "69b1b6b574fe487d3ba4e545071b7d0e457c634b",
+      "upstream_repo": "wilsonrljr/sysidentpy-data",
+      "upstream_commit": "919596b161f30176b66b449c715f678aad08fe17",
+      "upstream_path": "datasets/buck/buck_id.csv"
+    },
+    {
+      "path": "data/external/buck/buck_valid.csv",
+      "sha256": "adaaa29d0b677eaf7a3b36267f7fd8dc0afd6e9c1d7d054547a0e3f945e0c685",
+      "blob_sha1": "85affa385c40cd07ad677114623beb327bbb140e",
+      "upstream_repo": "wilsonrljr/sysidentpy-data",
+      "upstream_commit": "919596b161f30176b66b449c715f678aad08fe17",
+      "upstream_path": "datasets/buck/buck_valid.csv"
+    },
+    {
+      "path": "data/external/buck/LICENSE",
+      "sha256": "6ffe375548a97848c68c201d0256c2a050860f2b9990dafc6f896ebfd436a0bd",
+      "blob_sha1": "be828cd7323d6b17479689ccdef733c2db7748e9",
+      "upstream_repo": "wilsonrljr/sysidentpy-data",
+      "upstream_commit": "919596b161f30176b66b449c715f678aad08fe17",
+      "upstream_path": "LICENSE"
+    }
+  ]
+}
