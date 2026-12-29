@@ -256,3 +256,12 @@ PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/run_rra_021
 python scripts/reproduce_rra2123.py --output /tmp/rra2123
 python -m unittest discover -s tests -v
 ```
+
+### RRA research consolidation — manuscript and external pilot
+
+[Research consolidation index](docs/rra/consolidation/README.md) brings together
+all 23 versions, the evidence audit, working manuscript, prior-art review,
+retrospective intervals, frozen external-data pilot, and proposed confirmation
+plan. Three full version-level gates passed; recent memory and solver gains
+passed subgates but not the joint verification requirements. Manuscript is
+a draft, not peer-reviewed or independently replicated.
