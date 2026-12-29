@@ -1,0 +1,544 @@
+{
+  "protocol": "RRA-023",
+  "python": "3.12.16",
+  "summary": {
+    "source": {
+      "worlds": 96,
+      "accepted": 20,
+      "false_accepted": 1,
+      "exact": 12,
+      "source_fits": 9216,
+      "source_labels": 8064,
+      "source_feature_cost": 2144976,
+      "archive_n": 16,
+      "compound_n": 9
+    },
+    "splits": {
+      "calibration": {
+        "static": {
+          "n": 128,
+          "accepted": 0,
+          "wrong": 0,
+          "risk": null,
+          "inlib": 0,
+          "stress_reject": 1,
+          "correct_accept": 0.0,
+          "accept_rate": 0.0,
+          "upper": 1,
+          "related_rmse": 1.0963925960361147,
+          "reuse": 0,
+          "exact": 0,
+          "semantic": 0,
+          "mean_feature_cost": 15480,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 32,
+              "rmse": 1.1545789273431042,
+              "exact": 0,
+              "semantic": 0
+            },
+            "1": {
+              "n": 32,
+              "rmse": 1.038206264729125,
+              "exact": 0,
+              "semantic": 0
+            },
+            "2": {
+              "n": 32,
+              "rmse": 0.4657635457288197,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 32,
+              "rmse": 0.7936881645364762,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "random": {
+          "n": 128,
+          "accepted": 1,
+          "wrong": 0,
+          "risk": 0.0,
+          "inlib": 0.010416666666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.0078125,
+          "accept_rate": 0.0078125,
+          "upper": 1,
+          "related_rmse": 0.7601449979038435,
+          "reuse": 0.03125,
+          "exact": 1,
+          "semantic": 1,
+          "mean_feature_cost": 7520.8125,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 32,
+              "rmse": 0.952454831790981,
+              "exact": 0,
+              "semantic": 0
+            },
+            "1": {
+              "n": 32,
+              "rmse": 0.567835164016706,
+              "exact": 0,
+              "semantic": 0
+            },
+            "2": {
+              "n": 32,
+              "rmse": 0.4861730658789169,
+              "exact": 1,
+              "semantic": 1
+            },
+            "3": {
+              "n": 32,
+              "rmse": 0.6072582004009992,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "feedback": {
+          "n": 128,
+          "accepted": 1,
+          "wrong": 1,
+          "risk": 1.0,
+          "inlib": 0.010416666666666666,
+          "stress_reject": 1,
+          "correct_accept": 0.0,
+          "accept_rate": 0.0078125,
+          "upper": 1.0,
+          "related_rmse": 0.7547866733939316,
+          "reuse": 0.015625,
+          "exact": 1,
+          "semantic": 1,
+          "mean_feature_cost": 8104.6875,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 32,
+              "rmse": 0.9796183485494884,
+              "exact": 0,
+              "semantic": 0
+            },
+            "1": {
+              "n": 32,
+              "rmse": 0.5299549982383749,
+              "exact": 0,
+              "semantic": 0
+            },
+            "2": {
+              "n": 32,
+              "rmse": 0.46569253749600464,
+              "exact": 1,
+              "semantic": 1
+            },
+            "3": {
+              "n": 32,
+              "rmse": 0.608304319212217,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "disagreement": {
+          "n": 128,
+          "accepted": 2,
+          "wrong": 1,
+          "risk": 0.5,
+          "inlib": 0.020833333333333332,
+          "stress_reject": 1,
+          "correct_accept": 0.0078125,
+          "accept_rate": 0.015625,
+          "upper": 1,
+          "related_rmse": 0.7221208260429269,
+          "reuse": 0.046875,
+          "exact": 1,
+          "semantic": 2,
+          "mean_feature_cost": 10470.9375,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 32,
+              "rmse": 0.8754624774512212,
+              "exact": 0,
+              "semantic": 0
+            },
+            "1": {
+              "n": 32,
+              "rmse": 0.5687791746346327,
+              "exact": 0,
+              "semantic": 1
+            },
+            "2": {
+              "n": 32,
+              "rmse": 0.4624731369300477,
+              "exact": 1,
+              "semantic": 1
+            },
+            "3": {
+              "n": 32,
+              "rmse": 0.5614157884573602,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "memory_random": {
+          "n": 128,
+          "accepted": 20,
+          "wrong": 2,
+          "risk": 0.1,
+          "inlib": 0.20833333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.140625,
+          "accept_rate": 0.15625,
+          "upper": 0.19047619047619047,
+          "related_rmse": 0.36865241553349115,
+          "reuse": 0.671875,
+          "exact": 12,
+          "semantic": 13,
+          "mean_feature_cost": 8160.5625,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 32,
+              "rmse": 0.2990149384777234,
+              "exact": 11,
+              "semantic": 11
+            },
+            "1": {
+              "n": 32,
+              "rmse": 0.4382898925892589,
+              "exact": 1,
+              "semantic": 2
+            },
+            "2": {
+              "n": 32,
+              "rmse": 0.49625675804013736,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 32,
+              "rmse": 0.59380836416956,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "memory_disagreement": {
+          "n": 128,
+          "accepted": 20,
+          "wrong": 2,
+          "risk": 0.1,
+          "inlib": 0.20833333333333334,
+          "stress_reject": 1,
+          "correct_accept": 0.140625,
+          "accept_rate": 0.15625,
+          "upper": 0.19047619047619047,
+          "related_rmse": 0.3657450708269666,
+          "reuse": 0.671875,
+          "exact": 10,
+          "semantic": 11,
+          "mean_feature_cost": 10628.0625,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 32,
+              "rmse": 0.2888001702260644,
+              "exact": 9,
+              "semantic": 9
+            },
+            "1": {
+              "n": 32,
+              "rmse": 0.44268997142786887,
+              "exact": 1,
+              "semantic": 2
+            },
+            "2": {
+              "n": 32,
+              "rmse": 0.47866152270213796,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 32,
+              "rmse": 0.6060009268337242,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        }
+      },
+      "evaluation": {
+        "static": {
+          "n": 256,
+          "accepted": 1,
+          "wrong": 1,
+          "risk": 1.0,
+          "inlib": 0.005208333333333333,
+          "stress_reject": 1,
+          "correct_accept": 0.0,
+          "accept_rate": 0.00390625,
+          "upper": 1.0,
+          "related_rmse": 1.082967379885559,
+          "reuse": 0,
+          "exact": 0,
+          "semantic": 0,
+          "mean_feature_cost": 15480,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 64,
+              "rmse": 1.2068758236642987,
+              "exact": 0,
+              "semantic": 0
+            },
+            "1": {
+              "n": 64,
+              "rmse": 0.9590589361068196,
+              "exact": 0,
+              "semantic": 0
+            },
+            "2": {
+              "n": 64,
+              "rmse": 0.4825658799914143,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 64,
+              "rmse": 0.8871196700411571,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "random": {
+          "n": 256,
+          "accepted": 6,
+          "wrong": 1,
+          "risk": 0.16666666666666666,
+          "inlib": 0.03125,
+          "stress_reject": 1,
+          "correct_accept": 0.01953125,
+          "accept_rate": 0.0234375,
+          "upper": 0.3333333333333333,
+          "related_rmse": 0.8054715298414686,
+          "reuse": 0.078125,
+          "exact": 0,
+          "semantic": 0,
+          "mean_feature_cost": 7583.578125,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 64,
+              "rmse": 0.9744042655654451,
+              "exact": 0,
+              "semantic": 0
+            },
+            "1": {
+              "n": 64,
+              "rmse": 0.6365387941174923,
+              "exact": 0,
+              "semantic": 0
+            },
+            "2": {
+              "n": 64,
+              "rmse": 0.5092948759472792,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 64,
+              "rmse": 0.6596206918700045,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "feedback": {
+          "n": 256,
+          "accepted": 4,
+          "wrong": 1,
+          "risk": 0.25,
+          "inlib": 0.020833333333333332,
+          "stress_reject": 1,
+          "correct_accept": 0.01171875,
+          "accept_rate": 0.015625,
+          "upper": 0.6666666666666666,
+          "related_rmse": 0.8239064012700172,
+          "reuse": 0.03125,
+          "exact": 1,
+          "semantic": 1,
+          "mean_feature_cost": 8089.265625,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 64,
+              "rmse": 0.9908657356527897,
+              "exact": 1,
+              "semantic": 1
+            },
+            "1": {
+              "n": 64,
+              "rmse": 0.6569470668872449,
+              "exact": 0,
+              "semantic": 0
+            },
+            "2": {
+              "n": 64,
+              "rmse": 0.45797441124002586,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 64,
+              "rmse": 0.6453841599322814,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "disagreement": {
+          "n": 256,
+          "accepted": 6,
+          "wrong": 3,
+          "risk": 0.5,
+          "inlib": 0.03125,
+          "stress_reject": 1,
+          "correct_accept": 0.01171875,
+          "accept_rate": 0.0234375,
+          "upper": 0.8571428571428571,
+          "related_rmse": 0.792361635768061,
+          "reuse": 0.0390625,
+          "exact": 1,
+          "semantic": 1,
+          "mean_feature_cost": 10419.703125,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 64,
+              "rmse": 0.9654775588579907,
+              "exact": 1,
+              "semantic": 1
+            },
+            "1": {
+              "n": 64,
+              "rmse": 0.6192457126781313,
+              "exact": 0,
+              "semantic": 0
+            },
+            "2": {
+              "n": 64,
+              "rmse": 0.44635425565518927,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 64,
+              "rmse": 0.6095740376376642,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "memory_random": {
+          "n": 256,
+          "accepted": 48,
+          "wrong": 11,
+          "risk": 0.22916666666666666,
+          "inlib": 0.25,
+          "stress_reject": 1,
+          "correct_accept": 0.14453125,
+          "accept_rate": 0.1875,
+          "upper": 0.3,
+          "related_rmse": 0.4527931756890778,
+          "reuse": 0.640625,
+          "exact": 18,
+          "semantic": 20,
+          "mean_feature_cost": 8141.859375,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 64,
+              "rmse": 0.49123504566294107,
+              "exact": 14,
+              "semantic": 14
+            },
+            "1": {
+              "n": 64,
+              "rmse": 0.4143513057152145,
+              "exact": 4,
+              "semantic": 6
+            },
+            "2": {
+              "n": 64,
+              "rmse": 0.47470237359195466,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 64,
+              "rmse": 0.6339711298254346,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        },
+        "memory_disagreement": {
+          "n": 256,
+          "accepted": 49,
+          "wrong": 10,
+          "risk": 0.20408163265306123,
+          "inlib": 0.2552083333333333,
+          "stress_reject": 1,
+          "correct_accept": 0.15234375,
+          "accept_rate": 0.19140625,
+          "upper": 0.2708333333333333,
+          "related_rmse": 0.4367799636850411,
+          "reuse": 0.6171875,
+          "exact": 20,
+          "semantic": 22,
+          "mean_feature_cost": 10545.234375,
+          "mean_fits": 32,
+          "families": {
+            "0": {
+              "n": 64,
+              "rmse": 0.4407056127777864,
+              "exact": 16,
+              "semantic": 16
+            },
+            "1": {
+              "n": 64,
+              "rmse": 0.43285431459229573,
+              "exact": 4,
+              "semantic": 6
+            },
+            "2": {
+              "n": 64,
+              "rmse": 0.4627778413896524,
+              "exact": 0,
+              "semantic": 0
+            },
+            "3": {
+              "n": 64,
+              "rmse": 0.6296656127826603,
+              "exact": 0,
+              "semantic": 0
+            }
+          }
+        }
+      }
+    },
+    "invention_pass": true,
+    "comparators_pass": true,
+    "verification_pass": false,
+    "memory_pass": true,
+    "h23": false
+  }
+}

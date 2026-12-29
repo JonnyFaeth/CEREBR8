@@ -1,0 +1,519 @@
+[
+  {
+    "expression": "add(u,x)",
+    "tree": [
+      "add",
+      "u",
+      "x"
+    ],
+    "depth": 1,
+    "count": 9,
+    "provenance": [
+      {
+        "seed": 2300,
+        "episode": 3,
+        "gate_score": 0.5385859787357572,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2301,
+        "episode": 1,
+        "gate_score": 0.7764832056041856,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2302,
+        "episode": 2,
+        "gate_score": 0.42143398360221324,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2302,
+        "episode": 3,
+        "gate_score": 0.6776546630455657,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2303,
+        "episode": 1,
+        "gate_score": 0.6252144036434757,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2304,
+        "episode": 0,
+        "gate_score": 0.2713732392122904,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2305,
+        "episode": 0,
+        "gate_score": 0.31821562547085147,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2307,
+        "episode": 1,
+        "gate_score": 0.7092631605786589,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2307,
+        "episode": 6,
+        "gate_score": 0.9476935138850363,
+        "source_expression": "cos(mul(add(u,x),sin(u)))"
+      }
+    ]
+  },
+  {
+    "expression": "sin(add(u,x))",
+    "tree": [
+      "sin",
+      [
+        "add",
+        "u",
+        "x"
+      ]
+    ],
+    "depth": 2,
+    "count": 8,
+    "provenance": [
+      {
+        "seed": 2300,
+        "episode": 3,
+        "gate_score": 0.5385859787357572,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2301,
+        "episode": 1,
+        "gate_score": 0.7764832056041856,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2302,
+        "episode": 2,
+        "gate_score": 0.42143398360221324,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2302,
+        "episode": 3,
+        "gate_score": 0.6776546630455657,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2303,
+        "episode": 1,
+        "gate_score": 0.6252144036434757,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2304,
+        "episode": 0,
+        "gate_score": 0.2713732392122904,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2305,
+        "episode": 0,
+        "gate_score": 0.31821562547085147,
+        "source_expression": "sin(add(u,x))"
+      },
+      {
+        "seed": 2307,
+        "episode": 1,
+        "gate_score": 0.7092631605786589,
+        "source_expression": "sin(add(u,x))"
+      }
+    ]
+  },
+  {
+    "expression": "mul(u,x)",
+    "tree": [
+      "mul",
+      "u",
+      "x"
+    ],
+    "depth": 1,
+    "count": 7,
+    "provenance": [
+      {
+        "seed": 2300,
+        "episode": 4,
+        "gate_score": 0.4890855483943262,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2300,
+        "episode": 5,
+        "gate_score": 1.013844631268552,
+        "source_expression": "mul(u,x)"
+      },
+      {
+        "seed": 2300,
+        "episode": 6,
+        "gate_score": 0.7512632718780141,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2303,
+        "episode": 4,
+        "gate_score": 0.3760791755972654,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2304,
+        "episode": 6,
+        "gate_score": 0.23771268102700283,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2305,
+        "episode": 4,
+        "gate_score": 1.0861095011640336,
+        "source_expression": "sin(mul(u,x))"
+      },
+      {
+        "seed": 2306,
+        "episode": 5,
+        "gate_score": 0.8657258783644497,
+        "source_expression": "mul(abs(sin(x)),tanh(mul(u,x)))"
+      }
+    ]
+  },
+  {
+    "expression": "tanh(mul(u,x))",
+    "tree": [
+      "tanh",
+      [
+        "mul",
+        "u",
+        "x"
+      ]
+    ],
+    "depth": 2,
+    "count": 5,
+    "provenance": [
+      {
+        "seed": 2300,
+        "episode": 4,
+        "gate_score": 0.4890855483943262,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2300,
+        "episode": 6,
+        "gate_score": 0.7512632718780141,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2303,
+        "episode": 4,
+        "gate_score": 0.3760791755972654,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2304,
+        "episode": 6,
+        "gate_score": 0.23771268102700283,
+        "source_expression": "tanh(mul(u,x))"
+      },
+      {
+        "seed": 2306,
+        "episode": 5,
+        "gate_score": 0.8657258783644497,
+        "source_expression": "mul(abs(sin(x)),tanh(mul(u,x)))"
+      }
+    ]
+  },
+  {
+    "expression": "tanh(u)",
+    "tree": [
+      "tanh",
+      "u"
+    ],
+    "depth": 1,
+    "count": 3,
+    "provenance": [
+      {
+        "seed": 2301,
+        "episode": 6,
+        "gate_score": 0.8135900283072276,
+        "source_expression": "mul(tanh(u),tanh(x))"
+      },
+      {
+        "seed": 2304,
+        "episode": 7,
+        "gate_score": 0.8264623791361296,
+        "source_expression": "mul(tanh(u),tanh(x))"
+      },
+      {
+        "seed": 2306,
+        "episode": 7,
+        "gate_score": 0.7014948797862787,
+        "source_expression": "mul(add(x,x),tanh(u))"
+      }
+    ]
+  },
+  {
+    "expression": "sin(u)",
+    "tree": [
+      "sin",
+      "u"
+    ],
+    "depth": 1,
+    "count": 2,
+    "provenance": [
+      {
+        "seed": 2303,
+        "episode": 5,
+        "gate_score": 0.5734140424324868,
+        "source_expression": "abs(add(sin(u),x))"
+      },
+      {
+        "seed": 2307,
+        "episode": 6,
+        "gate_score": 0.9476935138850363,
+        "source_expression": "cos(mul(add(u,x),sin(u)))"
+      }
+    ]
+  },
+  {
+    "expression": "mul(tanh(u),tanh(x))",
+    "tree": [
+      "mul",
+      [
+        "tanh",
+        "u"
+      ],
+      [
+        "tanh",
+        "x"
+      ]
+    ],
+    "depth": 2,
+    "count": 2,
+    "provenance": [
+      {
+        "seed": 2301,
+        "episode": 6,
+        "gate_score": 0.8135900283072276,
+        "source_expression": "mul(tanh(u),tanh(x))"
+      },
+      {
+        "seed": 2304,
+        "episode": 7,
+        "gate_score": 0.8264623791361296,
+        "source_expression": "mul(tanh(u),tanh(x))"
+      }
+    ]
+  },
+  {
+    "expression": "tanh(x)",
+    "tree": [
+      "tanh",
+      "x"
+    ],
+    "depth": 1,
+    "count": 2,
+    "provenance": [
+      {
+        "seed": 2301,
+        "episode": 6,
+        "gate_score": 0.8135900283072276,
+        "source_expression": "mul(tanh(u),tanh(x))"
+      },
+      {
+        "seed": 2304,
+        "episode": 7,
+        "gate_score": 0.8264623791361296,
+        "source_expression": "mul(tanh(u),tanh(x))"
+      }
+    ]
+  },
+  {
+    "expression": "abs(add(sin(u),x))",
+    "tree": [
+      "abs",
+      [
+        "add",
+        [
+          "sin",
+          "u"
+        ],
+        "x"
+      ]
+    ],
+    "depth": 3,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2303,
+        "episode": 5,
+        "gate_score": 0.5734140424324868,
+        "source_expression": "abs(add(sin(u),x))"
+      }
+    ]
+  },
+  {
+    "expression": "add(sin(u),x)",
+    "tree": [
+      "add",
+      [
+        "sin",
+        "u"
+      ],
+      "x"
+    ],
+    "depth": 2,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2303,
+        "episode": 5,
+        "gate_score": 0.5734140424324868,
+        "source_expression": "abs(add(sin(u),x))"
+      }
+    ]
+  },
+  {
+    "expression": "add(x,x)",
+    "tree": [
+      "add",
+      "x",
+      "x"
+    ],
+    "depth": 1,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2306,
+        "episode": 7,
+        "gate_score": 0.7014948797862787,
+        "source_expression": "mul(add(x,x),tanh(u))"
+      }
+    ]
+  },
+  {
+    "expression": "mul(add(x,x),tanh(u))",
+    "tree": [
+      "mul",
+      [
+        "add",
+        "x",
+        "x"
+      ],
+      [
+        "tanh",
+        "u"
+      ]
+    ],
+    "depth": 2,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2306,
+        "episode": 7,
+        "gate_score": 0.7014948797862787,
+        "source_expression": "mul(add(x,x),tanh(u))"
+      }
+    ]
+  },
+  {
+    "expression": "abs(sin(x))",
+    "tree": [
+      "abs",
+      [
+        "sin",
+        "x"
+      ]
+    ],
+    "depth": 2,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2306,
+        "episode": 5,
+        "gate_score": 0.8657258783644497,
+        "source_expression": "mul(abs(sin(x)),tanh(mul(u,x)))"
+      }
+    ]
+  },
+  {
+    "expression": "mul(abs(sin(x)),tanh(mul(u,x)))",
+    "tree": [
+      "mul",
+      [
+        "abs",
+        [
+          "sin",
+          "x"
+        ]
+      ],
+      [
+        "tanh",
+        [
+          "mul",
+          "u",
+          "x"
+        ]
+      ]
+    ],
+    "depth": 3,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2306,
+        "episode": 5,
+        "gate_score": 0.8657258783644497,
+        "source_expression": "mul(abs(sin(x)),tanh(mul(u,x)))"
+      }
+    ]
+  },
+  {
+    "expression": "sin(x)",
+    "tree": [
+      "sin",
+      "x"
+    ],
+    "depth": 1,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2306,
+        "episode": 5,
+        "gate_score": 0.8657258783644497,
+        "source_expression": "mul(abs(sin(x)),tanh(mul(u,x)))"
+      }
+    ]
+  },
+  {
+    "expression": "cos(mul(add(u,x),sin(u)))",
+    "tree": [
+      "cos",
+      [
+        "mul",
+        [
+          "add",
+          "u",
+          "x"
+        ],
+        [
+          "sin",
+          "u"
+        ]
+      ]
+    ],
+    "depth": 3,
+    "count": 1,
+    "provenance": [
+      {
+        "seed": 2307,
+        "episode": 6,
+        "gate_score": 0.9476935138850363,
+        "source_expression": "cos(mul(add(u,x),sin(u)))"
+      }
+    ]
+  }
+]

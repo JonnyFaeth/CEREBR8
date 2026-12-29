@@ -78,3 +78,11 @@ challenge under combined shift, 022 prospectively chosen sparse
 solver/stable recursion, 023 verified reusable grammar discovery.
 Independent reproduction remains open. No unconstrained self-modification
 or consciousness claim.
+
+## Update after RRA-021 through RRA-023
+[Frozen protocol](RESEARCH_PROGRAM_021_023.md);
+[decision](RESEARCH_DECISION_021_023.md). All joint gates failed despite
+adaptive solver and representation transfer subgates passing. 024
+risk-controlled verification, 025 compute-accounted solver selection,
+026 persistent memory with probation/revision/forgetting proposed.
+No production upgrade or inference of subjective awareness.

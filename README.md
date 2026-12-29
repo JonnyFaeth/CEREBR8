@@ -235,3 +235,24 @@ PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/run_rra_018
 python scripts/reproduce_rra1820.py --output /tmp/rra1820
 python -m unittest discover -s tests -v
 ```
+
+### RRA v0.21–v0.23 — adaptive disconfirmation, solver choice and compositional memory
+
+[Prospective protocol](docs/rra/RESEARCH_PROGRAM_021_023.md),
+[decision](docs/rra/RESEARCH_DECISION_021_023.md),
+[replay](docs/rra/REPLAY_021_023.md). All joint gates fail.
+[021](docs/rra/RESULTS_021.md) disconfirming queries reduce erroneous
+acceptance but lose coverage. [022](docs/rra/RESULTS_022.md) adaptive
+solver choice improves worst-group error 38.7% with four fits; one
+condition fails. [023](docs/rra/RESULTS_023.md) frozen source-only memory
+archive + disagreement reduces related evaluation error 45.8% vs random
+grammar, 20 exact structural recoveries vs zero; 10/49 accepted models
+incorrect. No promotion. 21,392 records and archive exact replay;
+67 tests passed same host; independent review remains open.
+
+```sh
+python -m pip install -r requirements-rra-015.txt
+PYTHONPATH=. OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/run_rra_021_023.py --output /tmp/rra2123
+python scripts/reproduce_rra2123.py --output /tmp/rra2123
+python -m unittest discover -s tests -v
+```
