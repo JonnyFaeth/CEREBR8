@@ -1,0 +1,1408 @@
+{
+  "protocol": "RRA external-P1",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.8.0",
+  "gplearn": "0.4.3",
+  "data_manifest_sha256": "e5a6fbc07bbc027d21eeff009b22ce01c3c097bebc7fb55e95a2c10b99030682",
+  "protocol_sha256": "a004fb87ba4ce5dc2951fdf2674c52264f89e56fa36f99de6f7f3c81ef2ff5dd",
+  "runner_sha256": "ad6758355cefe6891b0deeb1e6e462f1df406497b5ba872687518411247bd296",
+  "formula_consistency": {
+    "lv1": {
+      "max_abs_error": 1.6431300764452317e-14,
+      "tolerance": 7.2e-05,
+      "verified_observed_rows": true
+    },
+    "vdp1": {
+      "max_abs_error": 9.681144774731365e-14,
+      "tolerance": 1.00298820788784e-05,
+      "verified_observed_rows": true
+    },
+    "glider1": {
+      "max_abs_error": 4.85722573273506e-14,
+      "tolerance": 2.5296845836851397e-06,
+      "verified_observed_rows": true
+    },
+    "barmag1": {
+      "max_abs_error": 6.661338147750939e-15,
+      "tolerance": 1.40189915942426e-06,
+      "verified_observed_rows": true
+    }
+  },
+  "n_rows": 96,
+  "overall": {
+    "rra_static": {
+      "test_nrmse": {
+        "mean": 1.0741471340309072,
+        "median": 0.7106633141236496,
+        "n": 16,
+        "total": 16
+      },
+      "test_r2": {
+        "mean": -1.4821594954720436,
+        "median": 0.5883578519710673,
+        "n": 16,
+        "total": 16
+      },
+      "validation_nrmse": {
+        "mean": 0.5142470240167004,
+        "median": 0.4195931352576938,
+        "n": 16,
+        "total": 16
+      },
+      "formula_probe_nrmse": {
+        "mean": 1.2912471801422858,
+        "median": 1.0773119482892652,
+        "n": 16,
+        "total": 16
+      },
+      "elapsed_seconds": {
+        "mean": 0.0012580746877119964,
+        "median": 0.001154993498857948,
+        "n": 16,
+        "total": 16
+      },
+      "fits_or_programs": {
+        "mean": 32.0,
+        "median": 32.0,
+        "n": 16,
+        "total": 16
+      },
+      "failures": 0
+    },
+    "rra_random": {
+      "test_nrmse": {
+        "mean": 1.7390109774049909,
+        "median": 0.7384415805754676,
+        "n": 16,
+        "total": 16
+      },
+      "test_r2": {
+        "mean": -4.234021024203351,
+        "median": 0.27234212001066743,
+        "n": 16,
+        "total": 16
+      },
+      "validation_nrmse": {
+        "mean": 0.4925598338364966,
+        "median": 0.389366298702232,
+        "n": 16,
+        "total": 16
+      },
+      "formula_probe_nrmse": {
+        "mean": 1.3273114014200784,
+        "median": 1.1113536089420442,
+        "n": 16,
+        "total": 16
+      },
+      "elapsed_seconds": {
+        "mean": 0.0012779371256783634,
+        "median": 0.0011236414993618382,
+        "n": 16,
+        "total": 16
+      },
+      "fits_or_programs": {
+        "mean": 32.0,
+        "median": 32.0,
+        "n": 16,
+        "total": 16
+      },
+      "failures": 0
+    },
+    "rra_feedback": {
+      "test_nrmse": {
+        "mean": 3.0240361415300567,
+        "median": 0.6469504067695018,
+        "n": 16,
+        "total": 16
+      },
+      "test_r2": {
+        "mean": -100.00284190126841,
+        "median": 0.3749401571905429,
+        "n": 16,
+        "total": 16
+      },
+      "validation_nrmse": {
+        "mean": 0.4377818865635278,
+        "median": 0.29765918438000794,
+        "n": 16,
+        "total": 16
+      },
+      "formula_probe_nrmse": {
+        "mean": 1.2109033312082726,
+        "median": 1.1430432692566554,
+        "n": 16,
+        "total": 16
+      },
+      "elapsed_seconds": {
+        "mean": 0.0013960375001715875,
+        "median": 0.0012664725018112222,
+        "n": 16,
+        "total": 16
+      },
+      "fits_or_programs": {
+        "mean": 32.0,
+        "median": 32.0,
+        "n": 16,
+        "total": 16
+      },
+      "failures": 0
+    },
+    "gplearn32": {
+      "test_nrmse": {
+        "mean": 3.462285368530201,
+        "median": 0.9983897469696508,
+        "n": 16,
+        "total": 16
+      },
+      "test_r2": {
+        "mean": -1.6693262519526095,
+        "median": -0.028285237965756327,
+        "n": 16,
+        "total": 16
+      },
+      "validation_nrmse": {
+        "mean": 1.0011931139187198,
+        "median": 1.0215647049364338,
+        "n": 16,
+        "total": 16
+      },
+      "formula_probe_nrmse": {
+        "mean": 6.444630590264136,
+        "median": 2.83399935260046,
+        "n": 16,
+        "total": 16
+      },
+      "elapsed_seconds": {
+        "mean": 0.008848422750133977,
+        "median": 0.008244933500463958,
+        "n": 16,
+        "total": 16
+      },
+      "fits_or_programs": {
+        "mean": 32.0,
+        "median": 32.0,
+        "n": 16,
+        "total": 16
+      },
+      "failures": 0
+    },
+    "gplearn2560": {
+      "test_nrmse": {
+        "mean": 2.883147440524316,
+        "median": 0.8998487413304725,
+        "n": 16,
+        "total": 16
+      },
+      "test_r2": {
+        "mean": -0.4776430185714489,
+        "median": 0.002948999480726522,
+        "n": 16,
+        "total": 16
+      },
+      "validation_nrmse": {
+        "mean": 0.700086587382235,
+        "median": 0.7399564958827152,
+        "n": 16,
+        "total": 16
+      },
+      "formula_probe_nrmse": {
+        "mean": 2.5728901802049586,
+        "median": 1.9888317124520636,
+        "n": 16,
+        "total": 16
+      },
+      "elapsed_seconds": {
+        "mean": 0.5517732519374476,
+        "median": 0.5358860340002138,
+        "n": 16,
+        "total": 16
+      },
+      "fits_or_programs": {
+        "mean": 2560.0,
+        "median": 2560.0,
+        "n": 16,
+        "total": 16
+      },
+      "failures": 0
+    },
+    "polynomial_ridge": {
+      "test_nrmse": {
+        "mean": 51.442612250468756,
+        "median": 0.3295253085957498,
+        "n": 16,
+        "total": 16
+      },
+      "test_r2": {
+        "mean": -52438.87801252235,
+        "median": 0.8311533173608774,
+        "n": 16,
+        "total": 16
+      },
+      "validation_nrmse": {
+        "mean": 0.27607785684466424,
+        "median": 0.054723915154924335,
+        "n": 16,
+        "total": 16
+      },
+      "formula_probe_nrmse": {
+        "mean": 1.1161734537856292,
+        "median": 0.9687402782284431,
+        "n": 16,
+        "total": 16
+      },
+      "elapsed_seconds": {
+        "mean": 0.0030312231249354227,
+        "median": 0.002758771999651799,
+        "n": 16,
+        "total": 16
+      },
+      "fits_or_programs": {
+        "mean": 4.0,
+        "median": 4.0,
+        "n": 16,
+        "total": 16
+      },
+      "failures": 0
+    }
+  },
+  "by_task": {
+    "lv1": {
+      "rra_static": {
+        "test_nrmse": {
+          "mean": 0.6857931801421935,
+          "median": 0.07569200269195499,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.2611907008315064,
+          "median": 0.03038194761507678,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.9946970838864543,
+          "median": 0.9986138843511602,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.0093343498749132,
+          "median": 0.006660381384622753,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 0.2579165594054349,
+          "median": 0.02711167751017738,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0012622559997907956,
+          "median": 0.0011658900002657901,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_random": {
+        "test_nrmse": {
+          "mean": 2.621491181537882,
+          "median": 1.295894357592432,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.8390083907438839,
+          "median": 0.49412640872592145,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.15478533066792383,
+          "median": 0.9899741902562154,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.07324287784610323,
+          "median": 0.012660425485421904,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 0.37587102059227656,
+          "median": 0.25900344633549943,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0012882427517979522,
+          "median": 0.0012153145016782219,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_feedback": {
+        "test_nrmse": {
+          "mean": 0.6839277552742258,
+          "median": 0.07425280350793285,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.25695624787292004,
+          "median": 0.025911892523745702,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.9950799913365953,
+          "median": 0.9993636013052062,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.008693718776910537,
+          "median": 0.006158901124419638,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 0.25180085268391433,
+          "median": 0.016804263079928813,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0011796835005952744,
+          "median": 0.0012155605018051574,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn32": {
+        "test_nrmse": {
+          "mean": 10.621137775065531,
+          "median": 10.152735882332406,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 4.062471036276899,
+          "median": 4.211426125781372,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -6.528318473808952,
+          "median": -0.55577183021153,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.5440307341745014,
+          "median": 0.2427049339070857,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 18.576834759518153,
+          "median": 7.430320521363369,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.008027223500903347,
+          "median": 0.00790187850179791,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn2560": {
+        "test_nrmse": {
+          "mean": 8.710141910362175,
+          "median": 7.7929542658819,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 3.468487314419523,
+          "median": 3.078592000081196,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -2.7433723646602557,
+          "median": -0.34228706834399725,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.40447300444426637,
+          "median": 0.18038677677818227,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 4.25495090996015,
+          "median": 2.8741106639710514,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.5862081857494559,
+          "median": 0.600439636998999,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 2560.0,
+          "median": 2560.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "polynomial_ridge": {
+        "test_nrmse": {
+          "mean": 1.9734988756565606,
+          "median": 0.21744482939560478,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.7936442171922873,
+          "median": 0.18399511893309775,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.867741583514261,
+          "median": 0.9205636011516419,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.012741220583884466,
+          "median": 0.009606226874268344,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 0.945778587010074,
+          "median": 0.5170881050632373,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.003396159500880458,
+          "median": 0.0030945505004638107,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 4.0,
+          "median": 4.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      }
+    },
+    "vdp1": {
+      "rra_static": {
+        "test_nrmse": {
+          "mean": 0.9144316400616932,
+          "median": 0.5188689089168055,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 1.1127455974916378,
+          "median": 0.9538545649056778,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.31211327978789477,
+          "median": 0.43125489405803696,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.8701368065155033,
+          "median": 0.7627787580146494,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 2.1745768962678738,
+          "median": 2.106896656680346,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0012247342501723324,
+          "median": 0.0011659854990284657,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_random": {
+        "test_nrmse": {
+          "mean": 1.2436205441171617,
+          "median": 0.6107212275373587,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 1.4642810908448254,
+          "median": 1.1094245619120178,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -0.0514607817372478,
+          "median": -0.05381289077080853,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.9052888362162568,
+          "median": 0.8965597186654178,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 2.0383541384720765,
+          "median": 1.973415503870773,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0010719377505665761,
+          "median": 0.0010696440003812313,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_feedback": {
+        "test_nrmse": {
+          "mean": 1.2230484851554753,
+          "median": 0.610470292079283,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 1.42686697744182,
+          "median": 1.0688186794503909,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.032016674813216656,
+          "median": -0.011409175876096855,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.8724831122148325,
+          "median": 0.8505312368104643,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.819400766098751,
+          "median": 1.8180568473354248,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0010119097505594254,
+          "median": 0.0009694730015326058,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn32": {
+        "test_nrmse": {
+          "mean": 1.3657491410993372,
+          "median": 0.6971603373624172,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 1.6221883568795261,
+          "median": 1.2916261524701436,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -0.3659593536280941,
+          "median": -0.02815222293752273,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 1.5174706802509133,
+          "median": 1.4251899797174774,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 3.19892899353574,
+          "median": 2.954375694117796,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.008630322749922925,
+          "median": 0.008169624001311604,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn2560": {
+        "test_nrmse": {
+          "mean": 1.3760007003864887,
+          "median": 0.5531776428585271,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 1.528825668996452,
+          "median": 1.045010832900786,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.009359198476167452,
+          "median": -0.11142056093133967,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 1.1508918784924564,
+          "median": 1.0201340247779422,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 2.538643307419402,
+          "median": 2.4845055351419827,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.531729759000882,
+          "median": 0.533353064001858,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 2560.0,
+          "median": 2560.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "polynomial_ridge": {
+        "test_nrmse": {
+          "mean": 0.10389122630960959,
+          "median": 0.0453274014456631,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.11083251984674208,
+          "median": 0.08055395044511199,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.9942775950025936,
+          "median": 0.9954425555895299,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.0785961419102745,
+          "median": 0.054885246250256384,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 0.8326042606155947,
+          "median": 0.4669568508703468,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.002736327500315383,
+          "median": 0.0026006574989878573,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 4.0,
+          "median": 4.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      }
+    },
+    "glider1": {
+      "rra_static": {
+        "test_nrmse": {
+          "mean": 1.0687712956950461,
+          "median": 1.0632561263526246,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.8375987546067618,
+          "median": 0.8333252664310882,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -0.15819925377734925,
+          "median": -0.13644620851649264,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.9461417988427764,
+          "median": 0.9576286215846186,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.0034944198189575,
+          "median": 1.005206998233558,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0011411502500777715,
+          "median": 0.0011271719995420426,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_random": {
+        "test_nrmse": {
+          "mean": 0.8396525797408348,
+          "median": 0.8561773256912928,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.6561693039837891,
+          "median": 0.6733138931886041,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.2779317501190782,
+          "median": 0.2638412016088848,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.8154737297321575,
+          "median": 0.8273955283872756,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.0021288895344853,
+          "median": 0.9454410504570931,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0012318897506702342,
+          "median": 0.0012097460021323059,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_feedback": {
+        "test_nrmse": {
+          "mean": 0.8876278143035023,
+          "median": 0.8994890351479633,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.695411736029546,
+          "median": 0.6896404942475373,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.1709145789154801,
+          "median": 0.2343866442569183,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.7594837078212497,
+          "median": 0.7594853686634429,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.015932361829377,
+          "median": 0.904014594594017,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0015099312495294726,
+          "median": 0.0014782835005462402,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn32": {
+        "test_nrmse": {
+          "mean": 1.034807218275689,
+          "median": 1.0467451979492948,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.8105357996659497,
+          "median": 0.8174600515553896,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -0.0774059380917434,
+          "median": -0.07879898089999882,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 1.032825993818086,
+          "median": 1.0339751585311254,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.0617624323559256,
+          "median": 1.0680135146264194,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.009047705750163004,
+          "median": 0.00866778800082102,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn2560": {
+        "test_nrmse": {
+          "mean": 0.9768050682885107,
+          "median": 0.9797773101189411,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.7648220331351268,
+          "median": 0.7707808091439379,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.03991248312787973,
+          "median": 0.05310933277680879,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.973712244390964,
+          "median": 0.968625641478817,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.0165686755319705,
+          "median": 0.9849105751043308,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.548629124749823,
+          "median": 0.5440295509997668,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 2560.0,
+          "median": 2560.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "polynomial_ridge": {
+        "test_nrmse": {
+          "mean": 1.0251461693959971,
+          "median": 0.9375917313657594,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.801127654201703,
+          "median": 0.737331497883408,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -0.07792748529674601,
+          "median": 0.10557354206015412,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.9569562001769321,
+          "median": 0.9675792180773878,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.0637364980131998,
+          "median": 0.931677660470434,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.002820993749082845,
+          "median": 0.0026165469989791745,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 4.0,
+          "median": 4.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      }
+    },
+    "barmag1": {
+      "rra_static": {
+        "test_nrmse": {
+          "mean": 1.6275924202246959,
+          "median": 0.6127951325865022,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.38188274620150586,
+          "median": 0.1268361279945694,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -7.077249091785173,
+          "median": 0.6785461059103495,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.231375140833609,
+          "median": 0.23463448731436903,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.729000845076877,
+          "median": 1.9089648664696974,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.001404158250807086,
+          "median": 0.0014073460006329697,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_random": {
+        "test_nrmse": {
+          "mean": 2.2512796042240857,
+          "median": 0.6575887998396865,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.5291711747687426,
+          "median": 0.13258788749598915,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -17.31734039586315,
+          "median": 0.6471379021397289,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.17623389155146874,
+          "median": 0.16645734382151203,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.8928915570814757,
+          "median": 1.670438075272264,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.001519678249678691,
+          "median": 0.0011870974994963035,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "rra_feedback": {
+        "test_nrmse": {
+          "mean": 9.30154051138702,
+          "median": 0.7455184730936986,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 2.22541028662236,
+          "median": 0.15290620280518522,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -401.2093788501389,
+          "median": 0.5524689502164134,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.11046700744111813,
+          "median": 0.10915916937911554,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.756479344221048,
+          "median": 1.8565811076103418,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0018826255000021774,
+          "median": 0.0013412309999694116,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn32": {
+        "test_nrmse": {
+          "mean": 0.8274473396802464,
+          "median": 0.7649756857263876,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.1848302568083225,
+          "median": 0.18626972471269393,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.2943787577183509,
+          "median": 0.34535635234343,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.9104450474313784,
+          "median": 0.8745211255858032,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 2.940996175646724,
+          "median": 2.9091199167557624,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.009688438999546634,
+          "median": 0.009972203999495832,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 32.0,
+          "median": 32.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "gplearn2560": {
+        "test_nrmse": {
+          "mean": 0.46964208306008737,
+          "median": 0.3402106573679119,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 0.10262671605882046,
+          "median": 0.08080420768918456,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": 0.7835286087704129,
+          "median": 0.832124595614077,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.27126922220125294,
+          "median": 0.23723077365047868,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 2.481397827908313,
+          "median": 2.3301055597332403,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.5405259382496297,
+          "median": 0.5286260939992644,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 2560.0,
+          "median": 2560.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      },
+      "polynomial_ridge": {
+        "test_nrmse": {
+          "mean": 202.66791273051285,
+          "median": 0.5272491569008126,
+          "n": 4,
+          "total": 4
+        },
+        "test_rmse": {
+          "mean": 48.7577880637505,
+          "median": 0.10859454588786654,
+          "n": 4,
+          "total": 4
+        },
+        "test_r2": {
+          "mean": -209757.2961417826,
+          "median": 0.7710384340090941,
+          "n": 4,
+          "total": 4
+        },
+        "validation_nrmse": {
+          "mean": 0.05601786470756598,
+          "median": 0.05262721929305536,
+          "n": 4,
+          "total": 4
+        },
+        "formula_probe_nrmse": {
+          "mean": 1.6225744695036481,
+          "median": 1.4987262759134774,
+          "n": 4,
+          "total": 4
+        },
+        "elapsed_seconds": {
+          "mean": 0.0031714117494630045,
+          "median": 0.0030520559994329233,
+          "n": 4,
+          "total": 4
+        },
+        "fits_or_programs": {
+          "mean": 4.0,
+          "median": 4.0,
+          "n": 4,
+          "total": 4
+        },
+        "failures": 0
+      }
+    }
+  },
+  "feedback_comparisons": {
+    "rra_static": {
+      "paired_n": 16,
+      "unpaired": 0,
+      "mean_difference_feedback_minus_other": 1.949889007499149,
+      "percent_reduction_relative_to_other": -181.52904250480867,
+      "wins": 9,
+      "ties": 2,
+      "losses": 5
+    },
+    "rra_random": {
+      "paired_n": 16,
+      "unpaired": 0,
+      "mean_difference_feedback_minus_other": 1.285025164125065,
+      "percent_reduction_relative_to_other": -73.89402256923199,
+      "wins": 8,
+      "ties": 1,
+      "losses": 7
+    },
+    "gplearn32": {
+      "paired_n": 16,
+      "unpaired": 0,
+      "mean_difference_feedback_minus_other": -0.43824922700014435,
+      "percent_reduction_relative_to_other": 12.657802010877816,
+      "wins": 12,
+      "ties": 0,
+      "losses": 4
+    },
+    "gplearn2560": {
+      "paired_n": 16,
+      "unpaired": 0,
+      "mean_difference_feedback_minus_other": 0.14088870100574002,
+      "percent_reduction_relative_to_other": -4.886628377913249,
+      "wins": 11,
+      "ties": 0,
+      "losses": 5
+    },
+    "polynomial_ridge": {
+      "paired_n": 16,
+      "unpaired": 0,
+      "mean_difference_feedback_minus_other": -48.418576108938694,
+      "percent_reduction_relative_to_other": 94.12153463979173,
+      "wins": 7,
+      "ties": 0,
+      "losses": 9
+    }
+  },
+  "limitations": "Original Strogatz data, not full SRBench; blocked folds correlated, convenience tasks, no independent hold-out trajectory; GP32 matches proposal count only; GP2560 stronger budget; CEREBR8 no memory/gating; no exact symbolic recovery or significance claims."
+}
