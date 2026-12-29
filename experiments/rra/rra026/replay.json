@@ -1,0 +1,26 @@
+{
+  "all_original_files_byte_identical": true,
+  "elapsed_seconds_original": 13.881718240998453,
+  "elapsed_seconds_replay": 13.359272142999544,
+  "files": {
+    "audit.jsonl.part01.xz": "56e71f5ea07bbae89c64ebbf70186989b6fa01de7a0ca6f03dc8cb2f8857515b",
+    "audit.jsonl.part02.xz": "7b99cc38fe231433d66af29ff484d29192b04bd852b1115475f19d96c6e4d3b9",
+    "audit.jsonl.part03.xz": "cf766e21403e073b6be701b70c7cadbe7f52c97666589e2d6414a6a0dbe72737",
+    "audit.jsonl.part04.xz": "384d76507b6e87eca4f9ac71c9c45bfd36545a84ea63e717d587b2e1bdd0d5b4",
+    "audit.jsonl.part05.xz": "7bc41ca53bf73ccbf20cd3fa94511d6456e05cc05a3c82d5535aef9d7801c8a6",
+    "audit.jsonl.part06.xz": "585688e20da40539e6b28550db4a124b74f9a809523193defd273a1fef3f9a75",
+    "summary.json": "c620509e980042740fe9718b9adcf484abcb4c2eaf91f30b18e5cc0e9f6a12a5",
+    "worlds.csv.part01.xz": "e63d06b84811a382b949680b72db77c2a668231b7658877df34f6d2e40b881e8"
+  },
+  "manual_audit": {
+    "audit_jsonl_rows": 10368,
+    "capacity": true,
+    "gated_supported_admission_and_margin": true,
+    "membership_transitions": 597,
+    "method_task_rows": 10368,
+    "restoration_version_increment": true,
+    "signed_evidence": true,
+    "state_continuity": true
+  },
+  "same_host_replay": true
+}
