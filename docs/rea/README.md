@@ -39,3 +39,6 @@ Publication here means versioned GitHub research artifacts, not peer-reviewed sc
 
 ## Results 032
 [External-data results](RESULTS_032A.md) and [open-world results](RESULTS_032B.md): both joint gates failed. [Decision and revised next experiment](RESEARCH_DECISION_032.md), [manuscript extension](MANUSCRIPT_REA_032.md).
+
+## 033 protocol checkpoint
+[Cost-aware triage with repeated observations](PROTOCOL_033.md) tests whether observed disagreement is noise or framework inadequacy, developer-only threshold selection, and selection between base and broad libraries. It defers cross-domain reuse pending evidence and independent evaluation.
