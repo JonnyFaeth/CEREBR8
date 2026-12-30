@@ -1,0 +1,20 @@
+{
+  "digits": {
+    "classes": 10,
+    "d": 64,
+    "n": 1797,
+    "sha256": "d889e5e50c22892fcd839afa1345ae96b244c7ad1e56f5b8196e21c956fd4de6"
+  },
+  "iris": {
+    "classes": 3,
+    "d": 4,
+    "n": 150,
+    "sha256": "f8662777a9113c9040ca048a9bdd2e9e8f79210a6910807db9e09e01c060871f"
+  },
+  "wine": {
+    "classes": 3,
+    "d": 13,
+    "n": 178,
+    "sha256": "b2ea184ec97873286ebb24992e6d7291cad005afd7e41b781c5582fbcbee264d"
+  }
+}

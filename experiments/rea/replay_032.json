@@ -1,0 +1,16 @@
+{
+  "032a": {
+    "original_time_ratio": 1.3054369408050897,
+    "replay_time_ratio": 1.2377475779824163,
+    "scientific_rows_exact": 240,
+    "source_and_split_bytes_exact": true,
+    "timing_not_expected_identical": true
+  },
+  "032b": {
+    "library.json": true,
+    "rank_trace.jsonl.gz": true,
+    "runs.jsonl.gz": true,
+    "summary.json": true,
+    "worlds.jsonl.gz": true
+  }
+}

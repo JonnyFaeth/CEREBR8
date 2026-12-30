@@ -1,0 +1,103 @@
+{
+  "datasets": {
+    "digits": {
+      "pca_ridge": {
+        "accuracy": 0.9221111111111111,
+        "median_dim": 38.5,
+        "median_time": 0.011264213499089237,
+        "n": 9000,
+        "stress_accuracy": 0.8892222222222222
+      },
+      "random_projection": {
+        "accuracy": 0.9028888888888889,
+        "median_dim": 38.5,
+        "median_time": 0.012536142998214928,
+        "n": 9000,
+        "stress_accuracy": 0.8323333333333334
+      },
+      "raw_logistic": {
+        "accuracy": 0.961,
+        "median_dim": 64.0,
+        "median_time": 0.023245077001774916,
+        "n": 9000,
+        "stress_accuracy": 0.9234444444444444
+      },
+      "raw_ridge": {
+        "accuracy": 0.9317777777777778,
+        "median_dim": 64.0,
+        "median_time": 0.00602730100035842,
+        "n": 9000,
+        "stress_accuracy": 0.8796666666666667
+      }
+    },
+    "iris": {
+      "pca_ridge": {
+        "accuracy": 0.8052631578947368,
+        "median_dim": 2.0,
+        "median_time": 0.003937181500077713,
+        "n": 760,
+        "stress_accuracy": 0.7881578947368421
+      },
+      "random_projection": {
+        "accuracy": 0.6921052631578948,
+        "median_dim": 2.0,
+        "median_time": 0.003933775999030331,
+        "n": 760,
+        "stress_accuracy": 0.6460526315789473
+      },
+      "raw_logistic": {
+        "accuracy": 0.9407894736842105,
+        "median_dim": 4.0,
+        "median_time": 0.0042956334982591216,
+        "n": 760,
+        "stress_accuracy": 0.8578947368421053
+      },
+      "raw_ridge": {
+        "accuracy": 0.8144736842105263,
+        "median_dim": 4.0,
+        "median_time": 0.003119764500297606,
+        "n": 760,
+        "stress_accuracy": 0.7421052631578947
+      }
+    },
+    "wine": {
+      "pca_ridge": {
+        "accuracy": 0.9744444444444444,
+        "median_dim": 10.0,
+        "median_time": 0.004526152501057368,
+        "n": 900,
+        "stress_accuracy": 0.9433333333333334
+      },
+      "random_projection": {
+        "accuracy": 0.9311111111111111,
+        "median_dim": 10.0,
+        "median_time": 0.004708393496912322,
+        "n": 900,
+        "stress_accuracy": 0.8777777777777778
+      },
+      "raw_logistic": {
+        "accuracy": 0.9766666666666667,
+        "median_dim": 13.0,
+        "median_time": 0.00504632949923689,
+        "n": 900,
+        "stress_accuracy": 0.9455555555555556
+      },
+      "raw_ridge": {
+        "accuracy": 0.9744444444444444,
+        "median_dim": 13.0,
+        "median_time": 0.003895578500305419,
+        "n": 900,
+        "stress_accuracy": 0.9344444444444444
+      }
+    }
+  },
+  "full_gate": false,
+  "gates": {
+    "clean_noninferiority": true,
+    "latency_reduction": false,
+    "learned_vs_random": true,
+    "stress_noninferiority": true
+  },
+  "median_paired_time_ratio": 1.3054369408050897,
+  "rows": 240
+}

@@ -1,0 +1,17 @@
+{
+  "032a": {
+    "predictions_checked": 85280,
+    "rows": 240,
+    "source_hashes": 3,
+    "splits": 60,
+    "time_medians": true
+  },
+  "032b": {
+    "broad_library_rebuilt": 29750,
+    "probability_checks": 55296,
+    "rank_traces_recomputed": 128,
+    "rows": 768,
+    "worlds": 128
+  },
+  "scope": "separate archive accounting; internal, not external replication"
+}

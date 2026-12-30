@@ -36,3 +36,6 @@ Publication here means versioned GitHub research artifacts, not peer-reviewed sc
 - [032A external-data representation transfer](PROTOCOL_032A.md), with independently authored packaged datasets but internal selection/execution.
 - [032B model inadequacy and bounded hypothesis expansion](PROTOCOL_032B.md), with separate reserved verification observations and strong static expanded grammar.
 - 032A is an external-data transfer check, not 030 direct same-mechanism independent replication. Independent human evaluation and transfer across independent problem families remain outstanding.
+
+## Results 032
+[External-data results](RESULTS_032A.md) and [open-world results](RESULTS_032B.md): both joint gates failed. [Decision and revised next experiment](RESEARCH_DECISION_032.md), [manuscript extension](MANUSCRIPT_REA_032.md).
