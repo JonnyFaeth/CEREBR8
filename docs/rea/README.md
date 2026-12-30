@@ -45,3 +45,6 @@ Publication here means versioned GitHub research artifacts, not peer-reviewed sc
 
 ## Results 033
 [Results](RESULTS_033.md), [research decision](RESEARCH_DECISION_033.md), [manuscript addendum](MANUSCRIPT_REA_033.md). Savings vs warmed broad static control passed; both familiar reliability gates passed; noisy expansion reduced, but structured novel error/coverage, routing and beyond-grammar rejection failed. Joint qualification failed. All original gates and raw ledgers retained; independent reproduction still outstanding.
+
+## 033B protocol checkpoint
+[Value of information](PROTOCOL_033B.md) compares repeat, novel, random mixed, predictive entropy, BALD-style, diagnostic group/rate information, predictive Brier value, and development-locked hybrid policies at equal label budgets. An explicit iid random-table alternative is a restricted model of unlearnability, not an exhaustive outside-grammar detector. Independent review is outstanding.
