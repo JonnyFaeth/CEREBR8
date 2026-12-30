@@ -51,3 +51,6 @@ Publication here means versioned GitHub research artifacts, not peer-reviewed sc
 
 ## Results 033B
 [Value of information results](RESULTS_033B.md), [decision](RESEARCH_DECISION_033B.md), [manuscript extension](MANUSCRIPT_REA_033B.md). Diagnostic hybrid estimates homogeneous noise better but loses primary prediction and timing gates vs locked uncertainty baseline. Random and outside-grammar coverage gates passed; joint qualification failed. No independent evaluation yet.
+
+## External discovery direction (proposed)
+[Strategic review and external benchmark integration roadmap](RESEARCH_DIRECTION_034_EXTERNAL.md): pause internal iteration as the primary research direction; prioritize DiscoveryWorld, concept/library learning comparisons and eventual human augmentation, with independent verification and cost-aware metrics. No external benchmark was run in this review; 033C remains a proposed optional component test.
