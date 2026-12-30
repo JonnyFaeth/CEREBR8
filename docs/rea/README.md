@@ -48,3 +48,6 @@ Publication here means versioned GitHub research artifacts, not peer-reviewed sc
 
 ## 033B protocol checkpoint
 [Value of information](PROTOCOL_033B.md) compares repeat, novel, random mixed, predictive entropy, BALD-style, diagnostic group/rate information, predictive Brier value, and development-locked hybrid policies at equal label budgets. An explicit iid random-table alternative is a restricted model of unlearnability, not an exhaustive outside-grammar detector. Independent review is outstanding.
+
+## Results 033B
+[Value of information results](RESULTS_033B.md), [decision](RESEARCH_DECISION_033B.md), [manuscript extension](MANUSCRIPT_REA_033B.md). Diagnostic hybrid estimates homogeneous noise better but loses primary prediction and timing gates vs locked uncertainty baseline. Random and outside-grammar coverage gates passed; joint qualification failed. No independent evaluation yet.

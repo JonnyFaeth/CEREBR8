@@ -1,0 +1,27 @@
+{
+  "bytes": 1117751,
+  "original": "runs.jsonl.gz",
+  "parts": [
+    {
+      "bytes": 300000,
+      "file": "runs.jsonl.gz.part00",
+      "sha256": "4d3ab3afbd4f4eee79da3f1766267c27942ad42ad75ce61cbee2ce108135232d"
+    },
+    {
+      "bytes": 300000,
+      "file": "runs.jsonl.gz.part01",
+      "sha256": "4caef10b1231fdda3d5f3b97bda70fe0101490dbd0eeda420591b9abf12c33cd"
+    },
+    {
+      "bytes": 300000,
+      "file": "runs.jsonl.gz.part02",
+      "sha256": "efe3c123819a23c23c18205f408dd54d89919c762123fcd3157fde971ce971cf"
+    },
+    {
+      "bytes": 217751,
+      "file": "runs.jsonl.gz.part03",
+      "sha256": "57ba8d2eaf44a67992627d0c8f8b411a92039dffd5aeb0174814bb7e040c1dc2"
+    }
+  ],
+  "sha256": "8c73c53dcd6235947698a8d2ceb7d9ba3fe99aa3f31df85c63fcefdd10677589"
+}

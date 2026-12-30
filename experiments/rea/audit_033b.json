@@ -1,0 +1,9 @@
+{
+  "dev_lock_recalculated": true,
+  "final_probabilities_checked": 64512,
+  "independent_sampled_acquisition_objectives": 70,
+  "query_events_checked": 48384,
+  "rows": 2016,
+  "scope": "Internal independent batch likelihood and ledger accounting; sampled score checks, not external replication",
+  "worlds": 224
+}

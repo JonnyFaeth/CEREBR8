@@ -1,0 +1,2017 @@
+{
+  "alpha": 0.03,
+  "comparator": "bald",
+  "contrasts": {
+    "bald": {
+      "hi": 0.05553286329772256,
+      "lo": -0.23283170347810667,
+      "point": -0.0786870523883878,
+      "worlds": 120
+    },
+    "brier_voi": {
+      "hi": 0.12320069058814798,
+      "lo": -0.06720036750723768,
+      "point": 0.029908104866509633,
+      "worlds": 120
+    },
+    "diagnostic": {
+      "hi": 0.5290325596370853,
+      "lo": 0.3929048401356876,
+      "point": 0.4597794183385856,
+      "worlds": 120
+    },
+    "entropy": {
+      "hi": 0.05553286329772256,
+      "lo": -0.23283170347810667,
+      "point": -0.0786870523883878,
+      "worlds": 120
+    },
+    "random_distinct": {
+      "hi": 0.13261356530303592,
+      "lo": -0.09697444230731245,
+      "point": 0.024250006357297904,
+      "worlds": 120
+    },
+    "random_mixed": {
+      "hi": 0.34038632420587156,
+      "lo": 0.1509235755113505,
+      "point": 0.24838765339104363,
+      "worlds": 120
+    },
+    "random_pairs": {
+      "hi": 0.43280263252328743,
+      "lo": 0.25673042655926614,
+      "point": 0.3451998420604745,
+      "worlds": 120
+    }
+  },
+  "diagnoses": {
+    "bald": {
+      "noise_mae": 0.08864123636919383,
+      "top_group_accuracy_by_family": {
+        "base_clean": 1,
+        "base_noisy": 0.5,
+        "broad_clean": 1,
+        "broad_noisy": 0.5833333333333334,
+        "heterogeneous": 0.5,
+        "random": 1
+      }
+    },
+    "brier_voi": {
+      "noise_mae": 0.04178886151726803,
+      "top_group_accuracy_by_family": {
+        "base_clean": 1,
+        "base_noisy": 0.5416666666666666,
+        "broad_clean": 0.9583333333333334,
+        "broad_noisy": 0.5833333333333334,
+        "heterogeneous": 0.4166666666666667,
+        "random": 1
+      }
+    },
+    "diagnostic": {
+      "noise_mae": 0.03506656916175805,
+      "top_group_accuracy_by_family": {
+        "base_clean": 0.9583333333333334,
+        "base_noisy": 0.3333333333333333,
+        "broad_clean": 0.875,
+        "broad_noisy": 0.375,
+        "heterogeneous": 0.4583333333333333,
+        "random": 0.9583333333333334
+      }
+    },
+    "entropy": {
+      "noise_mae": 0.08864123636919383,
+      "top_group_accuracy_by_family": {
+        "base_clean": 1,
+        "base_noisy": 0.5,
+        "broad_clean": 1,
+        "broad_noisy": 0.5833333333333334,
+        "heterogeneous": 0.5,
+        "random": 1
+      }
+    },
+    "hybrid": {
+      "noise_mae": 0.03881069949829283,
+      "top_group_accuracy_by_family": {
+        "base_clean": 1,
+        "base_noisy": 0.5,
+        "broad_clean": 1,
+        "broad_noisy": 0.6666666666666666,
+        "heterogeneous": 0.5833333333333334,
+        "random": 1
+      }
+    },
+    "random_distinct": {
+      "noise_mae": 0.08794687782318979,
+      "top_group_accuracy_by_family": {
+        "base_clean": 1,
+        "base_noisy": 0.4166666666666667,
+        "broad_clean": 0.9166666666666666,
+        "broad_noisy": 0.5416666666666666,
+        "heterogeneous": 0.5416666666666666,
+        "random": 0.8333333333333334
+      }
+    },
+    "random_mixed": {
+      "noise_mae": 0.0490404926225893,
+      "top_group_accuracy_by_family": {
+        "base_clean": 1,
+        "base_noisy": 0.375,
+        "broad_clean": 0.9166666666666666,
+        "broad_noisy": 0.5416666666666666,
+        "heterogeneous": 0.3333333333333333,
+        "random": 0.9583333333333334
+      }
+    },
+    "random_pairs": {
+      "noise_mae": 0.03385944372036121,
+      "top_group_accuracy_by_family": {
+        "base_clean": 0.9583333333333334,
+        "base_noisy": 0.375,
+        "broad_clean": 0.7916666666666666,
+        "broad_noisy": 0.3333333333333333,
+        "heterogeneous": 0.5416666666666666,
+        "random": 0.7083333333333334
+      }
+    }
+  },
+  "families": {
+    "base_clean": {
+      "bald": {
+        "accepted": 567,
+        "brier": 0.000385651793076981,
+        "coverage": 0.984375,
+        "error": 0.0,
+        "mean_repeats": 0.7916666666666666,
+        "mean_unique": 23.208333333333332,
+        "mean_update_evals": 307680,
+        "median_s": 0.01831606550149445,
+        "n": 576,
+        "null_mean": 7.174112319619308e-05,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "brier_voi": {
+        "accepted": 567,
+        "brier": 0.00045683555087019993,
+        "coverage": 0.984375,
+        "error": 0.0,
+        "mean_repeats": 1.7083333333333333,
+        "mean_unique": 22.291666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.028994776999752503,
+        "n": 576,
+        "null_mean": 0.00014249826666936993,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "diagnostic": {
+        "accepted": 287,
+        "brier": 0.11295228681522519,
+        "coverage": 0.4982638888888889,
+        "error": 0.1840277777777778,
+        "mean_repeats": 8.5,
+        "mean_unique": 15.5,
+        "mean_update_evals": 307680,
+        "median_s": 0.0186675879995164,
+        "n": 576,
+        "null_mean": 0.0034835876929129113,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.041666666666666664,
+        "wrong": 0
+      },
+      "entropy": {
+        "accepted": 567,
+        "brier": 0.000385651793076981,
+        "coverage": 0.984375,
+        "error": 0.0,
+        "mean_repeats": 0.7916666666666666,
+        "mean_unique": 23.208333333333332,
+        "mean_update_evals": 307680,
+        "median_s": 0.01890830750198802,
+        "n": 576,
+        "null_mean": 7.174112319619308e-05,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "hybrid": {
+        "accepted": 567,
+        "brier": 0.00038672842267574556,
+        "coverage": 0.984375,
+        "error": 0.0,
+        "mean_repeats": 1.4583333333333333,
+        "mean_unique": 22.541666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.029635832497660886,
+        "n": 576,
+        "null_mean": 0.0001034433662413825,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "random_distinct": {
+        "accepted": 566,
+        "brier": 0.0005967447820531147,
+        "coverage": 0.9826388888888888,
+        "error": 0.0,
+        "mean_repeats": 0,
+        "mean_unique": 24,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018654885006981203,
+        "n": 576,
+        "null_mean": 4.397994931560538e-05,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "random_mixed": {
+        "accepted": 544,
+        "brier": 0.004423160678201258,
+        "coverage": 0.9444444444444444,
+        "error": 0.0,
+        "mean_repeats": 7.25,
+        "mean_unique": 16.75,
+        "mean_update_evals": 307680,
+        "median_s": 0.001986586499697296,
+        "n": 576,
+        "null_mean": 0.0025423490283588575,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "random_pairs": {
+        "accepted": 434,
+        "brier": 0.02295102068264375,
+        "coverage": 0.7534722222222222,
+        "error": 0.027777777777777776,
+        "mean_repeats": 12,
+        "mean_unique": 12,
+        "mean_update_evals": 307680,
+        "median_s": 0.0019087690016021952,
+        "n": 576,
+        "null_mean": 0.029635278681687437,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      }
+    },
+    "base_noisy": {
+      "bald": {
+        "accepted": 234,
+        "brier": 0.11989536182037311,
+        "coverage": 0.40625,
+        "error": 0.1840277777777778,
+        "mean_repeats": 3,
+        "mean_unique": 21,
+        "mean_update_evals": 307680,
+        "median_s": 0.018527695998272975,
+        "n": 576,
+        "null_mean": 0.2112172681916772,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 0
+      },
+      "brier_voi": {
+        "accepted": 153,
+        "brier": 0.1205859365091852,
+        "coverage": 0.265625,
+        "error": 0.1597222222222222,
+        "mean_repeats": 7.708333333333333,
+        "mean_unique": 16.291666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.029077066998070222,
+        "n": 576,
+        "null_mean": 0.17275228794721373,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.2916666666666667,
+        "wrong": 0
+      },
+      "diagnostic": {
+        "accepted": 50,
+        "brier": 0.17481732516028595,
+        "coverage": 0.08680555555555555,
+        "error": 0.2743055555555556,
+        "mean_repeats": 13.875,
+        "mean_unique": 10.125,
+        "mean_update_evals": 307680,
+        "median_s": 0.015582589001496672,
+        "n": 576,
+        "null_mean": 0.18440727212305594,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.375,
+        "wrong": 0
+      },
+      "entropy": {
+        "accepted": 234,
+        "brier": 0.11989536182037311,
+        "coverage": 0.40625,
+        "error": 0.1840277777777778,
+        "mean_repeats": 3,
+        "mean_unique": 21,
+        "mean_update_evals": 307680,
+        "median_s": 0.01847952299976896,
+        "n": 576,
+        "null_mean": 0.2112172681916772,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 0
+      },
+      "hybrid": {
+        "accepted": 156,
+        "brier": 0.1280676957287215,
+        "coverage": 0.2708333333333333,
+        "error": 0.1684027777777778,
+        "mean_repeats": 8.541666666666666,
+        "mean_unique": 15.458333333333334,
+        "mean_update_evals": 307680,
+        "median_s": 0.02990713799772493,
+        "n": 576,
+        "null_mean": 0.23906195782403,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.375,
+        "wrong": 0
+      },
+      "random_distinct": {
+        "accepted": 94,
+        "brier": 0.14177467759245868,
+        "coverage": 0.16319444444444445,
+        "error": 0.1996527777777778,
+        "mean_repeats": 0,
+        "mean_unique": 24,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018948980014101835,
+        "n": 576,
+        "null_mean": 0.2848676869177475,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.3333333333333333,
+        "wrong": 0
+      },
+      "random_mixed": {
+        "accepted": 44,
+        "brier": 0.14119008674972092,
+        "coverage": 0.0763888888888889,
+        "error": 0.1857638888888889,
+        "mean_repeats": 6.791666666666667,
+        "mean_unique": 17.208333333333332,
+        "mean_update_evals": 307680,
+        "median_s": 0.001925924498209497,
+        "n": 576,
+        "null_mean": 0.25268749485172426,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.2916666666666667,
+        "wrong": 0
+      },
+      "random_pairs": {
+        "accepted": 61,
+        "brier": 0.15614492174258818,
+        "coverage": 0.10590277777777778,
+        "error": 0.22743055555555555,
+        "mean_repeats": 12,
+        "mean_unique": 12,
+        "mean_update_evals": 307680,
+        "median_s": 0.0019807229982689023,
+        "n": 576,
+        "null_mean": 0.23321461398215354,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.375,
+        "wrong": 0
+      }
+    },
+    "beyond_broad": {
+      "bald": {
+        "accepted": 41,
+        "brier": 0.16056703273425393,
+        "coverage": 0.07118055555555555,
+        "error": 0.16319444444444445,
+        "mean_repeats": 1.5833333333333333,
+        "mean_unique": 22.416666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.01774994900006277,
+        "n": 576,
+        "null_mean": 0.4303779483317432,
+        "risk": 0.04878048780487805,
+        "rows": 24,
+        "unknown_rate": 0.375,
+        "wrong": 2
+      },
+      "brier_voi": {
+        "accepted": 14,
+        "brier": 0.21246829427594469,
+        "coverage": 0.024305555555555556,
+        "error": 0.2534722222222222,
+        "mean_repeats": 10,
+        "mean_unique": 14,
+        "mean_update_evals": 307680,
+        "median_s": 0.028835687498940388,
+        "n": 576,
+        "null_mean": 0.8096891797152599,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.8333333333333334,
+        "wrong": 0
+      },
+      "diagnostic": {
+        "accepted": 75,
+        "brier": 0.20209570249069342,
+        "coverage": 0.13020833333333334,
+        "error": 0.2690972222222222,
+        "mean_repeats": 11.875,
+        "mean_unique": 12.125,
+        "mean_update_evals": 307680,
+        "median_s": 0.017085879002479487,
+        "n": 576,
+        "null_mean": 0.45266447029417356,
+        "risk": 0.06666666666666667,
+        "rows": 24,
+        "unknown_rate": 0.625,
+        "wrong": 5
+      },
+      "entropy": {
+        "accepted": 41,
+        "brier": 0.16056703273425393,
+        "coverage": 0.07118055555555555,
+        "error": 0.16319444444444445,
+        "mean_repeats": 1.5833333333333333,
+        "mean_unique": 22.416666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.017984979500397458,
+        "n": 576,
+        "null_mean": 0.4303779483317432,
+        "risk": 0.04878048780487805,
+        "rows": 24,
+        "unknown_rate": 0.375,
+        "wrong": 2
+      },
+      "hybrid": {
+        "accepted": 41,
+        "brier": 0.21391526456548174,
+        "coverage": 0.07118055555555555,
+        "error": 0.2638888888888889,
+        "mean_repeats": 10.5,
+        "mean_unique": 13.5,
+        "mean_update_evals": 307680,
+        "median_s": 0.029862575998777174,
+        "n": 576,
+        "null_mean": 0.804693518232784,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.875,
+        "wrong": 0
+      },
+      "random_distinct": {
+        "accepted": 205,
+        "brier": 0.1469756761605765,
+        "coverage": 0.3559027777777778,
+        "error": 0.2222222222222222,
+        "mean_repeats": 0,
+        "mean_unique": 24,
+        "mean_update_evals": 307680,
+        "median_s": 0.0019038365007872926,
+        "n": 576,
+        "null_mean": 0.14972440328439773,
+        "risk": 0.07804878048780488,
+        "rows": 24,
+        "unknown_rate": 0.125,
+        "wrong": 16
+      },
+      "random_mixed": {
+        "accepted": 158,
+        "brier": 0.18509444320329427,
+        "coverage": 0.2743055555555556,
+        "error": 0.2326388888888889,
+        "mean_repeats": 7,
+        "mean_unique": 17,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018309410006622784,
+        "n": 576,
+        "null_mean": 0.36969230968033023,
+        "risk": 0.11392405063291139,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 18
+      },
+      "random_pairs": {
+        "accepted": 94,
+        "brier": 0.20231419535224412,
+        "coverage": 0.16319444444444445,
+        "error": 0.2638888888888889,
+        "mean_repeats": 12,
+        "mean_unique": 12,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018835155005945126,
+        "n": 576,
+        "null_mean": 0.45323557200324616,
+        "risk": 0.0851063829787234,
+        "rows": 24,
+        "unknown_rate": 0.6666666666666666,
+        "wrong": 8
+      }
+    },
+    "broad_clean": {
+      "bald": {
+        "accepted": 571,
+        "brier": 0.0021740427453897896,
+        "coverage": 0.9913194444444444,
+        "error": 0.003472222222222222,
+        "mean_repeats": 1.8333333333333333,
+        "mean_unique": 22.166666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.017385414999807836,
+        "n": 576,
+        "null_mean": 0.0021978005378106005,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "brier_voi": {
+        "accepted": 549,
+        "brier": 0.02174506130886864,
+        "coverage": 0.953125,
+        "error": 0.043402777777777776,
+        "mean_repeats": 3.2083333333333335,
+        "mean_unique": 20.791666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.02669429599882278,
+        "n": 576,
+        "null_mean": 0.0033883381612819815,
+        "risk": 0.01092896174863388,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 6
+      },
+      "diagnostic": {
+        "accepted": 168,
+        "brier": 0.1387217215392509,
+        "coverage": 0.2916666666666667,
+        "error": 0.2204861111111111,
+        "mean_repeats": 11.041666666666666,
+        "mean_unique": 12.958333333333334,
+        "mean_update_evals": 307680,
+        "median_s": 0.016866311501871678,
+        "n": 576,
+        "null_mean": 0.01725889398628497,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.08333333333333333,
+        "wrong": 0
+      },
+      "entropy": {
+        "accepted": 571,
+        "brier": 0.0021740427453897896,
+        "coverage": 0.9913194444444444,
+        "error": 0.003472222222222222,
+        "mean_repeats": 1.8333333333333333,
+        "mean_unique": 22.166666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.017909043999679852,
+        "n": 576,
+        "null_mean": 0.0021978005378106005,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "hybrid": {
+        "accepted": 538,
+        "brier": 0.015932112077710364,
+        "coverage": 0.9340277777777778,
+        "error": 0.03125,
+        "mean_repeats": 3.125,
+        "mean_unique": 20.875,
+        "mean_update_evals": 307680,
+        "median_s": 0.02754097700017155,
+        "n": 576,
+        "null_mean": 0.003926084801955489,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 0
+      },
+      "random_distinct": {
+        "accepted": 546,
+        "brier": 0.023318699218792063,
+        "coverage": 0.9479166666666666,
+        "error": 0.03125,
+        "mean_repeats": 0,
+        "mean_unique": 24,
+        "mean_update_evals": 307680,
+        "median_s": 0.001865268501205719,
+        "n": 576,
+        "null_mean": 0.0006617498645876968,
+        "risk": 0.007326007326007326,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 4
+      },
+      "random_mixed": {
+        "accepted": 439,
+        "brier": 0.06175800638287278,
+        "coverage": 0.7621527777777778,
+        "error": 0.0920138888888889,
+        "mean_repeats": 6.625,
+        "mean_unique": 17.375,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018564900001365459,
+        "n": 576,
+        "null_mean": 0.013055130515246212,
+        "risk": 0.015945330296127564,
+        "rows": 24,
+        "unknown_rate": 0,
+        "wrong": 7
+      },
+      "random_pairs": {
+        "accepted": 169,
+        "brier": 0.1241976045467432,
+        "coverage": 0.2934027777777778,
+        "error": 0.17881944444444445,
+        "mean_repeats": 12,
+        "mean_unique": 12,
+        "mean_update_evals": 307680,
+        "median_s": 0.0019198304999008542,
+        "n": 576,
+        "null_mean": 0.11539893868319674,
+        "risk": 0.01775147928994083,
+        "rows": 24,
+        "unknown_rate": 0.16666666666666666,
+        "wrong": 3
+      }
+    },
+    "broad_noisy": {
+      "bald": {
+        "accepted": 91,
+        "brier": 0.16076978460293426,
+        "coverage": 0.1579861111111111,
+        "error": 0.20833333333333334,
+        "mean_repeats": 3.0833333333333335,
+        "mean_unique": 20.916666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.0177453920005064,
+        "n": 576,
+        "null_mean": 0.24550481092243234,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 0
+      },
+      "brier_voi": {
+        "accepted": 72,
+        "brier": 0.16165320059699076,
+        "coverage": 0.125,
+        "error": 0.2222222222222222,
+        "mean_repeats": 6.75,
+        "mean_unique": 17.25,
+        "mean_update_evals": 307680,
+        "median_s": 0.030446286998994765,
+        "n": 576,
+        "null_mean": 0.2281703152036413,
+        "risk": 0.08333333333333333,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 6
+      },
+      "diagnostic": {
+        "accepted": 19,
+        "brier": 0.19022980918788363,
+        "coverage": 0.03298611111111111,
+        "error": 0.3003472222222222,
+        "mean_repeats": 14,
+        "mean_unique": 10,
+        "mean_update_evals": 307680,
+        "median_s": 0.01554566800041357,
+        "n": 576,
+        "null_mean": 0.25994403146825235,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.2916666666666667,
+        "wrong": 0
+      },
+      "entropy": {
+        "accepted": 91,
+        "brier": 0.16076978460293426,
+        "coverage": 0.1579861111111111,
+        "error": 0.20833333333333334,
+        "mean_repeats": 3.0833333333333335,
+        "mean_unique": 20.916666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.018619534997924347,
+        "n": 576,
+        "null_mean": 0.24550481092243234,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 0
+      },
+      "hybrid": {
+        "accepted": 62,
+        "brier": 0.1597618216645512,
+        "coverage": 0.1076388888888889,
+        "error": 0.2152777777777778,
+        "mean_repeats": 8.291666666666666,
+        "mean_unique": 15.708333333333334,
+        "mean_update_evals": 307680,
+        "median_s": 0.031011004499305272,
+        "n": 576,
+        "null_mean": 0.21797819765800439,
+        "risk": 0.03225806451612903,
+        "rows": 24,
+        "unknown_rate": 0.25,
+        "wrong": 2
+      },
+      "random_distinct": {
+        "accepted": 32,
+        "brier": 0.1589540567305394,
+        "coverage": 0.05555555555555555,
+        "error": 0.22916666666666666,
+        "mean_repeats": 0,
+        "mean_unique": 24,
+        "mean_update_evals": 307680,
+        "median_s": 0.0019045675016968744,
+        "n": 576,
+        "null_mean": 0.3153344803909493,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 0
+      },
+      "random_mixed": {
+        "accepted": 50,
+        "brier": 0.18630767908983523,
+        "coverage": 0.08680555555555555,
+        "error": 0.28125,
+        "mean_repeats": 7,
+        "mean_unique": 17,
+        "mean_update_evals": 307680,
+        "median_s": 0.0019036365010833833,
+        "n": 576,
+        "null_mean": 0.3056048357297036,
+        "risk": 0.08,
+        "rows": 24,
+        "unknown_rate": 0.375,
+        "wrong": 4
+      },
+      "random_pairs": {
+        "accepted": 22,
+        "brier": 0.19820907312538236,
+        "coverage": 0.03819444444444445,
+        "error": 0.3072916666666667,
+        "mean_repeats": 12,
+        "mean_unique": 12,
+        "mean_update_evals": 307680,
+        "median_s": 0.0020638440000766423,
+        "n": 576,
+        "null_mean": 0.26485002519968903,
+        "risk": 0.045454545454545456,
+        "rows": 24,
+        "unknown_rate": 0.375,
+        "wrong": 1
+      }
+    },
+    "heterogeneous": {
+      "bald": {
+        "accepted": 24,
+        "brier": 0.12310613787133634,
+        "coverage": 0.041666666666666664,
+        "error": 0.11458333333333333,
+        "mean_repeats": 2.9166666666666665,
+        "mean_unique": 21.083333333333332,
+        "mean_update_evals": 307680,
+        "median_s": 0.016483868001159863,
+        "n": 576,
+        "null_mean": 0.2991411932240265,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 0
+      },
+      "brier_voi": {
+        "accepted": 93,
+        "brier": 0.14737592074770342,
+        "coverage": 0.16145833333333334,
+        "error": 0.1892361111111111,
+        "mean_repeats": 7.291666666666667,
+        "mean_unique": 16.708333333333332,
+        "mean_update_evals": 307680,
+        "median_s": 0.027595120500336634,
+        "n": 576,
+        "null_mean": 0.2311179408810542,
+        "risk": 0.03225806451612903,
+        "rows": 24,
+        "unknown_rate": 0.25,
+        "wrong": 3
+      },
+      "diagnostic": {
+        "accepted": 29,
+        "brier": 0.19462144721423627,
+        "coverage": 0.050347222222222224,
+        "error": 0.3229166666666667,
+        "mean_repeats": 13.458333333333334,
+        "mean_unique": 10.541666666666666,
+        "mean_update_evals": 307680,
+        "median_s": 0.014024461001099553,
+        "n": 576,
+        "null_mean": 0.234484869194132,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.25,
+        "wrong": 0
+      },
+      "entropy": {
+        "accepted": 24,
+        "brier": 0.12310613787133634,
+        "coverage": 0.041666666666666664,
+        "error": 0.11458333333333333,
+        "mean_repeats": 2.9166666666666665,
+        "mean_unique": 21.083333333333332,
+        "mean_update_evals": 307680,
+        "median_s": 0.01636142349889269,
+        "n": 576,
+        "null_mean": 0.2991411932240265,
+        "risk": 0.0,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 0
+      },
+      "hybrid": {
+        "accepted": 105,
+        "brier": 0.13415560795791756,
+        "coverage": 0.18229166666666666,
+        "error": 0.1875,
+        "mean_repeats": 7.375,
+        "mean_unique": 16.625,
+        "mean_update_evals": 307680,
+        "median_s": 0.027080280500740628,
+        "n": 576,
+        "null_mean": 0.19787663913863845,
+        "risk": 0.02857142857142857,
+        "rows": 24,
+        "unknown_rate": 0.20833333333333334,
+        "wrong": 3
+      },
+      "random_distinct": {
+        "accepted": 91,
+        "brier": 0.12455281753293922,
+        "coverage": 0.1579861111111111,
+        "error": 0.1579861111111111,
+        "mean_repeats": 0,
+        "mean_unique": 24,
+        "mean_update_evals": 307680,
+        "median_s": 0.0017911404993355973,
+        "n": 576,
+        "null_mean": 0.2170076877784443,
+        "risk": 0.04395604395604396,
+        "rows": 24,
+        "unknown_rate": 0.20833333333333334,
+        "wrong": 4
+      },
+      "random_mixed": {
+        "accepted": 49,
+        "brier": 0.18947269816167067,
+        "coverage": 0.08506944444444445,
+        "error": 0.2517361111111111,
+        "mean_repeats": 6.875,
+        "mean_unique": 17.125,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018289979998371564,
+        "n": 576,
+        "null_mean": 0.3274275563932782,
+        "risk": 0.08163265306122448,
+        "rows": 24,
+        "unknown_rate": 0.4583333333333333,
+        "wrong": 4
+      },
+      "random_pairs": {
+        "accepted": 94,
+        "brier": 0.16786796654207967,
+        "coverage": 0.16319444444444445,
+        "error": 0.2204861111111111,
+        "mean_repeats": 12,
+        "mean_unique": 12,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018512874994485173,
+        "n": 576,
+        "null_mean": 0.2578621879672864,
+        "risk": 0.14893617021276595,
+        "rows": 24,
+        "unknown_rate": 0.2916666666666667,
+        "wrong": 14
+      }
+    },
+    "random": {
+      "bald": {
+        "accepted": 0,
+        "brier": 0.26148105333824156,
+        "coverage": 0.0,
+        "error": 0.5243055555555556,
+        "mean_repeats": 1.0833333333333333,
+        "mean_unique": 22.916666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.01752068799942208,
+        "n": 576,
+        "null_mean": 0.6592096199602653,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 0.9583333333333334,
+        "wrong": 0
+      },
+      "brier_voi": {
+        "accepted": 0,
+        "brier": 0.24998046562221088,
+        "coverage": 0.0,
+        "error": 0.5,
+        "mean_repeats": 13,
+        "mean_unique": 11,
+        "mean_update_evals": 307680,
+        "median_s": 0.02884408149839146,
+        "n": 576,
+        "null_mean": 0.9881789787761998,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 1,
+        "wrong": 0
+      },
+      "diagnostic": {
+        "accepted": 0,
+        "brier": 0.25374091057938863,
+        "coverage": 0.0,
+        "error": 0.4878472222222222,
+        "mean_repeats": 14.666666666666666,
+        "mean_unique": 9.333333333333334,
+        "mean_update_evals": 307680,
+        "median_s": 0.016051689999585506,
+        "n": 576,
+        "null_mean": 0.9480460444466801,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 1,
+        "wrong": 0
+      },
+      "entropy": {
+        "accepted": 0,
+        "brier": 0.26148105333824156,
+        "coverage": 0.0,
+        "error": 0.5243055555555556,
+        "mean_repeats": 1.0833333333333333,
+        "mean_unique": 22.916666666666668,
+        "mean_update_evals": 307680,
+        "median_s": 0.01810092350024206,
+        "n": 576,
+        "null_mean": 0.6592096199602653,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 0.9583333333333334,
+        "wrong": 0
+      },
+      "hybrid": {
+        "accepted": 0,
+        "brier": 0.24990150170654968,
+        "coverage": 0.0,
+        "error": 0.4861111111111111,
+        "mean_repeats": 15,
+        "mean_unique": 9,
+        "mean_update_evals": 307680,
+        "median_s": 0.029129145497790887,
+        "n": 576,
+        "null_mean": 0.9931259214931681,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 1,
+        "wrong": 0
+      },
+      "random_distinct": {
+        "accepted": 0,
+        "brier": 0.2680196199122868,
+        "coverage": 0.0,
+        "error": 0.5381944444444444,
+        "mean_repeats": 0,
+        "mean_unique": 24,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018045765009446768,
+        "n": 576,
+        "null_mean": 0.5901437702551167,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 0.875,
+        "wrong": 0
+      },
+      "random_mixed": {
+        "accepted": 0,
+        "brier": 0.26394950449268745,
+        "coverage": 0.0,
+        "error": 0.515625,
+        "mean_repeats": 6.75,
+        "mean_unique": 17.25,
+        "mean_update_evals": 307680,
+        "median_s": 0.0018706720002228394,
+        "n": 576,
+        "null_mean": 0.8112983724897498,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 1,
+        "wrong": 0
+      },
+      "random_pairs": {
+        "accepted": 0,
+        "brier": 0.2769731279134106,
+        "coverage": 0.0,
+        "error": 0.4878472222222222,
+        "mean_repeats": 12,
+        "mean_unique": 12,
+        "mean_update_evals": 307680,
+        "median_s": 0.001905439501570072,
+        "n": 576,
+        "null_mean": 0.7822298286181106,
+        "risk": null,
+        "rows": 24,
+        "unknown_rate": 1,
+        "wrong": 0
+      }
+    }
+  },
+  "full_gate": false,
+  "gates": {
+    "beyond_rejection": true,
+    "noisy_brier_noninferiority": true,
+    "primary_brier_gain": false,
+    "random_rejection": true,
+    "strong_baseline_noninferiority": false,
+    "structured_risk_coverage": false,
+    "warm_time_bound": false
+  },
+  "library": {
+    "base": 164,
+    "broad": 3040,
+    "cold_setup_s": 0.03578033200028585,
+    "primitive": 60
+  },
+  "matched_coverage": {
+    "base_clean": {
+      "bald": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "brier_voi": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "diagnostic": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.07425742574257425,
+          "unknown_included": 0
+        }
+      },
+      "entropy": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "hybrid": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "random_distinct": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "random_mixed": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "random_pairs": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      }
+    },
+    "base_noisy": {
+      "bald": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.041666666666666664,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.13613861386138615,
+          "unknown_included": 92
+        }
+      },
+      "brier_voi": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.017361111111111112,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.06435643564356436,
+          "unknown_included": 0
+        }
+      },
+      "diagnostic": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.1736111111111111,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.2623762376237624,
+          "unknown_included": 44
+        }
+      },
+      "entropy": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.041666666666666664,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.13613861386138615,
+          "unknown_included": 92
+        }
+      },
+      "hybrid": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.010416666666666666,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.12871287128712872,
+          "unknown_included": 44
+        }
+      },
+      "random_distinct": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.03125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.13613861386138615,
+          "unknown_included": 20
+        }
+      },
+      "random_mixed": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.04861111111111111,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.11633663366336634,
+          "unknown_included": 0
+        }
+      },
+      "random_pairs": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.1111111111111111,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.20297029702970298,
+          "unknown_included": 44
+        }
+      }
+    },
+    "beyond_broad": {
+      "bald": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.15841584158415842,
+          "unknown_included": 44
+        }
+      },
+      "brier_voi": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.22916666666666666,
+          "unknown_included": 192
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.2599009900990099,
+          "unknown_included": 308
+        }
+      },
+      "diagnostic": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.21180555555555555,
+          "unknown_included": 72
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.21782178217821782,
+          "unknown_included": 188
+        }
+      },
+      "entropy": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.15841584158415842,
+          "unknown_included": 44
+        }
+      },
+      "hybrid": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.19791666666666666,
+          "unknown_included": 216
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.25,
+          "unknown_included": 332
+        }
+      },
+      "random_distinct": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.10416666666666667,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.12623762376237624,
+          "unknown_included": 0
+        }
+      },
+      "random_mixed": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.16666666666666666,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.2103960396039604,
+          "unknown_included": 92
+        }
+      },
+      "random_pairs": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.22916666666666666,
+          "unknown_included": 96
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.25,
+          "unknown_included": 212
+        }
+      }
+    },
+    "broad_clean": {
+      "bald": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "brier_voi": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "diagnostic": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.05555555555555555,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.11633663366336634,
+          "unknown_included": 0
+        }
+      },
+      "entropy": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "hybrid": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "random_distinct": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "random_mixed": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.007425742574257425,
+          "unknown_included": 0
+        }
+      },
+      "random_pairs": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.05555555555555555,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.1188118811881188,
+          "unknown_included": 0
+        }
+      }
+    },
+    "broad_noisy": {
+      "bald": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.08680555555555555,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.18811881188118812,
+          "unknown_included": 92
+        }
+      },
+      "brier_voi": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.13541666666666666,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.2202970297029703,
+          "unknown_included": 92
+        }
+      },
+      "diagnostic": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.22569444444444445,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.2871287128712871,
+          "unknown_included": 0
+        }
+      },
+      "entropy": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.08680555555555555,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.18811881188118812,
+          "unknown_included": 92
+        }
+      },
+      "hybrid": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.11458333333333333,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.16584158415841585,
+          "unknown_included": 0
+        }
+      },
+      "random_distinct": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.1388888888888889,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.22772277227722773,
+          "unknown_included": 92
+        }
+      },
+      "random_mixed": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.22916666666666666,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.3094059405940594,
+          "unknown_included": 44
+        }
+      },
+      "random_pairs": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.2534722222222222,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.3118811881188119,
+          "unknown_included": 44
+        }
+      }
+    },
+    "heterogeneous": {
+      "bald": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.03819444444444445,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.07425742574257425,
+          "unknown_included": 92
+        }
+      },
+      "brier_voi": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.10069444444444445,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.17326732673267325,
+          "unknown_included": 0
+        }
+      },
+      "diagnostic": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.2222222222222222,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.3069306930693069,
+          "unknown_included": 0
+        }
+      },
+      "entropy": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.03819444444444445,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.07425742574257425,
+          "unknown_included": 92
+        }
+      },
+      "hybrid": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.0763888888888889,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.11386138613861387,
+          "unknown_included": 0
+        }
+      },
+      "random_distinct": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.06597222222222222,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.10148514851485149,
+          "unknown_included": 0
+        }
+      },
+      "random_mixed": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.2326388888888889,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.23514851485148514,
+          "unknown_included": 92
+        }
+      },
+      "random_pairs": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.13194444444444445,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.18811881188118812,
+          "unknown_included": 0
+        }
+      }
+    },
+    "random": {
+      "bald": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.5381944444444444,
+          "unknown_included": 264
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.5247524752475248,
+          "unknown_included": 380
+        }
+      },
+      "brier_voi": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.5173611111111112,
+          "unknown_included": 288
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.5198019801980198,
+          "unknown_included": 404
+        }
+      },
+      "diagnostic": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.5,
+          "unknown_included": 288
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.49257425742574257,
+          "unknown_included": 404
+        }
+      },
+      "entropy": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.5381944444444444,
+          "unknown_included": 264
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.5247524752475248,
+          "unknown_included": 380
+        }
+      },
+      "hybrid": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.4791666666666667,
+          "unknown_included": 288
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.4876237623762376,
+          "unknown_included": 404
+        }
+      },
+      "random_distinct": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.5590277777777778,
+          "unknown_included": 216
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.5470297029702971,
+          "unknown_included": 332
+        }
+      },
+      "random_mixed": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.53125,
+          "unknown_included": 288
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.5272277227722773,
+          "unknown_included": 404
+        }
+      },
+      "random_pairs": {
+        "0.5": {
+          "n": 288,
+          "risk": 0.4861111111111111,
+          "unknown_included": 288
+        },
+        "0.7": {
+          "n": 404,
+          "risk": 0.4876237623762376,
+          "unknown_included": 404
+        }
+      }
+    }
+  },
+  "median_time_ratio": 1.651802994351137,
+  "pooled": {
+    "bald": {
+      "accepted": 1528,
+      "brier": 0.11833986641508658,
+      "coverage": 0.37896825396825395,
+      "error": 0.17113095238095238,
+      "mean_repeats": 2.0416666666666665,
+      "mean_unique": 21.958333333333332,
+      "mean_update_evals": 307680,
+      "median_s": 0.017645015999733005,
+      "n": 4032,
+      "null_mean": 0.26396005461302163,
+      "risk": 0.0013089005235602095,
+      "rows": 168,
+      "unknown_rate": 0.3869047619047619,
+      "wrong": 2
+    },
+    "brier_voi": {
+      "accepted": 1448,
+      "brier": 0.13060938780168196,
+      "coverage": 0.35912698412698413,
+      "error": 0.19543650793650794,
+      "mean_repeats": 7.095238095238095,
+      "mean_unique": 16.904761904761905,
+      "mean_update_evals": 307680,
+      "median_s": 0.02862602450113627,
+      "n": 4032,
+      "null_mean": 0.3476342198501886,
+      "risk": 0.010359116022099447,
+      "rows": 168,
+      "unknown_rate": 0.40476190476190477,
+      "wrong": 15
+    },
+    "diagnostic": {
+      "accepted": 628,
+      "brier": 0.18102560042670912,
+      "coverage": 0.15575396825396826,
+      "error": 0.2941468253968254,
+      "mean_repeats": 12.488095238095237,
+      "mean_unique": 11.511904761904763,
+      "mean_update_evals": 307680,
+      "median_s": 0.016572126502069295,
+      "n": 4032,
+      "null_mean": 0.3000413098864988,
+      "risk": 0.007961783439490446,
+      "rows": 168,
+      "unknown_rate": 0.38095238095238093,
+      "wrong": 5
+    },
+    "entropy": {
+      "accepted": 1528,
+      "brier": 0.11833986641508658,
+      "coverage": 0.37896825396825395,
+      "error": 0.17113095238095238,
+      "mean_repeats": 2.0416666666666665,
+      "mean_unique": 21.958333333333332,
+      "mean_update_evals": 307680,
+      "median_s": 0.017925206000654725,
+      "n": 4032,
+      "null_mean": 0.26396005461302163,
+      "risk": 0.0013089005235602095,
+      "rows": 168,
+      "unknown_rate": 0.3869047619047619,
+      "wrong": 2
+    },
+    "hybrid": {
+      "accepted": 1469,
+      "brier": 0.12887439030337255,
+      "coverage": 0.36433531746031744,
+      "error": 0.1932043650793651,
+      "mean_repeats": 7.755952380952381,
+      "mean_unique": 16.24404761904762,
+      "mean_update_evals": 307680,
+      "median_s": 0.029020206500717904,
+      "n": 4032,
+      "null_mean": 0.3509665375021174,
+      "risk": 0.0034036759700476512,
+      "rows": 168,
+      "unknown_rate": 0.3869047619047619,
+      "wrong": 5
+    },
+    "random_distinct": {
+      "accepted": 1534,
+      "brier": 0.12345604170423509,
+      "coverage": 0.3804563492063492,
+      "error": 0.19692460317460317,
+      "mean_repeats": 0,
+      "mean_unique": 24,
+      "mean_update_evals": 307680,
+      "median_s": 0.0018705855000007432,
+      "n": 4032,
+      "null_mean": 0.22254053692007983,
+      "risk": 0.01564537157757497,
+      "rows": 168,
+      "unknown_rate": 0.2857142857142857,
+      "wrong": 24
+    },
+    "random_mixed": {
+      "accepted": 1284,
+      "brier": 0.14745651125118323,
+      "coverage": 0.31845238095238093,
+      "error": 0.22271825396825398,
+      "mean_repeats": 6.898809523809524,
+      "mean_unique": 17.101190476190474,
+      "mean_update_evals": 307680,
+      "median_s": 0.0018752430005406495,
+      "n": 4032,
+      "null_mean": 0.2974725783840559,
+      "risk": 0.02570093457943925,
+      "rows": 168,
+      "unknown_rate": 0.36904761904761907,
+      "wrong": 33
+    },
+    "random_pairs": {
+      "accepted": 874,
+      "brier": 0.16409398712929882,
+      "coverage": 0.21676587301587302,
+      "error": 0.24479166666666666,
+      "mean_repeats": 12,
+      "mean_unique": 12,
+      "mean_update_evals": 307680,
+      "median_s": 0.0019113880007353146,
+      "n": 4032,
+      "null_mean": 0.3052037778764814,
+      "risk": 0.029748283752860413,
+      "rows": 168,
+      "unknown_rate": 0.4107142857142857,
+      "wrong": 26
+    }
+  },
+  "rows": 1344,
+  "structured": {
+    "bald": {
+      "accepted": 1487,
+      "brier": 0.0812661957666221,
+      "coverage": 0.5163194444444444,
+      "error": 0.10208333333333333,
+      "mean_repeats": 2.325,
+      "mean_unique": 21.675,
+      "mean_update_evals": 307680,
+      "median_s": 0.017632416500418913,
+      "n": 2880,
+      "null_mean": 0.15162656279982856,
+      "risk": 0.0,
+      "rows": 120,
+      "unknown_rate": 0.275,
+      "wrong": 0
+    },
+    "brier_voi": {
+      "accepted": 1434,
+      "brier": 0.09036339094272365,
+      "coverage": 0.4979166666666667,
+      "error": 0.12291666666666666,
+      "mean_repeats": 5.333333333333333,
+      "mean_unique": 18.666666666666668,
+      "mean_update_evals": 307680,
+      "median_s": 0.02828453749862092,
+      "n": 2880,
+      "null_mean": 0.12711427609197212,
+      "risk": 0.010460251046025104,
+      "rows": 120,
+      "unknown_rate": 0.2,
+      "wrong": 15
+    },
+    "diagnostic": {
+      "accepted": 553,
+      "brier": 0.16226851798337638,
+      "coverage": 0.1920138888888889,
+      "error": 0.2604166666666667,
+      "mean_repeats": 12.175,
+      "mean_unique": 11.825,
+      "mean_update_evals": 307680,
+      "median_s": 0.01642570500007423,
+      "n": 2880,
+      "null_mean": 0.13991573089292764,
+      "risk": 0.0,
+      "rows": 120,
+      "unknown_rate": 0.20833333333333334,
+      "wrong": 0
+    },
+    "entropy": {
+      "accepted": 1487,
+      "brier": 0.0812661957666221,
+      "coverage": 0.5163194444444444,
+      "error": 0.10208333333333333,
+      "mean_repeats": 2.325,
+      "mean_unique": 21.675,
+      "mean_update_evals": 307680,
+      "median_s": 0.017901949000588502,
+      "n": 2880,
+      "null_mean": 0.15162656279982856,
+      "risk": 0.0,
+      "rows": 120,
+      "unknown_rate": 0.275,
+      "wrong": 0
+    },
+    "hybrid": {
+      "accepted": 1428,
+      "brier": 0.08766079317031526,
+      "coverage": 0.49583333333333335,
+      "error": 0.12048611111111111,
+      "mean_repeats": 5.758333333333334,
+      "mean_unique": 18.241666666666667,
+      "mean_update_evals": 307680,
+      "median_s": 0.028800639001929085,
+      "n": 2880,
+      "null_mean": 0.13178926455777396,
+      "risk": 0.0035014005602240898,
+      "rows": 120,
+      "unknown_rate": 0.16666666666666666,
+      "wrong": 5
+    },
+    "random_distinct": {
+      "accepted": 1329,
+      "brier": 0.08983939917135648,
+      "coverage": 0.46145833333333336,
+      "error": 0.12361111111111112,
+      "mean_repeats": 0,
+      "mean_unique": 24,
+      "mean_update_evals": 307680,
+      "median_s": 0.0018653829993127147,
+      "n": 2880,
+      "null_mean": 0.1635831169802089,
+      "risk": 0.006019563581640331,
+      "rows": 120,
+      "unknown_rate": 0.2,
+      "wrong": 8
+    },
+    "random_mixed": {
+      "accepted": 1126,
+      "brier": 0.11663032621246017,
+      "coverage": 0.3909722222222222,
+      "error": 0.16215277777777778,
+      "mean_repeats": 6.908333333333333,
+      "mean_unique": 17.091666666666665,
+      "mean_update_evals": 307680,
+      "median_s": 0.0018832499990821816,
+      "n": 2880,
+      "null_mean": 0.18026347330366224,
+      "risk": 0.013321492007104795,
+      "rows": 120,
+      "unknown_rate": 0.225,
+      "wrong": 15
+    },
+    "random_pairs": {
+      "accepted": 780,
+      "brier": 0.13387411732788743,
+      "coverage": 0.2708333333333333,
+      "error": 0.19236111111111112,
+      "mean_repeats": 12,
+      "mean_unique": 12,
+      "mean_update_evals": 307680,
+      "median_s": 0.0019356194989086362,
+      "n": 2880,
+      "null_mean": 0.18019220890280263,
+      "risk": 0.023076923076923078,
+      "rows": 120,
+      "unknown_rate": 0.24166666666666667,
+      "wrong": 18
+    }
+  },
+  "worlds": 168
+}
