@@ -1,0 +1,13 @@
+{
+  "dev_exact": {
+    "dev_records.jsonl.gz": true,
+    "dev_worlds.jsonl.gz": true,
+    "threshold_lock.json": true
+  },
+  "evaluation_worlds_exact": true,
+  "non_timing_eval_rows_exact": 1680,
+  "original_time_ratio": 0.22263937124420163,
+  "original_timing_gate": true,
+  "replay_time_ratio": 0.2196920225601134,
+  "replay_timing_gate": true
+}

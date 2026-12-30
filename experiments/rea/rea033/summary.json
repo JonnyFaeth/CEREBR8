@@ -1,0 +1,1501 @@
+{
+  "candidate_gain": {
+    "hi": 0.6057161650516589,
+    "lo": 0.5170779054097414,
+    "point": 0.5613970352307001,
+    "worlds": 280
+  },
+  "families": {
+    "base_clean": {
+      "base_guard": {
+        "accepted": 2456,
+        "brier": 0.009621337125415961,
+        "candidate_evals": 1416,
+        "coverage": 0.959375,
+        "error": 0.019140625,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0015472620016225846,
+        "n": 2560,
+        "risk": 0.0,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 0
+      },
+      "base_no_guard": {
+        "accepted": 2456,
+        "brier": 0.009621337125415961,
+        "candidate_evals": 1416,
+        "coverage": 0.959375,
+        "error": 0.019140625,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.001561899498483399,
+        "n": 2560,
+        "risk": 0.0,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 0
+      },
+      "broad_guard": {
+        "accepted": 2027,
+        "brier": 0.02802820559039864,
+        "candidate_evals": 31166,
+        "coverage": 0.791796875,
+        "error": 0.03203125,
+        "expanded": 1.0,
+        "mean_work": 68030,
+        "median_s": 0.011312122000163072,
+        "n": 2560,
+        "risk": 0.000493339911198816,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 36864,
+        "wrong": 1
+      },
+      "decision_engine": {
+        "accepted": 2456,
+        "brier": 0.009621337125415961,
+        "candidate_evals": 2832,
+        "coverage": 0.959375,
+        "error": 0.019140625,
+        "expanded": 0.0,
+        "mean_work": 23312,
+        "median_s": 0.002249619999929564,
+        "n": 2560,
+        "risk": 0.0,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 20480,
+        "wrong": 0
+      },
+      "decision_no_guard": {
+        "accepted": 2456,
+        "brier": 0.009621337125415961,
+        "candidate_evals": 2832,
+        "coverage": 0.959375,
+        "error": 0.019140625,
+        "expanded": 0.0,
+        "mean_work": 23312,
+        "median_s": 0.002245023000796209,
+        "n": 2560,
+        "risk": 0.0,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 20480,
+        "wrong": 0
+      },
+      "naive_stage": {
+        "accepted": 2456,
+        "brier": 0.009621337125415961,
+        "candidate_evals": 2832,
+        "coverage": 0.959375,
+        "error": 0.019140625,
+        "expanded": 0.0,
+        "mean_work": 23312,
+        "median_s": 0.0022847335021651816,
+        "n": 2560,
+        "risk": 0.0,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 20480,
+        "wrong": 0
+      }
+    },
+    "base_noisy": {
+      "base_guard": {
+        "accepted": 1311,
+        "brier": 0.09591271798931308,
+        "candidate_evals": 1416,
+        "coverage": 0.512109375,
+        "error": 0.141015625,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.001603717500984203,
+        "n": 2560,
+        "risk": 0.010678871090770405,
+        "rows": 40,
+        "true_retained": 39,
+        "unknown": 0.225,
+        "vote_evals": 18432,
+        "wrong": 14
+      },
+      "base_no_guard": {
+        "accepted": 1567,
+        "brier": 0.09591271798931308,
+        "candidate_evals": 1416,
+        "coverage": 0.612109375,
+        "error": 0.141015625,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0016305179997289088,
+        "n": 2560,
+        "risk": 0.03446075303126994,
+        "rows": 40,
+        "true_retained": 39,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 54
+      },
+      "broad_guard": {
+        "accepted": 900,
+        "brier": 0.13509698916157759,
+        "candidate_evals": 31166,
+        "coverage": 0.3515625,
+        "error": 0.20078125,
+        "expanded": 1.0,
+        "mean_work": 68030,
+        "median_s": 0.011439609501394443,
+        "n": 2560,
+        "risk": 0.028888888888888888,
+        "rows": 40,
+        "true_retained": 39,
+        "unknown": 0.25,
+        "vote_evals": 36864,
+        "wrong": 26
+      },
+      "decision_engine": {
+        "accepted": 1285,
+        "brier": 0.10672656784809861,
+        "candidate_evals": 8782,
+        "coverage": 0.501953125,
+        "error": 0.15625,
+        "expanded": 0.2,
+        "mean_work": 32948.4,
+        "median_s": 0.0024797285004751757,
+        "n": 2560,
+        "risk": 0.01867704280155642,
+        "rows": 40,
+        "true_retained": 39,
+        "unknown": 0.2,
+        "vote_evals": 24166.4,
+        "wrong": 24
+      },
+      "decision_no_guard": {
+        "accepted": 1501,
+        "brier": 0.10672656784809861,
+        "candidate_evals": 8782,
+        "coverage": 0.586328125,
+        "error": 0.15625,
+        "expanded": 0.2,
+        "mean_work": 32948.4,
+        "median_s": 0.002440779997414211,
+        "n": 2560,
+        "risk": 0.034643570952698204,
+        "rows": 40,
+        "true_retained": 39,
+        "unknown": 0.0,
+        "vote_evals": 24166.4,
+        "wrong": 52
+      },
+      "naive_stage": {
+        "accepted": 905,
+        "brier": 0.1336136060131569,
+        "candidate_evals": 31094.5,
+        "coverage": 0.353515625,
+        "error": 0.199609375,
+        "expanded": 0.95,
+        "mean_work": 69084.9,
+        "median_s": 0.012072667997927056,
+        "n": 2560,
+        "risk": 0.02541436464088398,
+        "rows": 40,
+        "true_retained": 39,
+        "unknown": 0.25,
+        "vote_evals": 37990.4,
+        "wrong": 23
+      }
+    },
+    "beyond_broad": {
+      "base_guard": {
+        "accepted": 1037,
+        "brier": 0.25156693046039347,
+        "candidate_evals": 1416,
+        "coverage": 0.405078125,
+        "error": 0.273046875,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0015843884993955726,
+        "n": 2560,
+        "risk": 0.15718418514946964,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.525,
+        "vote_evals": 18432,
+        "wrong": 163
+      },
+      "base_no_guard": {
+        "accepted": 2259,
+        "brier": 0.25156693046039347,
+        "candidate_evals": 1416,
+        "coverage": 0.882421875,
+        "error": 0.273046875,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0016664724989823299,
+        "n": 2560,
+        "risk": 0.2598494909251881,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 587
+      },
+      "broad_guard": {
+        "accepted": 1205,
+        "brier": 0.19220021322924014,
+        "candidate_evals": 31166,
+        "coverage": 0.470703125,
+        "error": 0.2421875,
+        "expanded": 1.0,
+        "mean_work": 68030,
+        "median_s": 0.011418367501391913,
+        "n": 2560,
+        "risk": 0.11784232365145228,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.325,
+        "vote_evals": 36864,
+        "wrong": 142
+      },
+      "decision_engine": {
+        "accepted": 1211,
+        "brier": 0.21585428476333685,
+        "candidate_evals": 17707,
+        "coverage": 0.473046875,
+        "error": 0.254296875,
+        "expanded": 0.5,
+        "mean_work": 47403,
+        "median_s": 0.0074656699998740805,
+        "n": 2560,
+        "risk": 0.12716763005780346,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.4,
+        "vote_evals": 29696,
+        "wrong": 154
+      },
+      "decision_no_guard": {
+        "accepted": 2103,
+        "brier": 0.21585428476333685,
+        "candidate_evals": 17707,
+        "coverage": 0.821484375,
+        "error": 0.254296875,
+        "expanded": 0.5,
+        "mean_work": 47403,
+        "median_s": 0.006800047000069753,
+        "n": 2560,
+        "risk": 0.21112696148359486,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.0,
+        "vote_evals": 29696,
+        "wrong": 444
+      },
+      "naive_stage": {
+        "accepted": 1267,
+        "brier": 0.20428330829316904,
+        "candidate_evals": 22913.25,
+        "coverage": 0.494921875,
+        "error": 0.247265625,
+        "expanded": 0.675,
+        "mean_work": 55834.85,
+        "median_s": 0.011692903501170804,
+        "n": 2560,
+        "risk": 0.13812154696132597,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.35,
+        "vote_evals": 32921.6,
+        "wrong": 175
+      }
+    },
+    "broad_clean": {
+      "base_guard": {
+        "accepted": 1348,
+        "brier": 0.1548557601695943,
+        "candidate_evals": 1416,
+        "coverage": 0.5265625,
+        "error": 0.18203125,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0015709780000179308,
+        "n": 2560,
+        "risk": 0.09643916913946587,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.375,
+        "vote_evals": 18432,
+        "wrong": 130
+      },
+      "base_no_guard": {
+        "accepted": 2183,
+        "brier": 0.1548557601695943,
+        "candidate_evals": 1416,
+        "coverage": 0.852734375,
+        "error": 0.18203125,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0016019345002860064,
+        "n": 2560,
+        "risk": 0.1401740723774622,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 306
+      },
+      "broad_guard": {
+        "accepted": 2273,
+        "brier": 0.022033393564663363,
+        "candidate_evals": 31166,
+        "coverage": 0.887890625,
+        "error": 0.03984375,
+        "expanded": 1.0,
+        "mean_work": 68030,
+        "median_s": 0.011403980999602936,
+        "n": 2560,
+        "risk": 0.0,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 36864,
+        "wrong": 0
+      },
+      "decision_engine": {
+        "accepted": 1768,
+        "brier": 0.08593444536293109,
+        "candidate_evals": 15475.75,
+        "coverage": 0.690625,
+        "error": 0.09921875,
+        "expanded": 0.425,
+        "mean_work": 43789.35,
+        "median_s": 0.0028915065013279673,
+        "n": 2560,
+        "risk": 0.0333710407239819,
+        "rows": 40,
+        "true_retained": 17,
+        "unknown": 0.225,
+        "vote_evals": 28313.6,
+        "wrong": 59
+      },
+      "decision_no_guard": {
+        "accepted": 2334,
+        "brier": 0.08593444536293109,
+        "candidate_evals": 15475.75,
+        "coverage": 0.91171875,
+        "error": 0.09921875,
+        "expanded": 0.425,
+        "mean_work": 43789.35,
+        "median_s": 0.0027248040005360963,
+        "n": 2560,
+        "risk": 0.07240788346186804,
+        "rows": 40,
+        "true_retained": 17,
+        "unknown": 0.0,
+        "vote_evals": 28313.6,
+        "wrong": 169
+      },
+      "naive_stage": {
+        "accepted": 1970,
+        "brier": 0.06889483891204248,
+        "candidate_evals": 18450.75,
+        "coverage": 0.76953125,
+        "error": 0.0796875,
+        "expanded": 0.525,
+        "mean_work": 48607.55,
+        "median_s": 0.011034676999770454,
+        "n": 2560,
+        "risk": 0.025888324873096447,
+        "rows": 40,
+        "true_retained": 21,
+        "unknown": 0.175,
+        "vote_evals": 30156.8,
+        "wrong": 51
+      }
+    },
+    "broad_noisy": {
+      "base_guard": {
+        "accepted": 615,
+        "brier": 0.20784021392972346,
+        "candidate_evals": 1416,
+        "coverage": 0.240234375,
+        "error": 0.291015625,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0015611780017934507,
+        "n": 2560,
+        "risk": 0.11707317073170732,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.425,
+        "vote_evals": 18432,
+        "wrong": 72
+      },
+      "base_no_guard": {
+        "accepted": 1068,
+        "brier": 0.20784021392972346,
+        "candidate_evals": 1416,
+        "coverage": 0.4171875,
+        "error": 0.291015625,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0015235454975481844,
+        "n": 2560,
+        "risk": 0.1704119850187266,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 182
+      },
+      "broad_guard": {
+        "accepted": 693,
+        "brier": 0.16083567289694695,
+        "candidate_evals": 31166,
+        "coverage": 0.270703125,
+        "error": 0.233984375,
+        "expanded": 1.0,
+        "mean_work": 68030,
+        "median_s": 0.011423024499890744,
+        "n": 2560,
+        "risk": 0.06349206349206349,
+        "rows": 40,
+        "true_retained": 30,
+        "unknown": 0.25,
+        "vote_evals": 36864,
+        "wrong": 44
+      },
+      "decision_engine": {
+        "accepted": 716,
+        "brier": 0.18360418072495857,
+        "candidate_evals": 11013.25,
+        "coverage": 0.2796875,
+        "error": 0.25546875,
+        "expanded": 0.275,
+        "mean_work": 36562.05,
+        "median_s": 0.002498456500688917,
+        "n": 2560,
+        "risk": 0.09078212290502793,
+        "rows": 40,
+        "true_retained": 10,
+        "unknown": 0.35,
+        "vote_evals": 25548.8,
+        "wrong": 65
+      },
+      "decision_no_guard": {
+        "accepted": 1105,
+        "brier": 0.18360418072495857,
+        "candidate_evals": 11013.25,
+        "coverage": 0.431640625,
+        "error": 0.25546875,
+        "expanded": 0.275,
+        "mean_work": 36562.05,
+        "median_s": 0.00245206649924512,
+        "n": 2560,
+        "risk": 0.13574660633484162,
+        "rows": 40,
+        "true_retained": 10,
+        "unknown": 0.0,
+        "vote_evals": 25548.8,
+        "wrong": 150
+      },
+      "naive_stage": {
+        "accepted": 690,
+        "brier": 0.16207362288049287,
+        "candidate_evals": 30350.75,
+        "coverage": 0.26953125,
+        "error": 0.23203125,
+        "expanded": 0.925,
+        "mean_work": 67880.35,
+        "median_s": 0.011817361999419518,
+        "n": 2560,
+        "risk": 0.06521739130434782,
+        "rows": 40,
+        "true_retained": 27,
+        "unknown": 0.25,
+        "vote_evals": 37529.6,
+        "wrong": 45
+      }
+    },
+    "heterogeneous": {
+      "base_guard": {
+        "accepted": 1083,
+        "brier": 0.11129235482561158,
+        "candidate_evals": 1416,
+        "coverage": 0.423046875,
+        "error": 0.13359375,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0016172275009012083,
+        "n": 2560,
+        "risk": 0.06001846722068329,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.325,
+        "vote_evals": 18432,
+        "wrong": 65
+      },
+      "base_no_guard": {
+        "accepted": 1634,
+        "brier": 0.11129235482561158,
+        "candidate_evals": 1416,
+        "coverage": 0.63828125,
+        "error": 0.13359375,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0016145935005624779,
+        "n": 2560,
+        "risk": 0.06487148102815178,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 106
+      },
+      "broad_guard": {
+        "accepted": 796,
+        "brier": 0.13882660839995248,
+        "candidate_evals": 31166,
+        "coverage": 0.3109375,
+        "error": 0.190625,
+        "expanded": 1.0,
+        "mean_work": 68030,
+        "median_s": 0.011362402001395822,
+        "n": 2560,
+        "risk": 0.04020100502512563,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.3,
+        "vote_evals": 36864,
+        "wrong": 32
+      },
+      "decision_engine": {
+        "accepted": 900,
+        "brier": 0.11498990581907731,
+        "candidate_evals": 8782,
+        "coverage": 0.3515625,
+        "error": 0.144140625,
+        "expanded": 0.2,
+        "mean_work": 32948.4,
+        "median_s": 0.002412231000562315,
+        "n": 2560,
+        "risk": 0.04888888888888889,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.375,
+        "vote_evals": 24166.4,
+        "wrong": 44
+      },
+      "decision_no_guard": {
+        "accepted": 1551,
+        "brier": 0.11498990581907731,
+        "candidate_evals": 8782,
+        "coverage": 0.605859375,
+        "error": 0.144140625,
+        "expanded": 0.2,
+        "mean_work": 32948.4,
+        "median_s": 0.0024710044999665115,
+        "n": 2560,
+        "risk": 0.0670535138620245,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.0,
+        "vote_evals": 24166.4,
+        "wrong": 104
+      },
+      "naive_stage": {
+        "accepted": 834,
+        "brier": 0.14164439822653116,
+        "candidate_evals": 31838.25,
+        "coverage": 0.32578125,
+        "error": 0.190234375,
+        "expanded": 0.975,
+        "mean_work": 70289.45,
+        "median_s": 0.012032796998028061,
+        "n": 2560,
+        "risk": 0.05755395683453238,
+        "rows": 40,
+        "true_retained": 40,
+        "unknown": 0.275,
+        "vote_evals": 38451.2,
+        "wrong": 48
+      }
+    },
+    "random": {
+      "base_guard": {
+        "accepted": 46,
+        "brier": 0.43871817246522876,
+        "candidate_evals": 1416,
+        "coverage": 0.01796875,
+        "error": 0.4984375,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.0015840825017221505,
+        "n": 2560,
+        "risk": 0.5652173913043478,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.975,
+        "vote_evals": 18432,
+        "wrong": 26
+      },
+      "base_no_guard": {
+        "accepted": 2001,
+        "brier": 0.43871817246522876,
+        "candidate_evals": 1416,
+        "coverage": 0.781640625,
+        "error": 0.4984375,
+        "expanded": 0.0,
+        "mean_work": 19848,
+        "median_s": 0.001644218500587158,
+        "n": 2560,
+        "risk": 0.4942528735632184,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.0,
+        "vote_evals": 18432,
+        "wrong": 989
+      },
+      "broad_guard": {
+        "accepted": 201,
+        "brier": 0.44061088694538764,
+        "candidate_evals": 31166,
+        "coverage": 0.078515625,
+        "error": 0.51640625,
+        "expanded": 1.0,
+        "mean_work": 68030,
+        "median_s": 0.011393519500416005,
+        "n": 2560,
+        "risk": 0.5323383084577115,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.875,
+        "vote_evals": 36864,
+        "wrong": 107
+      },
+      "decision_engine": {
+        "accepted": 173,
+        "brier": 0.44416057847877977,
+        "candidate_evals": 31094.5,
+        "coverage": 0.067578125,
+        "error": 0.514453125,
+        "expanded": 0.95,
+        "mean_work": 69084.9,
+        "median_s": 0.012423774000126286,
+        "n": 2560,
+        "risk": 0.5375722543352601,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.9,
+        "vote_evals": 37990.4,
+        "wrong": 93
+      },
+      "decision_no_guard": {
+        "accepted": 1839,
+        "brier": 0.44416057847877977,
+        "candidate_evals": 31094.5,
+        "coverage": 0.718359375,
+        "error": 0.514453125,
+        "expanded": 0.95,
+        "mean_work": 69084.9,
+        "median_s": 0.012208143001771532,
+        "n": 2560,
+        "risk": 0.5171288743882545,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.0,
+        "vote_evals": 37990.4,
+        "wrong": 951
+      },
+      "naive_stage": {
+        "accepted": 201,
+        "brier": 0.4427797618693388,
+        "candidate_evals": 31838.25,
+        "coverage": 0.078515625,
+        "error": 0.517578125,
+        "expanded": 0.975,
+        "mean_work": 70289.45,
+        "median_s": 0.012290823000512319,
+        "n": 2560,
+        "risk": 0.5323383084577115,
+        "rows": 40,
+        "true_retained": 0,
+        "unknown": 0.875,
+        "vote_evals": 38451.2,
+        "wrong": 107
+      }
+    }
+  },
+  "full_gate": false,
+  "gates": {
+    "avoid_noisy_expansion": true,
+    "beyond_rejection": false,
+    "broaden_on_structured_novel": false,
+    "known_clean_coverage_risk": true,
+    "known_noisy_coverage_risk": true,
+    "random_rejection": true,
+    "structured_coverage_risk": false,
+    "structured_error_noninferiority": false,
+    "warm_candidate_savings": true,
+    "warm_time_savings": true
+  },
+  "library": {
+    "base": 1416,
+    "broad_extra": 29750,
+    "cold_build_ops": 65835,
+    "cold_build_s": 0.10272120800073026
+  },
+  "matched_coverage": {
+    "base_clean": {
+      "base_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "base_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "broad_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "decision_engine": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "decision_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "naive_stage": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      }
+    },
+    "base_noisy": {
+      "base_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.009375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.041294642857142856,
+          "unknown_included": 0
+        }
+      },
+      "base_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.015625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.04352678571428571,
+          "unknown_included": 0
+        }
+      },
+      "broad_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0609375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.13058035714285715,
+          "unknown_included": 0
+        }
+      },
+      "decision_engine": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.01875,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.06975446428571429,
+          "unknown_included": 0
+        }
+      },
+      "decision_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0203125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.06138392857142857,
+          "unknown_included": 0
+        }
+      },
+      "naive_stage": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.05859375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.12723214285714285,
+          "unknown_included": 0
+        }
+      }
+    },
+    "beyond_broad": {
+      "base_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.19609375,
+          "unknown_included": 64
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.22991071428571427,
+          "unknown_included": 576
+        }
+      },
+      "base_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.1671875,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.21149553571428573,
+          "unknown_included": 0
+        }
+      },
+      "broad_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.128125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.20758928571428573,
+          "unknown_included": 64
+        }
+      },
+      "decision_engine": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.140625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.21149553571428573,
+          "unknown_included": 256
+        }
+      },
+      "decision_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.13125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.16908482142857142,
+          "unknown_included": 0
+        }
+      },
+      "naive_stage": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.1390625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.21875,
+          "unknown_included": 128
+        }
+      }
+    },
+    "broad_clean": {
+      "base_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0890625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.14787946428571427,
+          "unknown_included": 192
+        }
+      },
+      "base_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0515625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.10546875,
+          "unknown_included": 0
+        }
+      },
+      "broad_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.0,
+          "unknown_included": 0
+        }
+      },
+      "decision_engine": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0078125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.03794642857142857,
+          "unknown_included": 0
+        }
+      },
+      "decision_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.01953125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.041294642857142856,
+          "unknown_included": 0
+        }
+      },
+      "naive_stage": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.00390625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.016741071428571428,
+          "unknown_included": 0
+        }
+      }
+    },
+    "broad_noisy": {
+      "base_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.2265625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.2622767857142857,
+          "unknown_included": 320
+        }
+      },
+      "base_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.18984375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.23214285714285715,
+          "unknown_included": 0
+        }
+      },
+      "broad_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.11875,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.19196428571428573,
+          "unknown_included": 0
+        }
+      },
+      "decision_engine": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.15859375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.22935267857142858,
+          "unknown_included": 128
+        }
+      },
+      "decision_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.15625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.18973214285714285,
+          "unknown_included": 0
+        }
+      },
+      "naive_stage": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.1171875,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.1875,
+          "unknown_included": 0
+        }
+      }
+    },
+    "heterogeneous": {
+      "base_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0765625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.11941964285714286,
+          "unknown_included": 64
+        }
+      },
+      "base_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.03984375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.07477678571428571,
+          "unknown_included": 0
+        }
+      },
+      "broad_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.08203125,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.16573660714285715,
+          "unknown_included": 0
+        }
+      },
+      "decision_engine": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.07734375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.13337053571428573,
+          "unknown_included": 192
+        }
+      },
+      "decision_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.040625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.08537946428571429,
+          "unknown_included": 0
+        }
+      },
+      "naive_stage": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.0890625,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.16350446428571427,
+          "unknown_included": 0
+        }
+      }
+    },
+    "random": {
+      "base_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.50078125,
+          "unknown_included": 1216
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.5050223214285714,
+          "unknown_included": 1728
+        }
+      },
+      "base_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.49609375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.49832589285714285,
+          "unknown_included": 0
+        }
+      },
+      "broad_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.52734375,
+          "unknown_included": 960
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.5206473214285714,
+          "unknown_included": 1472
+        }
+      },
+      "decision_engine": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.525,
+          "unknown_included": 1024
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.5200892857142857,
+          "unknown_included": 1536
+        }
+      },
+      "decision_no_guard": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.4984375,
+          "unknown_included": 0
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.5161830357142857,
+          "unknown_included": 0
+        }
+      },
+      "naive_stage": {
+        "0.5": {
+          "n": 1280,
+          "risk": 0.52734375,
+          "unknown_included": 960
+        },
+        "0.7": {
+          "n": 1792,
+          "risk": 0.5223214285714286,
+          "unknown_included": 1472
+        }
+      }
+    }
+  },
+  "median_warm_time_ratio": 0.22263937124420163,
+  "novel_error_gain_vs_broad": {
+    "hi": -0.15927977839335172,
+    "lo": -0.47581903276131055,
+    "point": -0.2952924393723253,
+    "worlds": 80
+  },
+  "novel_error_gain_vs_naive": {
+    "hi": 0.017970401691331905,
+    "lo": -0.3241206030150754,
+    "point": -0.1378446115288221,
+    "worlds": 80
+  },
+  "pooled": {
+    "base_guard": {
+      "accepted": 7896,
+      "brier": 0.18140106956646865,
+      "candidate_evals": 1416,
+      "coverage": 0.440625,
+      "error": 0.2197544642857143,
+      "expanded": 0.0,
+      "mean_work": 19848,
+      "median_s": 0.0015869170019868761,
+      "n": 17920,
+      "risk": 0.05952380952380952,
+      "rows": 280,
+      "true_retained": 119,
+      "unknown": 0.40714285714285714,
+      "vote_evals": 18432,
+      "wrong": 470
+    },
+    "base_no_guard": {
+      "accepted": 13168,
+      "brier": 0.18140106956646865,
+      "candidate_evals": 1416,
+      "coverage": 0.7348214285714286,
+      "error": 0.2197544642857143,
+      "expanded": 0.0,
+      "mean_work": 19848,
+      "median_s": 0.0016097215011541266,
+      "n": 17920,
+      "risk": 0.16889428918590524,
+      "rows": 280,
+      "true_retained": 119,
+      "unknown": 0.0,
+      "vote_evals": 18432,
+      "wrong": 2224
+    },
+    "broad_guard": {
+      "accepted": 8095,
+      "brier": 0.1596617099697381,
+      "candidate_evals": 31166,
+      "coverage": 0.4517299107142857,
+      "error": 0.2079799107142857,
+      "expanded": 1.0,
+      "mean_work": 68030,
+      "median_s": 0.011393624501579325,
+      "n": 17920,
+      "risk": 0.04348363187152563,
+      "rows": 280,
+      "true_retained": 189,
+      "unknown": 0.2857142857142857,
+      "vote_evals": 36864,
+      "wrong": 352
+    },
+    "decision_engine": {
+      "accepted": 8509,
+      "brier": 0.16584161430322833,
+      "candidate_evals": 13669.5,
+      "coverage": 0.4748325892857143,
+      "error": 0.20613839285714286,
+      "expanded": 0.36428571428571427,
+      "mean_work": 40864.014285714286,
+      "median_s": 0.002617397001813515,
+      "n": 17920,
+      "risk": 0.05159243154307204,
+      "rows": 280,
+      "true_retained": 146,
+      "unknown": 0.35,
+      "vote_evals": 27194.514285714286,
+      "wrong": 439
+    },
+    "decision_no_guard": {
+      "accepted": 12889,
+      "brier": 0.16584161430322833,
+      "candidate_evals": 13669.5,
+      "coverage": 0.7192522321428572,
+      "error": 0.20613839285714286,
+      "expanded": 0.36428571428571427,
+      "mean_work": 40864.014285714286,
+      "median_s": 0.002560159999120515,
+      "n": 17920,
+      "risk": 0.145084956164171,
+      "rows": 280,
+      "true_retained": 146,
+      "unknown": 0.0,
+      "vote_evals": 27194.514285714286,
+      "wrong": 1870
+    },
+    "naive_stage": {
+      "accepted": 8323,
+      "brier": 0.166130124760021,
+      "candidate_evals": 24188.25,
+      "coverage": 0.464453125,
+      "error": 0.21222098214285715,
+      "expanded": 0.7178571428571429,
+      "mean_work": 57899.79285714286,
+      "median_s": 0.011763740500100539,
+      "n": 17920,
+      "risk": 0.05394689414874444,
+      "rows": 280,
+      "true_retained": 167,
+      "unknown": 0.3107142857142857,
+      "vote_evals": 33711.54285714286,
+      "wrong": 449
+    }
+  },
+  "rows": 1680,
+  "structured": {
+    "base_guard": {
+      "accepted": 1963,
+      "brier": 0.18134798704965888,
+      "candidate_evals": 1416,
+      "coverage": 0.3833984375,
+      "error": 0.2365234375,
+      "expanded": 0.0,
+      "mean_work": 19848,
+      "median_s": 0.0015611780017934507,
+      "n": 5120,
+      "risk": 0.10290371879775853,
+      "rows": 80,
+      "true_retained": 0,
+      "unknown": 0.4,
+      "vote_evals": 18432,
+      "wrong": 202
+    },
+    "base_no_guard": {
+      "accepted": 3251,
+      "brier": 0.18134798704965888,
+      "candidate_evals": 1416,
+      "coverage": 0.6349609375,
+      "error": 0.2365234375,
+      "expanded": 0.0,
+      "mean_work": 19848,
+      "median_s": 0.0015366959996754304,
+      "n": 5120,
+      "risk": 0.15010765918179023,
+      "rows": 80,
+      "true_retained": 0,
+      "unknown": 0.0,
+      "vote_evals": 18432,
+      "wrong": 488
+    },
+    "broad_guard": {
+      "accepted": 2966,
+      "brier": 0.09143453323080515,
+      "candidate_evals": 31166,
+      "coverage": 0.579296875,
+      "error": 0.1369140625,
+      "expanded": 1.0,
+      "mean_work": 68030,
+      "median_s": 0.011403980999602936,
+      "n": 5120,
+      "risk": 0.014834794335805798,
+      "rows": 80,
+      "true_retained": 70,
+      "unknown": 0.125,
+      "vote_evals": 36864,
+      "wrong": 44
+    },
+    "decision_engine": {
+      "accepted": 2484,
+      "brier": 0.13476931304394485,
+      "candidate_evals": 13244.5,
+      "coverage": 0.48515625,
+      "error": 0.17734375,
+      "expanded": 0.35,
+      "mean_work": 40175.7,
+      "median_s": 0.002585558000646415,
+      "n": 5120,
+      "risk": 0.0499194847020934,
+      "rows": 80,
+      "true_retained": 27,
+      "unknown": 0.2875,
+      "vote_evals": 26931.2,
+      "wrong": 124
+    },
+    "decision_no_guard": {
+      "accepted": 3439,
+      "brier": 0.13476931304394485,
+      "candidate_evals": 13244.5,
+      "coverage": 0.6716796875,
+      "error": 0.17734375,
+      "expanded": 0.35,
+      "mean_work": 40175.7,
+      "median_s": 0.0025428489989280934,
+      "n": 5120,
+      "risk": 0.09275952311718523,
+      "rows": 80,
+      "true_retained": 27,
+      "unknown": 0.0,
+      "vote_evals": 26931.2,
+      "wrong": 319
+    },
+    "naive_stage": {
+      "accepted": 2660,
+      "brier": 0.11548423089626769,
+      "candidate_evals": 24400.75,
+      "coverage": 0.51953125,
+      "error": 0.155859375,
+      "expanded": 0.725,
+      "mean_work": 58243.95,
+      "median_s": 0.011699012498866068,
+      "n": 5120,
+      "risk": 0.03609022556390978,
+      "rows": 80,
+      "true_retained": 48,
+      "unknown": 0.2125,
+      "vote_evals": 33843.2,
+      "wrong": 96
+    }
+  },
+  "threshold": 0.2,
+  "worlds": 280
+}

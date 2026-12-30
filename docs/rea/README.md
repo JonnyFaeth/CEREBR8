@@ -42,3 +42,6 @@ Publication here means versioned GitHub research artifacts, not peer-reviewed sc
 
 ## 033 protocol checkpoint
 [Cost-aware triage with repeated observations](PROTOCOL_033.md) tests whether observed disagreement is noise or framework inadequacy, developer-only threshold selection, and selection between base and broad libraries. It defers cross-domain reuse pending evidence and independent evaluation.
+
+## Results 033
+[Results](RESULTS_033.md), [research decision](RESEARCH_DECISION_033.md), [manuscript addendum](MANUSCRIPT_REA_033.md). Savings vs warmed broad static control passed; both familiar reliability gates passed; noisy expansion reduced, but structured novel error/coverage, routing and beyond-grammar rejection failed. Joint qualification failed. All original gates and raw ledgers retained; independent reproduction still outstanding.

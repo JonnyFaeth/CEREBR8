@@ -1,0 +1,10 @@
+{
+  "development_worlds": 112,
+  "evaluation_rows": 1680,
+  "evaluation_worlds": 280,
+  "final_probabilities_checked": 120960,
+  "initial_diagnostic_worlds": 392,
+  "policy_costs_and_metrics_verified": true,
+  "scope": "Internal independent archive calculation, not external replication",
+  "threshold_losses_checked": 9
+}
